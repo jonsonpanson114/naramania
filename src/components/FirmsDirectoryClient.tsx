@@ -6,6 +6,9 @@ import { Building2, CalendarClock, ExternalLink, Pin, Search, Sparkles, X } from
 import type { FirmProfile } from '@/lib/firms_directory';
 import { usePinnedFirms } from '@/lib/pinned_firms';
 import { estimateDesignTiming, evaluateSalesFit } from '@/lib/sales_fit';
+import { FirmVisitPanel } from '@/components/FirmVisitPanel';
+import { useFirmVisits } from '@/lib/firm_visits_store';
+import { visitsForFirm } from '@/lib/firm_visits';
 
 interface FirmsDirectoryClientProps {
     firms: FirmProfile[];
@@ -21,6 +24,7 @@ function formatDate(dateStr?: string): string {
 
 export function FirmsDirectoryClient({ firms, initialFirmKey }: FirmsDirectoryClientProps) {
     const { pinnedKeys, isPinned, toggle } = usePinnedFirms();
+    const { state: visitState } = useFirmVisits();
     const [keyword, setKeyword] = useState('');
     const [onlyPinned, setOnlyPinned] = useState(false);
     const [onlyOsaka, setOnlyOsaka] = useState(false);
@@ -139,6 +143,7 @@ export function FirmsDirectoryClient({ firms, initialFirmKey }: FirmsDirectoryCl
                             {filtered.map(firm => {
                                 const pinned = isPinned(firm.key);
                                 const selected = activeFirm?.key === firm.key;
+                                const visits = visitsForFirm(visitState, firm.key);
                                 return (
                                     <li
                                         key={firm.key}
@@ -172,6 +177,7 @@ export function FirmsDirectoryClient({ firms, initialFirmKey }: FirmsDirectoryCl
                                                     最新 {formatDate(firm.latestDate)}
                                                 </span>
                                             </div>
+                                            <p className="mt-1 text-xs text-secondary">{visits[0] ? `前回訪問 ${formatDate(visits[0].date)}` : '訪問履歴未登録'}{visits.some(visit => visit.tasks.some(task => !task.done)) ? ' · 宿題あり' : ''}</p>
                                         </button>
                                         <button
                                             type="button"
@@ -219,6 +225,9 @@ export function FirmsDirectoryClient({ firms, initialFirmKey }: FirmsDirectoryCl
                                 </button>
                             </div>
 
+                            <FirmVisitPanel key={activeFirm.key} firm={activeFirm} />
+                            <h3 className="mt-4 text-sm font-bold text-primary">案件・ニュースの履歴</h3>
+                            {activeFirm.entries.length === 0 && <p className="mt-2 text-sm text-secondary">収集済みの案件・ニュースはありません。訪問記録は登録できます。</p>}
                             <ul className="mt-3 divide-y divide-stone-200">
                                 {activeFirm.entries.map(entry => {
                                     const fit = evaluateSalesFit(entry.title);
@@ -227,7 +236,7 @@ export function FirmsDirectoryClient({ firms, initialFirmKey }: FirmsDirectoryCl
                                         <li key={entry.id} className="py-3.5 first:pt-1 last:pb-1">
                                             <div className="flex flex-wrap items-center gap-1.5 text-xs">
                                                 <span className="font-semibold text-stone-500 tabular-nums">
-                                                    {formatDate(entry.date)}
+                                                    {entry.dateLabel ?? '資料の日付'} {formatDate(entry.date)}
                                                 </span>
                                                 <span className={`rounded px-1.5 py-0.5 font-bold ${
                                                     entry.area === '大阪'

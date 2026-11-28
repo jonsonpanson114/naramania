@@ -23,6 +23,7 @@ export default async function FirmsPage({
                 <p className="mt-2 max-w-3xl text-sm leading-6 text-secondary">
                     奈良の公共案件と、大阪府・大阪市・堺市での受注を設計事務所ごとにまとめて確認できます。
                     よく行く事務所をピン留めしておくと、トップページに最新動向が優先表示されます。
+                    訪問日・メモ・宿題を記録し、次回訪問までの変化と持ち越しを確認できます。
                 </p>
             </div>
             <FirmsDirectoryClient firms={firms} initialFirmKey={params.firm} />

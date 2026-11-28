@@ -11,6 +11,7 @@ export interface FirmTimelineEntry {
     source: string;
     title: string;
     date: string;
+    dateLabel?: string;
     type?: string;
     amount?: string;
     status?: string;
@@ -34,6 +35,15 @@ export interface FirmProfile {
 
 function isDesignItem(item: BiddingItem): boolean {
     return item.type === 'コンサル' || item.type === '委託' || /設計|監理/.test(item.title);
+}
+
+export function getProjectFirmNames(item: BiddingItem): string[] {
+    const outside = new Set<string>();
+    const names = [
+        ...extractFirmNames(item.designFirm ?? '', outside, false),
+        ...extractFirmNames(item.winningContractor ?? '', outside, !isDesignItem(item)),
+    ];
+    return Array.from(new Map(names.filter(name => !outside.has(firmKey(name))).map(name => [firmKey(name), name])).values());
 }
 
 export function buildFirmDirectory(
@@ -70,16 +80,8 @@ export function buildFirmDirectory(
     }
 
     // 1. 奈良の案件から設計事務所を紐づけ
-    const outside = new Set<string>();
     for (const item of allItems) {
-        const design = isDesignItem(item);
-        const candidates: string[] = [];
-        if (item.designFirm) {
-            candidates.push(...extractFirmNames(item.designFirm, outside, false));
-        }
-        if (item.winningContractor) {
-            candidates.push(...extractFirmNames(item.winningContractor, outside, !design));
-        }
+        const candidates = getProjectFirmNames(item);
 
         const seenKeys = new Set<string>();
         const fit = evaluateSalesFit(item.title, item.description);
@@ -102,6 +104,7 @@ export function buildFirmDirectory(
                 source: item.municipality,
                 title: item.title,
                 date,
+                dateLabel: item.biddingDate ? '開札日' : '公告日',
                 type: item.type,
                 amount: item.estimatedPrice,
                 status: item.status,
@@ -139,6 +142,7 @@ export function buildFirmDirectory(
                 source: `${award.source} 入札結果`,
                 title: award.title,
                 date: award.openDate,
+                dateLabel: '開札日',
                 type: award.kind,
                 amount: award.amount,
                 status: '落札',
@@ -175,6 +179,7 @@ export function buildFirmDirectory(
                 source: news.sourceLabel,
                 title: news.title,
                 date: news.date,
+                dateLabel: '記事日',
                 href: news.link,
                 external: true,
                 fitLevel: fit.level,
@@ -186,7 +191,6 @@ export function buildFirmDirectory(
 
     // エントリを日付降順、事務所は奈良の最新動き（日付・奈良件数）順で並べる
     const list = Array.from(map.values())
-        .filter(p => p.entries.length > 0)
         .map(p => ({
             ...p,
             entries: p.entries.sort((a, b) => (b.date || '').localeCompare(a.date || '')),

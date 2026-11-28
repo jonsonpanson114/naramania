@@ -1,9 +1,12 @@
 import { BiddingItem } from '@/types/bidding';
 import { AppShell } from '@/components/AppShell';
 import { ProjectActionPanel } from '@/components/ProjectActionPanel';
+import { BusinessTrackingButton } from '@/components/BusinessTrackingButton';
+import { MaterialEvidencePanel } from '@/components/MaterialEvidencePanel';
+import { getProjectFirmNames } from '@/lib/firms_directory';
+import { firmKey } from '@/lib/watched_firms';
 import { MunicipalityBadge, ProjectTypeBadge } from '@/components/ProjectLabels';
-import fs from 'fs';
-import path from 'path';
+import { findPublishedProject, loadPublishedProjects } from '@/lib/project_catalog';
 import Link from 'next/link';
 import { ArrowLeft, ExternalLink, FileText, CheckCircle2, AlertTriangle, Search } from 'lucide-react';
 import { getBiddingLabel } from '@/lib/bidding_schedule';
@@ -101,35 +104,8 @@ export default async function ProjectDetailPage({ params }: PageProps) {
         // 不正なエスケープを含むURLはそのまま扱う
     }
 
-    // Load data
-    const jsonPath = path.join(process.cwd(), 'scraper_result.json');
-    const marketPath = path.join(process.cwd(), 'market_items.json');
-    let item: BiddingItem | null = null;
-    let allItems: BiddingItem[] = [];
-
-    try {
-        if (fs.existsSync(jsonPath)) {
-            allItems = JSON.parse(fs.readFileSync(jsonPath, 'utf-8'));
-            item = allItems.find(i => i.id === id) || null;
-        }
-    } catch {
-        // エラー時はnull
-    }
-
-    // 本線(scraper_result.json)に無ければ市場全体からも探す。
-    // /market は建築フィルタ対象外の案件にも詳細リンクを張っているため、
-    // 本線だけを見ていると対象外案件(2000件超)が全て「案件が見つかりません」に
-    // なっていた。関連案件の一覧には本線側を使いたいので allItems は上書きしない。
-    if (!item) {
-        try {
-            if (fs.existsSync(marketPath)) {
-                const marketItems: BiddingItem[] = JSON.parse(fs.readFileSync(marketPath, 'utf-8'));
-                item = marketItems.find(i => i.id === id) || null;
-            }
-        } catch {
-            // エラー時はnull
-        }
-    }
+    const allItems = loadPublishedProjects();
+    const item = findPublishedProject(id, allItems);
 
     if (!item) {
         return (
@@ -146,12 +122,13 @@ export default async function ProjectDetailPage({ params }: PageProps) {
 
     // Related items (same municipality, different ID)
     const related = allItems
-        .filter(i => i.municipality === item!.municipality && i.id !== item!.id)
+        .filter(i => i.municipality === item.municipality && i.id !== item.id)
         .sort((a, b) => new Date(b.announcementDate).getTime() - new Date(a.announcementDate).getTime())
         .slice(0, 3);
 
     const brief = item.brief?.found ? item.brief : undefined;
     const price = item.estimatedPrice || brief?.price;
+    const visitFirms = allItems.some(entry => entry.id === id) ? getProjectFirmNames(item) : [];
     const period = item.constructionPeriod || brief?.period;
     const briefRows = [
         { label: '場所', value: brief?.location },
@@ -199,6 +176,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                             </a>
                         )}
                         <ProjectActionPanel key={item.id} item={item} />
+                        <BusinessTrackingButton key={`business-${item.id}`} item={item} />
                     </div>
                 </div>
             </header>
@@ -277,6 +255,11 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                                 </div>
                             </div>
                             <div className="flex flex-wrap gap-2">
+                                {visitFirms.map(name => (
+                                    <Link key={name} href={`/firms?firm=${encodeURIComponent(firmKey(name))}#visit-prep`} className="paper-button">
+                                        {name}の訪問準備
+                                    </Link>
+                                ))}
                                 <Link href="/search?quick=missingWinner" className="paper-button">
                                     <Search size={14} aria-hidden="true" /> 落札者未取得を見る
                                 </Link>
@@ -287,11 +270,12 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                         </div>
                     </section>
 
+                    <MaterialEvidencePanel key={item.id} item={item} />
                     {detectedMaterials.length > 0 && (
                         <section className="paper-panel p-2">
-                            <h2 className="paper-heading">AI 検知資材・部材</h2>
+                            <h2 className="paper-heading">概要に含まれる商材の手掛かり</h2>
                             <div className="space-y-3 px-2 py-3 sm:px-3">
-                                <p className="text-sm leading-6 text-secondary">仕様書PDFや案件サマリーから、使用される可能性のある部材・設備を検知しました。</p>
+                                <p className="text-sm leading-6 text-secondary">案件概要の語句から拾った候補です。採用仕様は原本で確認できます。</p>
                                 <ul className="grid gap-2 sm:grid-cols-2">
                                     {detectedMaterials.map(m => (
                                         <li key={m.name} className="flex items-start gap-2 rounded border border-border bg-background/60 p-2.5">

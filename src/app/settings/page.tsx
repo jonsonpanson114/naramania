@@ -6,6 +6,8 @@ import { motion } from 'framer-motion';
 import { CheckCircle, MessageSquareText, Bell, Tag } from 'lucide-react';
 import { ITEMS_PER_PAGE_OPTIONS, type UserSettings } from '@/lib/user_settings';
 import { updateUserSettings, useUserSettings } from '@/lib/use_user_settings';
+import { MAX_MATERIAL_KEYWORDS, parseMaterialKeywords } from '@/lib/material_evidence';
+import { saveMaterialKeywords, useMaterialKeywordsText } from '@/lib/use_material_keywords';
 
 
 export default function SettingsPage() {
@@ -18,7 +20,10 @@ export default function SettingsPage() {
     const municipalities = draft?.municipalities ?? stored.municipalities;
     const itemsPerPage = draft?.itemsPerPage ?? stored.itemsPerPage;
 
-    const [alertKeywords, setAlertKeywords] = useState('サッシ, エレベーター');
+    const storedKeywords = useMaterialKeywordsText();
+    const [keywordDraft, setKeywordDraft] = useState<string | null>(null);
+    const alertKeywords = keywordDraft ?? storedKeywords;
+    const [saveError, setSaveError] = useState('');
     const [saved, setSaved] = useState(false);
 
     const toggleMunicipality = (id: string) => {
@@ -35,8 +40,20 @@ export default function SettingsPage() {
     };
 
     const saveSettings = () => {
-        updateUserSettings({ municipalities, itemsPerPage });
-        localStorage.setItem('naramania_alert_keywords', alertKeywords);
+        const words = new Set(alertKeywords.normalize('NFKC').split(/[,、\n]/).map(word => word.trim()).filter(Boolean));
+        if (words.size > MAX_MATERIAL_KEYWORDS || [...words].some(word => word.length > 40)) {
+            setSaveError(`商材は${MAX_MATERIAL_KEYWORDS}語まで、各語40文字以内で入力してください。`);
+            return;
+        }
+        try {
+            updateUserSettings({ municipalities, itemsPerPage });
+            saveMaterialKeywords([...words].join(', '));
+        } catch {
+            setSaveError('このブラウザに設定を保存できませんでした。');
+            return;
+        }
+        setSaveError('');
+        setKeywordDraft(null);
         setDraft(null);
         setSaved(true);
         setTimeout(() => setSaved(false), 2000);
@@ -94,27 +111,29 @@ export default function SettingsPage() {
                     <h3 className="text-[10px] tracking-[0.3em] text-secondary/50 uppercase font-bold">商材アラート通知設定</h3>
                 </div>
                 <p className="text-xs text-secondary/50 tracking-wider mb-6 leading-relaxed">
-                    自社で取り扱っている資材や部材のキーワードを登録すると、仕様書PDFや案件の要約にその言葉が含まれる新着物件（過去7日以内）があった際に、ダッシュボード上にリアルタイムにアラートが表示されます。
+                    登録した商材を含む新着案件をトップで確認できます。案件詳細では、同じキーワードで原本PDFの該当ページを探せます。
                 </p>
                 <div className="space-y-4">
                     <div>
-                        <label className="block text-xs font-semibold text-secondary mb-2 tracking-wider">監視する商材キーワード（カンマ区切り）</label>
+                        <label htmlFor="material-keywords" className="block text-xs font-semibold text-secondary mb-2 tracking-wider">商材キーワード（カンマ区切り・{MAX_MATERIAL_KEYWORDS}語まで）</label>
                         <input
                             type="text"
+                            id="material-keywords"
                             value={alertKeywords}
-                            onChange={(e) => { setAlertKeywords(e.target.value); setSaved(false); }}
+                            onChange={(e) => { setKeywordDraft(e.target.value); setSaveError(''); setSaved(false); }}
                             placeholder="サッシ, 照明, エレベーター, 塗料"
                             className="w-full px-4 py-3 border border-border/30 rounded-md bg-white/50 text-sm tracking-wider focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/20 transition-all font-sans"
                         />
                     </div>
                     <div className="flex flex-wrap gap-2 pt-2">
-                        {alertKeywords.split(',').map(kw => kw.trim()).filter(Boolean).map(kw => (
+                        {parseMaterialKeywords(alertKeywords).map(kw => (
                             <span key={kw} className="text-[10px] bg-accent/5 text-accent border border-accent/20 px-2.5 py-1 rounded-full font-bold tracking-wider flex items-center gap-1.5 shadow-sm">
                                 <Tag size={10} />
                                 {kw}
                             </span>
                         ))}
                     </div>
+                    {saveError && <p role="alert" className="text-sm text-red-800">{saveError}</p>}
                 </div>
             </motion.div>
 

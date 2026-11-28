@@ -3,6 +3,7 @@ import { AlertNotificationPanel } from '@/components/AlertNotificationPanel';
 import { TodayFocusPanel } from '@/components/TodayFocusPanel';
 import { DataFreshnessBanner } from '@/components/DataFreshnessBanner';
 import { WatchResultsPanel } from '@/components/WatchResultsPanel';
+import { BusinessTrackingPanel } from '@/components/BusinessTrackingPanel';
 import { ProjectListLink } from '@/components/ProjectListLink';
 import { NewsSection } from '@/components/NewsSection';
 import { DesignMapEntry } from '@/components/DesignMapEntry';
@@ -148,7 +149,8 @@ export default async function Home() {
           municipalityLastScraped={qualitySummary?.municipalityLastScraped}
         />
 
-        <div className="mb-4">
+        <div className="mb-4 space-y-3">
+          <BusinessTrackingPanel compact />
           <PinnedFirmsHomePanel firms={firmDirectory} />
         </div>
 

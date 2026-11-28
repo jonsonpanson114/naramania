@@ -21,6 +21,9 @@
     "scripts/validate_news.ts",
     "scripts/preview_project_briefs.ts",
     "scripts/validate_project_briefs.ts",
+    "scripts/validate_business_tracking.ts",
+    "scripts/validate_material_evidence.ts",
+    "scripts/validate_firm_visits.ts",
     "scripts/collect_osaka_awards.ts"
   ],
   "exclude": [

@@ -5,41 +5,41 @@ import { BiddingItem } from '@/types/bidding';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Bell, ArrowRight, X, FileText } from 'lucide-react';
 import Link from 'next/link';
+import { matchingMaterialTerms, parseMaterialKeywords } from '@/lib/material_evidence';
+import { useMaterialKeywordsText } from '@/lib/use_material_keywords';
+import { addDaysJstDateKey } from '@/lib/jst_date';
 
 interface AlertNotificationPanelProps {
     items: BiddingItem[];
 }
 
 export function AlertNotificationPanel({ items }: AlertNotificationPanelProps) {
-    const [keywords] = useState<string[]>(() => {
-        if (typeof window === 'undefined') return [];
-        const stored = localStorage.getItem('naramania_alert_keywords');
-        if (!stored) return ['サッシ', 'エレベーター'];
-        return stored.split(',').map(k => k.trim().toLowerCase()).filter(Boolean);
-    });
+    const keywordText = useMaterialKeywordsText();
     const [dismissed, setDismissed] = useState(false);
     const [isOpen, setIsOpen] = useState(false);
 
     const matchingItems = useMemo(() => {
+        const keywords = parseMaterialKeywords(keywordText);
         if (keywords.length === 0) return [];
 
         // Filter items from the last 7 days
-        const oneWeekAgo = new Date();
-        oneWeekAgo.setDate(oneWeekAgo.getDate() - 7);
+        const oneWeekAgo = addDaysJstDateKey(-7);
 
         return items.filter(item => {
-            const announceDate = new Date(item.announcementDate);
-            if (announceDate < oneWeekAgo) return false;
+            if (item.announcementDate < oneWeekAgo) return false;
 
             const searchableText = [
                 item.title,
                 item.description || '',
+                item.brief?.summary || '',
+                item.brief?.scale || '',
                 ...(item.tags || [])
-            ].join(' ').toLowerCase();
+            ].join(' ');
 
-            return keywords.some(kw => searchableText.includes(kw));
+            return matchingMaterialTerms(searchableText, keywords).length > 0;
         });
-    }, [keywords, items]);
+    }, [keywordText, items]);
+    const keywords = parseMaterialKeywords(keywordText);
 
     if (dismissed || matchingItems.length === 0) return null;
 
@@ -72,7 +72,7 @@ export function AlertNotificationPanel({ items }: AlertNotificationPanelProps) {
                             ご登録の商材に関連する新着入札案件が <span className="text-accent text-lg font-bold">{matchingItems.length}</span> 件見つかりました！
                         </h4>
                         <p className="text-xs text-secondary/60 mt-1 tracking-wide">
-                            過去7日以内に公示された、自社で下請け受注できる可能性が高い注目の案件です。
+                            過去7日以内の案件名・要約等に関連語があります。詳細から原本PDFの記載箇所を確認できます。
                         </p>
 
                         {/* Collapsible Details */}
@@ -103,16 +103,16 @@ export function AlertNotificationPanel({ items }: AlertNotificationPanelProps) {
                                                         <span className="text-[9px] font-bold text-secondary/50">{item.municipality}</span>
                                                         <span className="text-[8px] bg-red-50 text-red-600 px-1.5 py-0.2 rounded border border-red-100 font-bold font-mono">NEW</span>
                                                     </div>
-                                                    <Link href={`/project/${item.id}`} className="text-xs text-primary font-serif font-semibold truncate hover:text-accent transition-colors block mt-1">
+                                                    <Link href={`/project/${item.id}#material-evidence`} className="text-xs text-primary font-serif font-semibold truncate hover:text-accent transition-colors block mt-1">
                                                         {item.title}
                                                     </Link>
                                                 </div>
                                                 <Link
-                                                    href={`/project/${item.id}`}
+                                                    href={`/project/${item.id}#material-evidence`}
                                                     className="bg-accent/5 hover:bg-accent/10 border border-accent/15 px-3 py-1.5 rounded text-[10px] text-accent font-semibold tracking-wider flex items-center gap-1 shrink-0 transition-all"
                                                 >
                                                     <FileText size={10} />
-                                                    詳細へ
+                                                    原本を確認
                                                 </Link>
                                             </div>
                                         ))}

@@ -5,6 +5,8 @@ import { ArrowRight, ExternalLink, Pin } from 'lucide-react';
 import type { FirmProfile } from '@/lib/firms_directory';
 import { usePinnedFirms } from '@/lib/pinned_firms';
 import { estimateDesignTiming, evaluateSalesFit } from '@/lib/sales_fit';
+import { useFirmVisits } from '@/lib/firm_visits_store';
+import { prepareFirmVisit, visitsForFirm } from '@/lib/firm_visits';
 
 function formatDate(dateStr?: string): string {
     if (!dateStr) return '-';
@@ -15,6 +17,7 @@ function formatDate(dateStr?: string): string {
 
 export function PinnedFirmsHomePanel({ firms }: { firms: FirmProfile[] }) {
     const { pinnedKeys } = usePinnedFirms();
+    const { state: visitsState, error: visitError } = useFirmVisits();
     const pinnedSet = new Set(pinnedKeys);
     const pinnedFirms = firms.filter(f => pinnedSet.has(f.key));
 
@@ -62,6 +65,20 @@ export function PinnedFirmsHomePanel({ firms }: { firms: FirmProfile[] }) {
                         ))}
                     </div>
 
+                    {visitError && <p role="alert" className="px-1 text-sm text-rose-800">{visitError}</p>}
+                    <div className="grid gap-2 sm:grid-cols-2">
+                        {pinnedFirms.map(firm => {
+                            const { previous, carryOver, datedEntries, changes } = prepareFirmVisit(firm, visitsForFirm(visitsState, firm.key));
+                            return (
+                                <Link key={firm.key} href={`/firms?firm=${encodeURIComponent(firm.key)}#visit-prep`} className="rounded-lg border border-border bg-paper-tint/40 p-3 text-sm hover:bg-paper-tint">
+                                    <p className="font-bold text-primary">{firm.name}の訪問準備</p>
+                                    <p className="mt-1 text-xs leading-5 text-secondary">{previous ? `前回訪問 ${formatDate(previous.date)} · 未完了の宿題 ${carryOver.length}件` : '訪問履歴未登録 · 初回の記録を追加'}</p>
+                                    {previous && <p className="mt-1 text-xs leading-5 text-secondary">訪問後の日付の案件・記事 {datedEntries.length}件 ／ 記録後の変化 {changes.length}件</p>}
+                                </Link>
+                            );
+                        })}
+                    </div>
+
                     <ul className="divide-y divide-border">
                         {recentEntries.map(({ firmName, entry }) => {
                             const fit = evaluateSalesFit(entry.title);
@@ -69,7 +86,7 @@ export function PinnedFirmsHomePanel({ firms }: { firms: FirmProfile[] }) {
                             return (
                                 <li key={`${firmName}-${entry.id}`} className="px-2 py-2 odd:bg-paper-stripe">
                                     <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
-                                        <span className="font-semibold text-secondary tabular-nums">{formatDate(entry.date)}</span>
+                                        <span className="font-semibold text-secondary tabular-nums">{entry.dateLabel ?? '資料の日付'} {formatDate(entry.date)}</span>
                                         <span className="font-bold text-primary">{firmName}</span>
                                         <span className={`rounded px-1.5 py-0.5 font-bold ${
                                             entry.area === '大阪' ? 'bg-sky-100 text-sky-900' : 'bg-stone-100 text-stone-700'

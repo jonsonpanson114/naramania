@@ -13,6 +13,7 @@ const primaryLinks = [
 ];
 
 const secondaryLinks = [
+    { href: '/tracking', label: '施設・事業の追跡' },
     { href: '/analytics', label: '分析' },
     { href: '/market', label: '市場全体' },
     { href: '/design-map', label: '設計案件マップ' },

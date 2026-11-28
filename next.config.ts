@@ -12,10 +12,13 @@ const nextConfig: NextConfig = {
   // 明示しないとこのファイルを同梱しないため、チャットや詳細APIが
   // データ0件になる。トレース対象に含めて必ずバンドルさせる。
   outputFileTracingIncludes: {
+    '/api/material-evidence': ['./scraper_result.json', './market_items.json', './municipality_snapshots.json'],
+    '/api/tracking': ['./scraper_result.json', './market_items.json', './municipality_snapshots.json'],
     '/api/chat': ['./scraper_result.json'],
     '/api/news': ['./news_items.json'],
-    '/project/[id]': ['./scraper_result.json'],
+    '/project/\\[id\\]': ['./scraper_result.json', './market_items.json', './municipality_snapshots.json'],
   },
+  serverExternalPackages: ['pdf-parse', 'pdfjs-dist'],
   images: {
     remotePatterns: [
       {
