@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:12:41.105Z",
+  "generatedAt": "2026-11-28T17:42:56.380Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,23 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 73,
-      "kept": 18
+      "fetched": 75,
+      "kept": 20
     }
   ],
   "items": [
+    {
+      "id": "news-5017158e9a9f",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "選挙ドットコム",
+      "title": "建設常任委員会で大阪、奈良、和歌山への充実の視察兵庫県議会議員（明石市）伊藤勝正",
+      "date": "2026-11-29",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tRHAtRTkxOHlrd0pEcnBydGFQeUVWR19fT1VDTi1nRmNLTmlnRmhxZlphVGdVUlVZUWtsaWNrbFp0VUxpSUphbG4tRjVOWmhkV2ljcFQyUnhGSWVTOHc?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
     {
       "id": "news-d8c27ca62ee2",
       "source": "shinpou",
