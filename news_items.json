@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:42:56.380Z",
+  "generatedAt": "2026-11-29T03:09:46.952Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 75,
-      "kept": 20
+      "fetched": 47,
+      "kept": 16
     }
   ],
   "items": [
@@ -59,6 +59,18 @@
       "title": "建設常任委員会で大阪、奈良、和歌山への充実の視察兵庫県議会議員（明石市）伊藤勝正",
       "date": "2026-11-29",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tRHAtRTkxOHlrd0pEcnBydGFQeUVWR19fT1VDTi1nRmNLTmlnRmhxZlphVGdVUlVZUWtsaWNrbFp0VUxpSUphbG4tRjVOWmhkV2ljcFQyUnhGSWVTOHc?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-deeb26799821",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "号外NET 奈良市",
+      "title": "【奈良市】JR奈良駅から徒歩3分圏内では約10年ぶり！奈良県初進出となる新築分譲マンションの販売が始まりました。",
+      "date": "2026-11-29",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZGZtZEotXzlkdjMySjJyMEMtSnl4cE8tVlAyb0dXMFVscUN6ZlBzX0NVaVFXX0VVakRrZ0ZEWmFmM3VYNmJTMHRHV1M4T09yRzhVTHBnVU1ObkE?oc=5",
       "category": "construction",
       "relevanceScore": 8,
       "results": []
