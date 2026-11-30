@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T10:05:04.110Z",
-  "qualityGeneratedAt": "2026-11-30T10:02:27.089Z",
-  "itemCount": 340,
+  "generatedAt": "2026-11-30T18:39:34.702Z",
+  "qualityGeneratedAt": "2026-11-30T18:35:17.114Z",
+  "itemCount": 339,
   "resultFollowUp": {
-    "totalCount": 14,
-    "highCount": 7,
+    "totalCount": 17,
+    "highCount": 10,
     "mediumCount": 7,
     "lowCount": 0,
     "missingBiddingDateCount": 0,
@@ -18,6 +18,10 @@
         "count": 4
       },
       {
+        "municipality": "香芝市",
+        "count": 3
+      },
+      {
         "municipality": "五條市",
         "count": 1
       },
@@ -29,7 +33,7 @@
     "samples": [
       {
         "priority": "high",
-        "ageDays": 223,
+        "ageDays": 224,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-79dc14038b",
@@ -45,7 +49,39 @@
       },
       {
         "priority": "high",
-        "ageDays": 168,
+        "ageDays": 217,
+        "reason": "開札日から217日経過",
+        "item": {
+          "id": "kashiba-web-f9a78168",
+          "municipality": "香芝市",
+          "title": "三和小学校校舎増築工事に伴う設計業務",
+          "status": "受付終了",
+          "announcementDate": "2026-04-09",
+          "biddingDate": "2026-04-28",
+          "winningContractor": "株式会社福本設計",
+          "link": "https://www.city.kashiba.lg.jp/uploaded/attachment/31836.pdf",
+          "pdfUrl": null
+        }
+      },
+      {
+        "priority": "high",
+        "ageDays": 189,
+        "reason": "開札日から189日経過",
+        "item": {
+          "id": "kashiba-web-1bf7b65a",
+          "municipality": "香芝市",
+          "title": "五位堂小学校改築工事に伴う実施設計業務",
+          "status": "受付終了",
+          "announcementDate": "2026-04-23",
+          "biddingDate": "2026-05-26",
+          "winningContractor": "株式会社綜企画設計 奈良支店",
+          "link": "https://www.city.kashiba.lg.jp/site/nyuusatsu/list288-1034.html",
+          "pdfUrl": null
+        }
+      },
+      {
+        "priority": "high",
+        "ageDays": 169,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-46ab50dbc8",
@@ -61,8 +97,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 165,
-        "reason": "開札日から165日経過",
+        "ageDays": 166,
+        "reason": "開札日から166日経過",
         "item": {
           "id": "nara-pref-29001013060020260055",
           "municipality": "奈良県",
@@ -77,8 +113,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 146,
-        "reason": "開札日から146日経過",
+        "ageDays": 147,
+        "reason": "開札日から147日経過",
         "item": {
           "id": "nara-pref-29005007060120260015",
           "municipality": "奈良県",
@@ -93,8 +129,24 @@
       },
       {
         "priority": "high",
-        "ageDays": 136,
-        "reason": "開札日から136日経過",
+        "ageDays": 144,
+        "reason": "開札日から144日経過",
+        "item": {
+          "id": "kashiba-web-65a0eda8",
+          "municipality": "香芝市",
+          "title": "志都美小学校改築工事に伴う実施設計業務",
+          "status": "受付終了",
+          "announcementDate": "2026-06-18",
+          "biddingDate": "2026-07-10",
+          "winningContractor": "株式会社長大 奈良事務所",
+          "link": "https://www.city.kashiba.lg.jp/site/nyuusatsu/67641.html",
+          "pdfUrl": null
+        }
+      },
+      {
+        "priority": "high",
+        "ageDays": 137,
+        "reason": "開札日から137日経過",
         "item": {
           "id": "nara-pref-29005007060120260018",
           "municipality": "奈良県",
@@ -109,8 +161,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 66,
-        "reason": "開札日から66日経過",
+        "ageDays": 67,
+        "reason": "開札日から67日経過",
         "item": {
           "id": "nara-pref-29001013401020260007",
           "municipality": "奈良県",
@@ -125,8 +177,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 47,
-        "reason": "開札日から47日経過",
+        "ageDays": 48,
+        "reason": "開札日から48日経過",
         "item": {
           "id": "nara-pref-29004060025020260077",
           "municipality": "奈良県",
@@ -136,54 +188,6 @@
           "biddingDate": "2026-10-14",
           "winningContractor": null,
           "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29004060025020260077&gamenMode=0",
-          "pdfUrl": null
-        }
-      },
-      {
-        "priority": "medium",
-        "ageDays": 11,
-        "reason": "開札日から11日経過",
-        "item": {
-          "id": "nara-pref-29001013050520260203",
-          "municipality": "奈良県",
-          "title": "令和８年度 県営ほ場整備事業 福住山田地区 実施設計業務（その１）委託 第Ｒ８Ａ１委9号",
-          "status": "受付終了",
-          "announcementDate": "2026-10-27",
-          "biddingDate": "2026-11-19",
-          "winningContractor": null,
-          "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013050520260203&gamenMode=0",
-          "pdfUrl": null
-        }
-      },
-      {
-        "priority": "medium",
-        "ageDays": 10,
-        "reason": "落札済みだが落札者が空",
-        "item": {
-          "id": "oyodo-490ef187d6",
-          "municipality": "大淀町",
-          "title": "岩壺地区農業用施設復旧工事（第8－農災－工－1号）【令和8年11月20日執行】 （pdf, 78.10KB）",
-          "status": "落札",
-          "announcementDate": "2026-11-20",
-          "biddingDate": "2026-11-20",
-          "winningContractor": null,
-          "link": "https://www.town.oyodo.lg.jp/./cmsfiles/contents/0000001/1945/ko08112004.pdf",
-          "pdfUrl": null
-        }
-      },
-      {
-        "priority": "medium",
-        "ageDays": 10,
-        "reason": "落札済みだが落札者が空",
-        "item": {
-          "id": "oyodo-b3d9e61b19",
-          "municipality": "大淀町",
-          "title": "矢走地区農業用施設復旧工事（第8－農災－工－2号）【令和8年11月20日執行】 （pdf, 76.72KB）",
-          "status": "落札",
-          "announcementDate": "2026-11-20",
-          "biddingDate": "2026-11-20",
-          "winningContractor": null,
-          "link": "https://www.town.oyodo.lg.jp/./cmsfiles/contents/0000001/1945/ko08112005.pdf",
           "pdfUrl": null
         }
       }
@@ -350,11 +354,11 @@
         "municipality": "五條市",
         "status": "ok",
         "severity": "error",
-        "count": 19,
+        "count": 9,
         "requiredLinkIncludes": [
           "epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction"
         ],
-        "message": "五條市 情報公開サイト: 19件確認",
+        "message": "五條市 情報公開サイト: 9件確認",
         "matches": [
           {
             "id": "gojo-epi-2601063",
@@ -442,17 +446,6 @@
             "biddingDate": "2026-07-24",
             "winningContractor": "（株）タツミ建設",
             "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601014",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601002",
-            "municipality": "五條市",
-            "title": "宗桧公民館改修工事",
-            "status": "不調",
-            "announcementDate": "2026-05-01",
-            "biddingDate": "2026-05-27",
-            "winningContractor": null,
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601002",
             "pdfUrl": null
           },
           {
@@ -611,17 +604,17 @@
         "municipality": "五條市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 23,
+        "totalCount": 22,
         "requiredLinkIncludes": [
           "city.gojo.lg.jp",
           "epi-cloud.fwd.ne.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.gojo.lg.jp": 4,
-          "epi-cloud.fwd.ne.jp": 19
+          "city.gojo.lg.jp": 13,
+          "epi-cloud.fwd.ne.jp": 9
         },
-        "message": "五條市: 23件 (公告3/結果20) / sources OK"
+        "message": "五條市: 22件 (公告3/結果19) / sources OK"
       },
       {
         "municipality": "御所市",
@@ -717,9 +710,9 @@
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.kashiba.lg.jp": 5
+          "city.kashiba.lg.jp": 9
         },
-        "message": "香芝市: 21件 (公告2/結果19) / sources OK"
+        "message": "香芝市: 21件 (公告5/結果16) / sources OK"
       },
       {
         "municipality": "川西町",
@@ -871,9 +864,9 @@
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "epi-cloud.fwd.ne.jp": 16
+          "epi-cloud.fwd.ne.jp": 12
         },
-        "message": "香芝市: 21件 (公告2/結果19) / sources OK"
+        "message": "香芝市: 21件 (公告5/結果16) / sources OK"
       }
     ]
   }
