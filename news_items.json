@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:06:02.389Z",
+  "generatedAt": "2026-11-30T03:37:56.289Z",
   "sources": [
     {
       "id": "constnews",
@@ -23,7 +23,7 @@
       "id": "decn",
       "label": "建設工業新聞",
       "fetched": 30,
-      "kept": 1
+      "kept": 0
     },
     {
       "id": "kensetsu",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 83,
-      "kept": 20
+      "fetched": 77,
+      "kept": 19
     }
   ],
   "items": [
@@ -243,7 +243,7 @@
       "source": "googlenews",
       "sourceLabel": "一般紙・Web",
       "publisher": "47NEWS",
-      "title": "バイクに追突、救護せず逃走 奈良の建設業の男逮捕",
+      "title": "バイクに追突、救護せず逃走 奈良市の建設業の男逮捕",
       "date": "2026-11-27",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsZkJRdGd1Njluc3BtQ0tRbFVLeEY1b0FndDVaYTdEZlZEcU9vbVB0dDZjRFRjRE04b3BhMHBMR05vR01UXzdlYy1DUQ?oc=5",
       "category": "construction",
