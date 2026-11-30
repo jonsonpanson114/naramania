@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-27T22:06:25.865Z",
-  "totalRejected": 644,
+  "generatedAt": "2026-11-30T02:27:44.691Z",
+  "totalRejected": 646,
   "totalBorderlineRescued": 53,
   "byMunicipality": {
     "奈良県": {
-      "rejected": 644,
+      "rejected": 646,
       "borderlineRescued": 53
     }
   },
@@ -2800,6 +2800,15 @@
     },
     {
       "municipality": "奈良県",
+      "title": "辻堂地区 急傾斜地台帳整備業務委託（事業間連携砂防等事業（急傾斜）） ７９－１１－委１",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "砂防",
+        "測量"
+      ]
+    },
+    {
+      "municipality": "奈良県",
       "title": "一般国道１６９号 白川深瀬工区 測量業務委託（土砂災害対策道路事業（国道災害防除）他） 繰１－Ａ１６９－６土－４－委４他",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -4395,6 +4404,16 @@
       "matchedKeywords": [
         "道路",
         "地質",
+        "調査"
+      ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "川津高野線 地盤変動影響調査（事前調査）業務委託 （道路調査費 他） ７１７－用委１他",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "道路",
+        "補償",
         "調査"
       ]
     },
