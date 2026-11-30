@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:37:56.289Z",
+  "generatedAt": "2026-11-30T14:16:11.160Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,37 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 77,
-      "kept": 19
+      "fetched": 78,
+      "kept": 20
     }
   ],
   "items": [
+    {
+      "id": "news-4ccbeb509f9d",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "グラウンドの整備案などを提案／川西町県有地活用で民間提案／大和ハウス工業",
+      "date": "2026-11-30",
+      "link": "https://www.constnews.com/?p=161877",
+      "excerpt": "大和ハウス工業（大阪市北区）は、川西町県有地活用に対するＰＦＩ法第６条に基づく民間提案を提出した。ＰＦＩ手法によるグラウンドなどの整備案、ＰＦＩ手法による、バルサ・レジデンシー・アカデミー運営を含むスポーツゾーンの運営案…",
+      "orderer": "大和ハウス工業",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 4
+    },
+    {
+      "id": "news-45b2345dbb0c",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "警察運転免許センター新庁舎整備事業を公告／２７年８月上旬に落札者を公表／奈良県",
+      "date": "2026-11-30",
+      "link": "https://www.constnews.com/?p=161875",
+      "excerpt": "奈良県は、ＷＴＯ（世界貿易機関）対象でＰＦＩ手法を採用する「奈良県警察運転免許センター新庁舎整備事業」の一般競争入札を公告した。事業者が施設を設計・建設した後、施設の所有者を県に移転した後、事業者が維持管理・運営期間（約…",
+      "orderer": "奈良県",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 18
+    },
     {
       "id": "news-5017158e9a9f",
       "source": "googlenews",
