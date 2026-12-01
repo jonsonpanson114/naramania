@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T19:59:54.806Z",
-  "currentItemCount": 339,
+  "generatedAt": "2026-12-01T18:26:48.603Z",
+  "currentItemCount": 338,
   "checkedMunicipalities": [
     "奈良市",
     "橿原市",
@@ -80,10 +80,10 @@
     },
     {
       "municipality": "大和郡山市",
-      "rawCount": 241,
-      "keptCount": 26,
-      "rejectedCount": 215,
-      "keptAnnouncementCount": 4,
+      "rawCount": 242,
+      "keptCount": 25,
+      "rejectedCount": 217,
+      "keptAnnouncementCount": 3,
       "keptResultCount": 22,
       "warnings": [],
       "errors": []
@@ -110,9 +110,9 @@
     },
     {
       "municipality": "御所市",
-      "rawCount": 14,
+      "rawCount": 15,
       "keptCount": 1,
-      "rejectedCount": 13,
+      "rejectedCount": 14,
       "keptAnnouncementCount": 0,
       "keptResultCount": 1,
       "warnings": [],
@@ -193,9 +193,9 @@
     },
     {
       "municipality": "山添村",
-      "rawCount": 5,
+      "rawCount": 3,
       "keptCount": 3,
-      "rejectedCount": 2,
+      "rejectedCount": 0,
       "keptAnnouncementCount": 2,
       "keptResultCount": 1,
       "warnings": [],
@@ -225,9 +225,9 @@
     },
     {
       "municipality": "安堵町",
-      "rawCount": 5,
+      "rawCount": 6,
       "keptCount": 2,
-      "rejectedCount": 3,
+      "rejectedCount": 4,
       "keptAnnouncementCount": 0,
       "keptResultCount": 2,
       "warnings": [],
@@ -235,25 +235,23 @@
     },
     {
       "municipality": "高取町",
-      "rawCount": 52,
+      "rawCount": 53,
       "keptCount": 15,
-      "rejectedCount": 37,
+      "rejectedCount": 38,
       "keptAnnouncementCount": 0,
       "keptResultCount": 15,
-      "warnings": [
-        "高取町: 取得52件がすべて開札済みです。入札公告(入札情報)ページを見落としていないか確認が必要です。"
-      ],
+      "warnings": [],
       "errors": []
     },
     {
       "municipality": "斑鳩町",
-      "rawCount": 37,
+      "rawCount": 48,
       "keptCount": 2,
-      "rejectedCount": 35,
+      "rejectedCount": 46,
       "keptAnnouncementCount": 2,
       "keptResultCount": 0,
       "warnings": [
-        "斑鳩町: 取得37件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
+        "斑鳩町: 取得48件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
       ],
       "errors": []
     },
@@ -290,8 +288,8 @@
   ],
   "coverage": {
     "checkedMunicipalityCount": 24,
-    "expectedItemCount": 183,
-    "matchedItemCount": 183,
+    "expectedItemCount": 182,
+    "matchedItemCount": 182,
     "missingItemCount": 0,
     "duplicateTitleGroupCount": 17,
     "duplicateTitleItemCount": 37,
@@ -309,9 +307,9 @@
       },
       {
         "municipality": "大和郡山市",
-        "snapshotCount": 241,
-        "expectedCount": 26,
-        "matchedCount": 26,
+        "snapshotCount": 242,
+        "expectedCount": 25,
+        "matchedCount": 25,
         "missingCount": 0,
         "duplicateTitleGroupCount": 3,
         "duplicateTitleItemCount": 9,
@@ -353,7 +351,7 @@
       },
       {
         "municipality": "高取町",
-        "snapshotCount": 52,
+        "snapshotCount": 53,
         "expectedCount": 15,
         "matchedCount": 15,
         "missingCount": 0,
@@ -430,7 +428,7 @@
       },
       {
         "municipality": "山添村",
-        "snapshotCount": 5,
+        "snapshotCount": 3,
         "expectedCount": 3,
         "matchedCount": 3,
         "missingCount": 0,
@@ -452,7 +450,7 @@
       },
       {
         "municipality": "安堵町",
-        "snapshotCount": 5,
+        "snapshotCount": 6,
         "expectedCount": 2,
         "matchedCount": 2,
         "missingCount": 0,
@@ -485,7 +483,7 @@
       },
       {
         "municipality": "斑鳩町",
-        "snapshotCount": 37,
+        "snapshotCount": 48,
         "expectedCount": 2,
         "matchedCount": 2,
         "missingCount": 0,
@@ -507,7 +505,7 @@
       },
       {
         "municipality": "御所市",
-        "snapshotCount": 14,
+        "snapshotCount": 15,
         "expectedCount": 1,
         "matchedCount": 1,
         "missingCount": 0,
