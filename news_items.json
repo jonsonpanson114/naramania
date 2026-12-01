@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:05:14.311Z",
+  "generatedAt": "2026-12-01T21:51:17.833Z",
   "sources": [
     {
       "id": "constnews",
@@ -22,8 +22,8 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 21,
-      "kept": 0
+      "fetched": 30,
+      "kept": 2
     },
     {
       "id": "kensetsu",
@@ -46,12 +46,23 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 27,
-      "kept": 3,
-      "error": "Request failed with status code 429"
+      "fetched": 82,
+      "kept": 25
     }
   ],
   "items": [
+    {
+      "id": "news-d8aabb187dda",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "読売新聞",
+      "title": "奈良市の５３歳課長、修繕工事で便宜図り見返りに２０万円受け取ったか…収賄容疑で逮捕・土木建設事業者にも事情聞く",
+      "date": "2026-12-02",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RUGhoei1YTV9Ha294YmNmVVIwNmFKeFB6Vlp3c0N3ZzFzTXdBcm1CbUxCSlZqSC1DaUVpdEg5VWg2cFRsYy1IU2p3dUFZTUE4QTU1SGRCVkJUZ3hVaDdXaWNzclB2RWpWdGJsS0Q1Wlg3aVhxcHZB?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
     {
       "id": "news-5d5a82883007",
       "source": "constnews",
@@ -286,6 +297,17 @@
       "relevanceScore": 8
     },
     {
+      "id": "news-134e012c29b2",
+      "source": "naranp",
+      "sourceLabel": "奈良新聞",
+      "title": "収賄容疑で奈良市課長逮捕 工事の優先発注見返りか 業者から現金受領疑い",
+      "date": "2026-12-01",
+      "link": "https://www.nara-np.co.jp/news/20261201211018.html",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
+    {
       "id": "news-31cd7ccd4a98",
       "source": "googlenews",
       "sourceLabel": "一般紙・Web",
@@ -293,6 +315,66 @@
       "title": "奈良市課長を収賄容疑で逮捕＝工事受注に便宜で２０万円―県警",
       "date": "2026-12-01",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6azZXakRvcklyRUxldFVoSVVaZXM5TDAtOUxHWnBGWlhseTRCVXhmeGVadTNodVBLbGxreXVqbVdxTlAtQVkwa2ZGLXVCVGQ1ZEhMVQ?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-a2d67141d041",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Yahoo!ニュース",
+      "title": "ごみ処理施設大規模改修工事巡り 20万円収賄疑い 奈良市の工場整備課長を逮捕 （産経新聞）",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HdHlPWk15NUU1NzhWbnp4NTVjLXVzalZxUGNWTXhqSFNrSy0zV2h3NkVXNEFseDRnbVNUclYwbkMzRkNZeEM1UDl5a1BIdWJEbzc4YjZlR2xWZ0M5eHR5anNPbEwybkp5c21BSFVhWDlwY1lmcUNrb1lab1BxV1k?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
+    {
+      "id": "news-c8ca896206da",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "朝日新聞",
+      "title": "奈良市課長を収賄容疑で逮捕 修繕工事めぐり20万円受け取ったか [奈良県]",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zem81SU4teHdhcnBpVXlHV3pXMHRiNEktUW9fa3d4dHlma0VSOFRKdUZ6TFJQVlZIdU05UTE5UmJaZERQWE5vLVhGQmFaQ1U3R2tDU3RlNWc5alEyeHRnWE9YNVoyR0U?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-0b7661b1bf17",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Yahoo!ニュース",
+      "title": "奈良市職員が収賄の容疑で逮捕される ごみ処理施設工事の随意契約をめぐり 土木建設事業者側に便宜を図る見返りに現金２０万円を受け取った疑い",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44SEFBcDZVQmNqem55YVk4YXJFQTNNcE85MnFvQzV1Q2JadEJGS3V3dFJpQWdyV0lvWnpmSFlhQ1Ruc19WeHVfQko3dVR2UjlOT29rS0RaWjBubzY4V01GUTJRYm5hRUdqUlNhZmtCRWgxYzNnMDJaQi05cFZiUFU?oc=5",
+      "category": "construction",
+      "relevanceScore": 12,
+      "results": []
+    },
+    {
+      "id": "news-b5d6824e14d7",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "産経ニュース",
+      "title": "ごみ処理施設大規模改修工事巡り 20万円収賄疑い 奈良市の環境部工場整備課長を逮捕 （写真・画像 1/1）",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcU1qS1IxUm00YTNRU2pTOG11MFlOaWNTR01PbHMyVm5BelJoZU5CbTFfNU82YVQ4SWhNRzVhV1RyMERJbzdKc2hXbVdEUjh6b2NGckdHWHdyR2VQSkZab0pjcVFncWtnQm1KYS1tZHVYRDZKWi1zLWNCM3IwQVlTUUdDeGdvU05tS3JMdnBITkZZMUt3SldUVm1IYjFoM011Rmc?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
+    {
+      "id": "news-c7f419130766",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "au Webポータル",
+      "title": "奈良市課長を収賄容疑で逮捕 ごみ処理施設修繕工事巡り",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWOTZrekdjaDV5WThWc3pydjMzRFVRQkNEVkwwSUd2RDB5ZzR0aWo3SDZaNC14a1F1UnF3R0lnb2Frb1piU2c5MjlraThIdzNzV3N0NEtIeVg2Y2dVQlV2Z3ZtSml0SGlWVVoxSGhB?oc=5",
       "category": "construction",
       "relevanceScore": 8,
       "results": []
