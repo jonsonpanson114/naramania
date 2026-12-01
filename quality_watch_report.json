@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T12:56:17.123Z",
-  "qualityGeneratedAt": "2026-12-01T12:56:13.099Z",
-  "itemCount": 339,
+  "generatedAt": "2026-12-01T17:24:31.646Z",
+  "qualityGeneratedAt": "2026-12-01T17:20:48.622Z",
+  "itemCount": 338,
   "resultFollowUp": {
-    "totalCount": 17,
+    "totalCount": 16,
     "highCount": 10,
-    "mediumCount": 7,
+    "mediumCount": 6,
     "lowCount": 0,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
@@ -24,16 +24,12 @@
       {
         "municipality": "五條市",
         "count": 1
-      },
-      {
-        "municipality": "大和郡山市",
-        "count": 1
       }
     ],
     "samples": [
       {
         "priority": "high",
-        "ageDays": 224,
+        "ageDays": 225,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-79dc14038b",
@@ -49,8 +45,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 217,
-        "reason": "開札日から217日経過",
+        "ageDays": 218,
+        "reason": "開札日から218日経過",
         "item": {
           "id": "kashiba-web-f9a78168",
           "municipality": "香芝市",
@@ -65,8 +61,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 189,
-        "reason": "開札日から189日経過",
+        "ageDays": 190,
+        "reason": "開札日から190日経過",
         "item": {
           "id": "kashiba-web-1bf7b65a",
           "municipality": "香芝市",
@@ -81,7 +77,7 @@
       },
       {
         "priority": "high",
-        "ageDays": 169,
+        "ageDays": 170,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-46ab50dbc8",
@@ -97,8 +93,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 166,
-        "reason": "開札日から166日経過",
+        "ageDays": 167,
+        "reason": "開札日から167日経過",
         "item": {
           "id": "nara-pref-29001013060020260055",
           "municipality": "奈良県",
@@ -113,8 +109,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 147,
-        "reason": "開札日から147日経過",
+        "ageDays": 148,
+        "reason": "開札日から148日経過",
         "item": {
           "id": "nara-pref-29005007060120260015",
           "municipality": "奈良県",
@@ -129,8 +125,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 144,
-        "reason": "開札日から144日経過",
+        "ageDays": 145,
+        "reason": "開札日から145日経過",
         "item": {
           "id": "kashiba-web-65a0eda8",
           "municipality": "香芝市",
@@ -145,8 +141,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 137,
-        "reason": "開札日から137日経過",
+        "ageDays": 138,
+        "reason": "開札日から138日経過",
         "item": {
           "id": "nara-pref-29005007060120260018",
           "municipality": "奈良県",
@@ -161,8 +157,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 67,
-        "reason": "開札日から67日経過",
+        "ageDays": 68,
+        "reason": "開札日から68日経過",
         "item": {
           "id": "nara-pref-29001013401020260007",
           "municipality": "奈良県",
@@ -177,8 +173,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 48,
-        "reason": "開札日から48日経過",
+        "ageDays": 49,
+        "reason": "開札日から49日経過",
         "item": {
           "id": "nara-pref-29004060025020260077",
           "municipality": "奈良県",
@@ -574,15 +570,15 @@
         "municipality": "大和郡山市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 22,
+        "totalCount": 21,
         "requiredLinkIncludes": [
           "city.yamatokoriyama.lg.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.yamatokoriyama.lg.jp": 22
+          "city.yamatokoriyama.lg.jp": 21
         },
-        "message": "大和郡山市: 22件 (公告1/結果21) / sources OK"
+        "message": "大和郡山市: 21件 (公告0/結果21) / sources OK"
       },
       {
         "municipality": "葛城市",
