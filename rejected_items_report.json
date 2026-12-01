@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T03:48:04.001Z",
+  "generatedAt": "2026-12-01T09:47:35.012Z",
   "totalRejected": 649,
   "totalBorderlineRescued": 53,
   "byMunicipality": {
@@ -538,17 +538,17 @@
     },
     {
       "municipality": "奈良県",
-      "title": "中山間地域活力アップ事業 明日香地区 農業用水活用検討業務委託 Ｒ８Ｂ１委１６",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "奈良県",
       "title": "市道四条町２０号線 横断歩道橋撤去設計委託(医大・周辺まちづくり検討事業) 第０１０－委３号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
         "橋"
       ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "中山間地域活力アップ事業 明日香地区 農業用水活用検討業務委託 Ｒ８Ｂ１委１６",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
     },
     {
       "municipality": "奈良県",
