@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:49:47.794Z",
+  "generatedAt": "2026-12-01T11:05:14.311Z",
   "sources": [
     {
       "id": "constnews",
@@ -22,7 +22,7 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 30,
+      "fetched": 21,
       "kept": 0
     },
     {
@@ -46,11 +46,257 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 76,
-      "kept": 19
+      "fetched": 27,
+      "kept": 3,
+      "error": "Request failed with status code 429"
     }
   ],
   "items": [
+    {
+      "id": "news-5d5a82883007",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "ナスカを特定／本庁舎等活用基本構想策定／野迫川村",
+      "date": "2026-12-01",
+      "link": "https://www.constnews.com/?p=161907",
+      "excerpt": "奈良県野迫川村は、「野迫川村本庁舎等活用基本構想策定業務」の公募型プロポーザルを実施し、ナスカを委託事業者に特定した。見積限度額は、８２５万円（税込）としていた。 業務は、本庁舎などの老朽化、耐震性、防災拠点としての機能…",
+      "orderer": "野迫川村",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-39ab0aae52ac",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "公共施設の適正な管理運営など 第６次総合計画（素案）",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141566/",
+      "excerpt": "上牧町は「上牧町第６次総合計画（素案）」についてのパブリックコメントを実施する。計画素案はホームページまたは役場企画財政課や片岡台出張所、２０００年会館、中央公民館、図書館で閲覧に供する。意見の受付は９年１月５日までで、持参または郵送、ＦＡＸ、電子メールで受け付ける。問い合わせは",
+      "orderer": "上牧町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-4d546a87e8ea",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "指定管理候補者を選定 あざさ苑の指定管理",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141564/",
+      "excerpt": "三宅町は「三宅町保健福祉施設あざさ苑」の指定管理候補者に、あざさ苑指定管理業務共同事業体を選定した。今後、12月議会定例会の議決を経た後に指定される予定。 対象施設のあざさ苑は大字伴堂８４８番地の１に位置し、ＲＣ造３階建延べ床面積３６６４・06平方㍍。１階には行政事務室や集団指導",
+      "orderer": "三宅町",
+      "results": [
+        {
+          "kind": "選定",
+          "contractor": "あざさ苑指定管理業務共同事業体"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-7e5c2baf043d",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "シダックスを選定 児童ホーム事業運営",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141561/",
+      "excerpt": "大和高田市は、公募型プロポーザル「大和高田市児童ホーム事業運営業務委託」にて、シダックス大新東ヒューマンサービス近畿支店を優先交渉権者に選定した。事業期間は12年３月31日。 事業実施場所は市内13ヵ所の児童ホーム。主な業務内容は児童ホームの運営計画や備品・消耗品の調達・管理、災",
+      "orderer": "大和高田市",
+      "results": [
+        {
+          "kind": "選定",
+          "contractor": "シダックス大新東ヒューマンサービス近畿支店"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-dfc7c0527e19",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "４圏域の各候補者を選定 地域包括支援Ｃ業務等",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141559/",
+      "excerpt": "桜井市は、公募型プロポーザル「令和8年度桜井市地域包括支援センター業務等委託」にて、４圏域の契約候補者をそれぞれ選定した。契約候補者は社会福祉法人大和桜井園（桜井中学校区）、社会福祉法人清光会（桜井東中学校区）、医療法人社団岡田会（大三輪中学校区）、社会福祉法人恩賜財団済生会（桜",
+      "orderer": "桜井市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-0ed7dae31db3",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "１月中旬頃に審査 伝習館「十津川郷」の指定管理",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141557/",
+      "excerpt": "十津川村は伝習館「十津川郷」の指定管理候補者をそれぞれ公募する。説明会を12月18日に開催し、申請書の受付期間が９年１月４日～１２日、面接による審査を１月中旬頃に実施し候補者を選定する予定。指定期間は14年３月31日までの５年間。 参加資格は▽同村に本社を置く法人または本拠地を置",
+      "orderer": "十津川村",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-ca6b4cce76c3",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "富士教育訓練センター 令和９年１月～３月実施訓練生を募集 施工管理・設備系の２コース",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141555/",
+      "excerpt": "富士教育訓練センター（静岡県富士宮市）では、令和９年１月から３月にかけて実施する各種職業訓練の受講生を募集している。今回募集するのは、建築施工管理の実務経験者を対象とした「建築施工管理中級コース」と、建築設備系技術実践研修コース」の２コース。建設業界で活躍する技術者の知識・技術の",
+      "orderer": "団体",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
+    },
+    {
+      "id": "news-35823a4bc537",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "国交省の建設労働需給調査１０月 近畿の８職種過不足率は０・７％不足 全国は１・３％横ばい",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141550/",
+      "excerpt": "国土交通省が公表した令和８年１０月分の建設労働需給調査結果によると、近畿地域の建設技能労働者８職種における過不足率は０・７％の不足となった。全国平均（１・３％の不足）を下回っているものの、前月（９月０・５％の不足）から０・２ポイント、前年同月（０・３％の不足）から０・４ポイントそ",
+      "orderer": "国交省",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-1df7a4de55c7",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 クラハラが落札 竜田公園事務所トイレ改修改築工事",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141492/",
+      "excerpt": "奈良県建設産業課が１１月１６日に開札（１２月１日に契約）した一般競争入札「竜田公園管理事務所兼公衆トイレ内装等改修工事及び堂山橋公衆トイレ改築工事（補助都市計画公園事業（防災・安全交付金））第８―３０号」はクラハラが１億５１２２万円（評価値７０・５０６）で落札した。入札書比較価格",
+      "orderer": "県土マネジメント部",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "クラハラ",
+          "amount": "1億5122万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 18
+    },
+    {
+      "id": "news-7ad07ba1c210",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 １２月１０日まで参加受付 新天辻第１号橋梁進入仮橋工事",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141490/",
+      "excerpt": "奈良県建設産業課は「一般国道１６８号新天辻工区（仮称）第１号橋梁進入仮橋工事（地域連携道路事業）第１―４―４号」に総合評価落札方式一般競争入札を適用して１１月３０日に公告した。入札参加申込書を１２月１０日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を１２月１６",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-57c235285218",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "広域水道Ｃ 明電舎が落札 御所浄水場電源装置更新工事",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141487/",
+      "excerpt": "奈良県広域水道企業団広域水道センターが１１月４日に開札（１１月１６日に契約）した一般競争入札「御所浄水場無停電電源装置・直流電源装置更新工事」は明電舎が３億４０００万円（評価値３・０７０）で落札した。入札書比較価格３億４４４４万４０００円。参加は明電舎のみ。 工事場所は御所市戸毛",
+      "orderer": "県広域水道企業団",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "明電舎",
+          "amount": "3億4000万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-290ab7c23d98",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "タケガミと岡本が落札 各小学校屋内運動場空調設備改修 ミズハは山之坊井堰改修",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141485/",
+      "excerpt": "橿原市が１１月２５日に開札した一般競争入札は、各小学校屋内運動場空調設備改修工事をタケガミ電気水道と岡本設備、山之坊井堰改修工事をミズハが落札した。 ▼各小学校屋内運動場空調設備改修工事（２期１工区）（市内一円）＝タケガミ電気水道が２億１０００万９５００円（入札書比較価格２億２８",
+      "orderer": "橿原市",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "タケガミ電気水道",
+          "amount": "2億1000万9500円"
+        },
+        {
+          "kind": "落札",
+          "contractor": "岡本設備",
+          "amount": "1億5411万4100円"
+        },
+        {
+          "kind": "落札",
+          "contractor": "ミズハ",
+          "amount": "1億3324万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-56dec0d7e38a",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県河川整備委員会 進捗点検状況を報告 紀の川水系（奈良県域）５ヵ工区",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141483/",
+      "excerpt": "奈良県県土マネジメント部河川整備課は、第１１３回奈良県河川整備委員会を橿原市商工経済会館で開催し、淀川水系（奈良県域）・紀の川水系（奈良県域）の進捗点検とりまとめについて事務局から報告があった。 現地視察を行ったのち午後には大淀町文化会館に場所を移して淀川水系（奈良県域）の山田川",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-3258042d2c8e",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "奈良公園事務所 池地区で実施設計 大渕池公園リニューアル等再整備 運動場周辺０・３㌶を対象に",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141480/",
+      "excerpt": "奈良県奈良公園事務所は、駐車場区域の拡張や広場のリニューアル等再整備に向けた設計検討を進めている県営大渕池公園について、公園のうち池地区内における施設老朽化や利用者の多様なニーズに対応するため、運動場周辺区域の実施設計を来夏にかけて行う。 一般競争入札「大渕池公園池地区実施設計業",
+      "orderer": "県産業・観光・雇用振興部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-fb659dc0a460",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "大和平野中央構想 大和ハウスから提案 川西町下永地区の県有地活用",
+      "date": "2026-12-01",
+      "link": "https://shinpou-nara.com/141478/",
+      "excerpt": "奈良県地域創造部大和平野中央構想・スタートアップ推進課は、川西町県有地活用事業について大和ハウス工業株式会社から民間資金等の活用による公共施設等の整備等の促進に関する法律（ＰＦＩ法）第６条に基づく民間提案の提出があったことから、提案内容の検討を進め、提案者に検討結果を通知するとと",
+      "orderer": "県文化・教育・くらし創造部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-31cd7ccd4a98",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "時事通信ニュース",
+      "title": "奈良市課長を収賄容疑で逮捕＝工事受注に便宜で２０万円―県警",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6azZXakRvcklyRUxldFVoSVVaZXM5TDAtOUxHWnBGWlhseTRCVXhmeGVadTNodVBLbGxreXVqbVdxTlAtQVkwa2ZGLXVCVGQ1ZEhMVQ?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
     {
       "id": "news-4ccbeb509f9d",
       "source": "constnews",
