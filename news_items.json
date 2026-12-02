@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T21:51:17.833Z",
+  "generatedAt": "2026-12-02T07:09:25.945Z",
   "sources": [
     {
       "id": "constnews",
@@ -47,10 +47,23 @@
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
       "fetched": 82,
-      "kept": 25
+      "kept": 29
     }
   ],
   "items": [
+    {
+      "id": "news-52468be26dd7",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "学研高山地区ゲートエリア及び広域環境調査で公募型プロポ／企画提案書を１６日まで受付／生駒市",
+      "date": "2026-12-02",
+      "link": "https://www.constnews.com/?p=161946",
+      "excerpt": "奈良県生駒市は、「学研高山地区ゲートエリア及び広域環境調査等業務」の公募型プロポーザルを公告した。企画提案書を１６日まで都市整備部学研推進課で持参または郵送によって受け付ける。結果は２０２７年１月１３日に通知する。 予定…",
+      "orderer": "生駒市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
     {
       "id": "news-d8aabb187dda",
       "source": "googlenews",
@@ -59,6 +72,18 @@
       "title": "奈良市の５３歳課長、修繕工事で便宜図り見返りに２０万円受け取ったか…収賄容疑で逮捕・土木建設事業者にも事情聞く",
       "date": "2026-12-02",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RUGhoei1YTV9Ha294YmNmVVIwNmFKeFB6Vlp3c0N3ZzFzTXdBcm1CbUxCSlZqSC1DaUVpdEg5VWg2cFRsYy1IU2p3dUFZTUE4QTU1SGRCVkJUZ3hVaDdXaWNzclB2RWpWdGJsS0Q1Wlg3aVhxcHZB?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
+    {
+      "id": "news-e0ada06982ee",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "TBS NEWS DIG",
+      "title": "奈良市の53歳課長を収賄容疑で逮捕 業者に便宜図った見返りに現金20万円受け取った疑い 市のごみ処理施設の修繕工事契約めぐり",
+      "date": "2026-12-02",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SblBVdmhoU3VRa3ctczZ1RWktUjVZSXBCOFNQem5DaDM3Skw4NXdzU09KYkYxTW9jbjBXTXh5U1B0Y1phdjBFTmRrZ3RwMFlNOGN1Mnlhc0h6ektiVE1SY2JjN1o4Wnc?oc=5",
       "category": "construction",
       "relevanceScore": 10,
       "results": []
