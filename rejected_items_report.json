@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:04:34.788Z",
+  "generatedAt": "2026-12-03T22:05:19.361Z",
   "totalRejected": 649,
   "totalBorderlineRescued": 53,
   "byMunicipality": {
@@ -503,14 +503,6 @@
     },
     {
       "municipality": "奈良県",
-      "title": "令和８年度 県営治山関係調査業務委託 第 単委１ 号",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "調査"
-      ]
-    },
-    {
-      "municipality": "奈良県",
       "title": "大淀町、下市町内 土砂災害リスク情報管理データベース修正業務（防災・安全交付金事業（基礎調査）） ６５－１－委５",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -526,6 +518,14 @@
         "橋梁",
         "河川",
         "橋"
+      ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "令和８年度 県営治山関係調査業務委託 第 単委１ 号",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "調査"
       ]
     },
     {
@@ -825,12 +825,6 @@
     },
     {
       "municipality": "奈良県",
-      "title": "主要地方道奈良生駒線 小規模附属物点検業務委託（公共施設等適正管理推進事業他） 第１４５－委－１他号",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "奈良県",
       "title": "一般国道１６８号 小規模附属物点検業務委託（公共施設等適正管理推進事業（標識）） 第２４５－委－１号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -853,6 +847,12 @@
       "matchedKeywords": [
         "標識"
       ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "主要地方道奈良生駒線 小規模附属物点検業務委託（公共施設等適正管理推進事業他） 第１４５－委－１他号",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
     },
     {
       "municipality": "奈良県",
@@ -2901,15 +2901,6 @@
     },
     {
       "municipality": "奈良県",
-      "title": "主要地方道上野南山城線他 測量業務委託（道路復旧緊急対策事業） 第１４４－委－１号",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "道路",
-        "測量"
-      ]
-    },
-    {
-      "municipality": "奈良県",
       "title": "白川ダム他 堆砂測量委託（緊急浚渫推進事業（臨時・特別））第 Ｎ－２０２－委－１ 号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -2930,27 +2921,7 @@
     },
     {
       "municipality": "奈良県",
-      "title": "一般県道毛原切幡線他 測量業務委託（道路改良事業等基礎調査費） 第 １５－委－１ 号",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "道路",
-        "測量",
-        "調査"
-      ]
-    },
-    {
-      "municipality": "奈良県",
       "title": "布留川北流 河川測量業務委託（緊急浚渫推進事業（臨時・特別））第 Ｎ－２１１－委－１号",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "河川",
-        "浚渫",
-        "測量"
-      ]
-    },
-    {
-      "municipality": "奈良県",
-      "title": "佐保川 河川測量業務委託（緊急浚渫推進事業（臨時・特別））第Ｎ－２１２－委－１号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
         "河川",
@@ -5329,6 +5300,22 @@
     },
     {
       "municipality": "奈良県",
+      "title": "交通管制施設等更新工事設計委託 第16号",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "交通"
+      ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "交通管制施設等更新工事設計委託 第17号",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "交通"
+      ]
+    },
+    {
+      "municipality": "奈良県",
       "title": "黒滝川 嘱託登記業務委託（事業間連携砂防等事業（砂防）） ６９－０４－用委１",
       "reason": "always_exclude_keyword",
       "matchedKeywords": [
@@ -5688,6 +5675,15 @@
         "設備"
       ],
       "borderlineRescue": true
+    },
+    {
+      "municipality": "奈良県",
+      "title": "桜井浄水場榛原送水ポンプ更新工事",
+      "reason": "always_exclude_keyword",
+      "matchedKeywords": [
+        "設備",
+        "ポンプ更新"
+      ]
     },
     {
       "municipality": "奈良県",
