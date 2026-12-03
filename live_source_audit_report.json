@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:50:24.422Z",
+  "generatedAt": "2026-12-03T04:49:00.410Z",
   "currentItemCount": 338,
   "checkedMunicipalities": [
     "奈良市",
@@ -46,9 +46,9 @@
     },
     {
       "municipality": "橿原市",
-      "rawCount": 451,
+      "rawCount": 452,
       "keptCount": 34,
-      "rejectedCount": 417,
+      "rejectedCount": 418,
       "keptAnnouncementCount": 2,
       "keptResultCount": 32,
       "warnings": [],
@@ -66,9 +66,9 @@
     },
     {
       "municipality": "大和高田市",
-      "rawCount": 220,
+      "rawCount": 221,
       "keptCount": 0,
-      "rejectedCount": 220,
+      "rejectedCount": 221,
       "keptAnnouncementCount": 0,
       "keptResultCount": 0,
       "warnings": [],
@@ -86,9 +86,9 @@
     },
     {
       "municipality": "葛城市",
-      "rawCount": 387,
+      "rawCount": 388,
       "keptCount": 25,
-      "rejectedCount": 362,
+      "rejectedCount": 363,
       "keptAnnouncementCount": 0,
       "keptResultCount": 25,
       "warnings": [],
@@ -136,9 +136,9 @@
     },
     {
       "municipality": "宇陀市",
-      "rawCount": 124,
+      "rawCount": 128,
       "keptCount": 19,
-      "rejectedCount": 105,
+      "rejectedCount": 109,
       "keptAnnouncementCount": 1,
       "keptResultCount": 18,
       "warnings": [],
@@ -166,9 +166,9 @@
     },
     {
       "municipality": "香芝市",
-      "rawCount": 152,
+      "rawCount": 159,
       "keptCount": 26,
-      "rejectedCount": 126,
+      "rejectedCount": 133,
       "keptAnnouncementCount": 5,
       "keptResultCount": 21,
       "warnings": [],
@@ -289,7 +289,7 @@
     "results": [
       {
         "municipality": "橿原市",
-        "snapshotCount": 451,
+        "snapshotCount": 452,
         "expectedCount": 34,
         "matchedCount": 34,
         "missingCount": 0,
@@ -322,7 +322,7 @@
       },
       {
         "municipality": "香芝市",
-        "snapshotCount": 152,
+        "snapshotCount": 159,
         "expectedCount": 26,
         "matchedCount": 26,
         "missingCount": 0,
@@ -333,7 +333,7 @@
       },
       {
         "municipality": "葛城市",
-        "snapshotCount": 387,
+        "snapshotCount": 388,
         "expectedCount": 25,
         "matchedCount": 25,
         "missingCount": 0,
@@ -355,7 +355,7 @@
       },
       {
         "municipality": "宇陀市",
-        "snapshotCount": 124,
+        "snapshotCount": 128,
         "expectedCount": 19,
         "matchedCount": 19,
         "missingCount": 0,
@@ -542,7 +542,7 @@
       },
       {
         "municipality": "大和高田市",
-        "snapshotCount": 220,
+        "snapshotCount": 221,
         "expectedCount": 0,
         "matchedCount": 0,
         "missingCount": 0,
