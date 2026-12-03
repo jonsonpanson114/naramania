@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:43:25.502Z",
+  "generatedAt": "2026-12-03T02:58:21.296Z",
   "sources": [
     {
       "id": "constnews",
@@ -23,7 +23,7 @@
       "id": "decn",
       "label": "建設工業新聞",
       "fetched": 30,
-      "kept": 2
+      "kept": 0
     },
     {
       "id": "kensetsu",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 77,
-      "kept": 27
+      "fetched": 63,
+      "kept": 23
     }
   ],
   "items": [
@@ -390,6 +390,18 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWOTZrekdjaDV5WThWc3pydjMzRFVRQkNEVkwwSUd2RDB5ZzR0aWo3SDZaNC14a1F1UnF3R0lnb2Frb1piU2c5MjlraThIdzNzV3N0NEtIeVg2Y2dVQlV2Z3ZtSml0SGlWVVoxSGhB?oc=5",
       "category": "construction",
       "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-4096cce45405",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "産経ニュース",
+      "title": "ごみ処理施設大規模改修工事巡り 20万円収賄疑い 奈良市の工場整備課長を逮捕",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlR2pMMWFJdmNFQWRLQWdjeVVYbHpmQ1dnNTZzWmtuZks1cDRTTnNQZkN6RmVVZzA5b2FBYU1rc2EwZTdEOExvQlBkVnRwdEJ3MGc4VEJYRWJoeE5nZ3oyYjItUXF6SW5ob2dVWnhnd1ZGd2dHekE?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
       "results": []
     },
     {
