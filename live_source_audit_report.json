@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:49:00.410Z",
+  "generatedAt": "2026-12-03T08:41:18.491Z",
   "currentItemCount": 338,
   "checkedMunicipalities": [
     "奈良市",
@@ -66,9 +66,9 @@
     },
     {
       "municipality": "大和高田市",
-      "rawCount": 221,
+      "rawCount": 223,
       "keptCount": 0,
-      "rejectedCount": 221,
+      "rejectedCount": 223,
       "keptAnnouncementCount": 0,
       "keptResultCount": 0,
       "warnings": [],
@@ -542,7 +542,7 @@
       },
       {
         "municipality": "大和高田市",
-        "snapshotCount": 221,
+        "snapshotCount": 223,
         "expectedCount": 0,
         "matchedCount": 0,
         "missingCount": 0,
