@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:58:21.296Z",
+  "generatedAt": "2026-12-03T11:55:21.684Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,140 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 63,
-      "kept": 23
+      "fetched": 82,
+      "kept": 28
     }
   ],
   "items": [
+    {
+      "id": "news-d0c8f1b53e1f",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "三菱重工、重環オペレーション共同企業体で エコパーク21長期包括運営",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141698/",
+      "excerpt": "生駒市は、公募型プロポーザル「エコパーク21 長期包括運営業務委託」にて三菱重工環境・化学エンジニアリング、重環オペレーション共同企業体を受注候補者に選定した。委託期間は19年３月31日。 同業務は、エコパーク21に搬入される一般廃棄物等を適正な価格で高度な技術性能を発揮して処理",
+      "orderer": "生駒市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-f36d5fec2aa8",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "ハーベストネクストを選定 学童保育所運営委託",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141696/",
+      "excerpt": "上牧町は「上牧町立学童保育所運営委託業務」にて、ハーベストネクストを委託候補者に選定した。委託期間は12年３月31日。 業務の実施場所となるのは上牧小学校学童保育所（大字上牧１８７６番１）や上牧第二小学校学童保育所（片岡台３丁目２番地）、上牧第三小学校学童保育所（大字上牧３１００",
+      "orderer": "上牧町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-adc24c8c3988",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "９年１月４日まで意見受付 幼保再編計画（案）",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141694/",
+      "excerpt": "大和高田市は「大和高田市幼保再編計画（案）」についてのパブリックコメントを実施する。計画素案は市役所や中央公民館、総合福祉会館等で閲覧に供する。意見の受付は９年１月４日までで、持参または郵送、ＦＡＸ、電子メールで受け付ける。問い合わせは保育幼稚園課（電話０７４５―２２―１１０１）",
+      "orderer": "大和高田市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-544136cb55f8",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "広域水道Ｃ 奥村・森本・サンテックＪＶへ 北葛線第２工区更新事業（ＤＢ方式） 落札金額約６０・１億円",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141642/",
+      "excerpt": "奈良県広域水道企業団広域水道センターが１１月１９日に開札した一般競争入札「北葛線第２工区更新事業」は奥村・森本・サンテックＪＶが６０億１０３１万円（設計９２３１万円、工事５９億１８００万円）（評価値１９・９６５）で落札した。入札書比較価格６０億１０６７万円（設計９２３１万円、工事",
+      "orderer": "県広域水道企業団",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-bb585ec93a09",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 １２月１１日まで参加受付 西九条佐保線ロングランプ橋下部",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141638/",
+      "excerpt": "奈良県建設産業課は「（都）西九条佐保線大安寺地区（仮称）ロングランプ橋橋梁下部工事（（仮称）奈良ＩＣ周辺整備補助街路事業）第８―１０―ＡＧ２―５号」に総合評価落札方式一般競争入札を適用して去る１日に公告した。入札参加申込書を１２月１１日まで、技術提案書を１２月１７日～２２日、入札",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-1fde75af1ec2",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "道路部 長大で業務が進む 自動運転等動向調査分析等業務",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141634/",
+      "excerpt": "近畿地方整備局道路部は、簡易公募型プロポーザル「Ｒ８自動運転サービス等の動向に関する調査分析等業務」について、長大大阪支社（大阪市西区新町）と１９７８万９０００円込（予定価格と同額）で契約を締結して委託、業務を進めている。 業務は、近畿管内の自動運転サービス（車両・運行状況等）の",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-d6957a003d1c",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "紀伊山系 アジア航測と契約締結 深層崩壊による被害想定調査業務",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141632/",
+      "excerpt": "近畿地方整備局紀伊山系砂防事務所は、簡易公募型プロポーザル「Ｒ８紀伊山系深層崩壊による被害想定調査業務」について、アジア航測大阪支店（大阪市北区天満橋）と３９９６万３０００円込（予定価格と同額）で契約を締結して委託、業務を進めている。 業務は、紀伊半島における深層崩壊による河道閉",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-f82340b45f03",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "オリコンで概略設計 一般国道１６９号最適路線検討 河合～前鬼の約９㌔㍍区間を対象に",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141629/",
+      "excerpt": "奈良県吉野土木事務所は、一般国道１６９号が抱える課題等の解消に向けて現況把握を行ってきており、令和９年夏にかけて道路の概略設計を行い、最適な路線を検討する。対象となるのは上北山村河合～下北山村前鬼の約９㌔㍍区間。 一般競争入札「一般国道１６９号概略設計委託（道路改良事業等基礎調査",
+      "orderer": "県吉野土木事務所",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-cb94428363f3",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建築安全推進課 １月２２日奈良公園バスタ 被災建築物危険度判定士講習会 １月８日まで先着順で参加受付",
+      "date": "2026-12-03",
+      "link": "https://shinpou-nara.com/141627/",
+      "excerpt": "奈良県県土マネジメント部まちづくり推進局建築安全推進課は、令和８年度「被災建築物応急危険度判定士養成講習会」及び判定士登録を、９年１月２２日に奈良公園バスターミナル（奈良市登大路町７６）レクチャーホールで開催する。 受講は無料で、受講申込を９年１月８日までＦＡＸまたはメールにより",
+      "orderer": "県地域デザイン推進局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-a17140f0963e",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Yahoo!ニュース",
+      "title": "収賄容疑の奈良市課長、同じ土木建設業者から複数回現金を受け取ったか…県警が勤務先の環境清美センターを捜索",
+      "date": "2026-12-03",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14X2NrY2M1MmFGek56Q2tkNS1IeEFTZ1VkTWVzWjJ4dGVCNlpsNHlfcjFpUzBJZk5lRWxfeUV5SEExekFqeHZIUkFNSkJVb3NjcVYtazNFQW82YTkzM1AyUjdxQVJwSmhsQUJJX1l1QmwyU2oxX0hvdFN5Q3lXaUE?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
     {
       "id": "news-52468be26dd7",
       "source": "constnews",
