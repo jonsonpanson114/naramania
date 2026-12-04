@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:41:56.077Z",
+  "generatedAt": "2026-12-04T04:44:14.256Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,145 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 88,
-      "kept": 27
+      "fetched": 64,
+      "kept": 23
     }
   ],
   "items": [
+    {
+      "id": "news-c24fb0366e1e",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "三都住建を特定／奈良工業高等学校跡地の売却／奈良県",
+      "date": "2026-12-04",
+      "link": "https://www.constnews.com/?p=162013",
+      "excerpt": "奈良県は、奈良工業高等学校跡地（奈良市）の敷地約６・３㌶を売却する公募型プロポーザルを実施し、三都住建（大阪市中央区）を受託者に特定した。４社が応募し、そのうち２社が辞退していた。戸建住宅地として整備する事業者を募集して…",
+      "orderer": "奈良県",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-75172f65281d",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "広域水道Ｃ １２月１５日まで参加受付 桜井浄水場榛原送水ポンプ更新など ９年１月１２日に開札",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141718/",
+      "excerpt": "奈良県広域水道企業団広域水道センターは桜井浄水場の榛原送水ポンプと榛原送水ポンプ棟電気設備の更新工事に総合評価落札方式一般競争入札を適用して去る３日に公告した。入札参加申込書を１２月１５日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を１２月２１日〜２５日に受け",
+      "orderer": "県広域水道企業団",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-a631178b57f8",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "中川・誠光ＪＶが落札 橿原運動公園埋蔵文化財発掘調査",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141716/",
+      "excerpt": "橿原市が去る１日に開札した一般競争入札「橿原運動公園再整備に伴う埋蔵文化財発掘調査委託業務」は中川組・誠光建設ＪＶが４億７００５万３０００円（入札書比較価格５億１６７２万５０００円）で落札した。他の参加者は宮下興業・南村組ＪＶ。 工事場所は雲梯町・慈明寺町。工事概要は埋蔵文化財発",
+      "orderer": "橿原市",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "中川組・誠光建設ＪＶ",
+          "amount": "4億7005万3000円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-e3a0621a1e4d",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "村本建設が落札 広陵中央公民館整備事業 工期９年１０月２９日",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141714/",
+      "excerpt": "広陵町が１１月１７日に開札した一般競争入札「広陵中央公民館整備事業第３５号」は村本建設が２億６４００万円（評価値４・４２８０３）で落札した。予定価格２億６７４７万円。参加は村本建設のみ。 工事場所は大字笠ほか。工事概要は広陵町ふるさと会館グリーンパレスＳ造５階建２７９２平方㍍、は",
+      "orderer": "広陵町",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "村本建設",
+          "amount": "2億6400万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-862533572c2a",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "奈良国道 建設環境研究所に委託 御所南ＩＣ周辺地区機能評価業務",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141712/",
+      "excerpt": "近畿地方整備局奈良国道事務所は、簡易公募型プロポーザル「Ｒ８大和御所道路御所南ＩＣ周辺地区機能評価業務」について建設環境研究所大阪支社（大阪市中央区南船場）と１６３７万９０００円込（予定価格と同額）で契約を締結して委託、業務を進めている。 業務は、京奈和自動車道（奈良県域）の直轄",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-1a1a770e1961",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県高校教育課 来秋までに地質調査 産業革新へ畝傍・磯城野高校を整備",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141710/",
+      "excerpt": "奈良県高校教育課は、産業イノベーション人材育成等に資するため畝傍と磯城野の高等学校を９年度～１０年度に、ともに予定工事費約１８億円で整備することにしており、来秋までに新築・改築工事に必要な詳細設計等の基礎資料を得るために地質調査を実施し、関連する資料の収集・整理・解析等を行う。 ",
+      "orderer": "県教育委員会",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-5a72405f68da",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "下水道マネジメント課 広域化・共同化計画の推進で し尿希釈水受入を検討 建設技術研究所に業務を委託 デジタル化推進へシステム共同化も",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141708/",
+      "excerpt": "奈良県県土マネジメント部下水道マネジメント課は、汚水処理事業の広域化・共同化を実施するに当たり、令和９年秋にかけて①汚水処理施設の統廃合のうちし尿希釈水の受入②下水道事業のデジタル化推進のうち管路台帳システムの共同化③下水道事業のデジタル化推進のうち広域運転管理システムの導入④維",
+      "orderer": "県土マネジメント部",
+      "results": [
+        {
+          "kind": "選定",
+          "contractor": "建設技術研究所"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-d7c8fb87513f",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "文科省 １２月１７日まで参加受付 高松塚古墳壁画展示設計施工",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141706/",
+      "excerpt": "文部科学省は、「高松塚古墳壁画保存管理公開活用施設（仮称）文化庁エリア展示設計施工等業務」に設計・施工一括タイプの公募型プロポーザル（ＷＴＯ適用）を適用して去る１日に公示した。担当は大臣官房会計課用度班契約第四係（電話０３―５２５３―４１１１内線３４０９）。 参加表明書を１２月１",
+      "orderer": "省庁",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
+    },
+    {
+      "id": "news-87e098142745",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "吉野 １２月１０日～１４日参加受付 飯貝浄水場浄水池築造工事",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141636/",
+      "excerpt": "奈良県広域水道企業団吉野事務所は「飯貝浄水場更新に伴う浄水池築造工事」に一般競争入札を適用して去る４日に公告した。入札参加資格申請書等を１２月１０日～１４日に受け付けて９年１月８日に開札する。 参加資格は▽土木１式工事の特定建設業許可▽吉野町建設工事入札参加資格者名簿に登録があり",
+      "orderer": "県広域水道企業団",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
     {
       "id": "news-d0c8f1b53e1f",
       "source": "shinpou",
