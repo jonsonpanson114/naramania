@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:41:18.491Z",
+  "generatedAt": "2026-12-04T02:59:27.383Z",
   "currentItemCount": 338,
   "checkedMunicipalities": [
     "奈良市",
@@ -76,9 +76,9 @@
     },
     {
       "municipality": "大和郡山市",
-      "rawCount": 242,
+      "rawCount": 245,
       "keptCount": 25,
-      "rejectedCount": 217,
+      "rejectedCount": 220,
       "keptAnnouncementCount": 3,
       "keptResultCount": 22,
       "warnings": [],
@@ -86,9 +86,9 @@
     },
     {
       "municipality": "葛城市",
-      "rawCount": 388,
+      "rawCount": 392,
       "keptCount": 25,
-      "rejectedCount": 363,
+      "rejectedCount": 367,
       "keptAnnouncementCount": 0,
       "keptResultCount": 25,
       "warnings": [],
@@ -96,9 +96,9 @@
     },
     {
       "municipality": "五條市",
-      "rawCount": 267,
+      "rawCount": 270,
       "keptCount": 33,
-      "rejectedCount": 234,
+      "rejectedCount": 237,
       "keptAnnouncementCount": 3,
       "keptResultCount": 30,
       "warnings": [],
@@ -106,9 +106,9 @@
     },
     {
       "municipality": "御所市",
-      "rawCount": 15,
+      "rawCount": 18,
       "keptCount": 1,
-      "rejectedCount": 14,
+      "rejectedCount": 17,
       "keptAnnouncementCount": 0,
       "keptResultCount": 1,
       "warnings": [],
@@ -300,7 +300,7 @@
       },
       {
         "municipality": "五條市",
-        "snapshotCount": 267,
+        "snapshotCount": 270,
         "expectedCount": 33,
         "matchedCount": 33,
         "missingCount": 0,
@@ -333,7 +333,7 @@
       },
       {
         "municipality": "葛城市",
-        "snapshotCount": 388,
+        "snapshotCount": 392,
         "expectedCount": 25,
         "matchedCount": 25,
         "missingCount": 0,
@@ -344,7 +344,7 @@
       },
       {
         "municipality": "大和郡山市",
-        "snapshotCount": 242,
+        "snapshotCount": 245,
         "expectedCount": 25,
         "matchedCount": 25,
         "missingCount": 0,
@@ -531,7 +531,7 @@
       },
       {
         "municipality": "御所市",
-        "snapshotCount": 15,
+        "snapshotCount": 18,
         "expectedCount": 1,
         "matchedCount": 1,
         "missingCount": 0,
