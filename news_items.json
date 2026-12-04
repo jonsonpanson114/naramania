@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:10:31.585Z",
+  "generatedAt": "2026-12-04T18:15:30.877Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 81,
-      "kept": 31
+      "fetched": 83,
+      "kept": 33
     }
   ],
   "items": [
@@ -413,6 +413,18 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RUGhoei1YTV9Ha294YmNmVVIwNmFKeFB6Vlp3c0N3ZzFzTXdBcm1CbUxCSlZqSC1DaUVpdEg5VWg2cFRsYy1IU2p3dUFZTUE4QTU1SGRCVkJUZ3hVaDdXaWNzclB2RWpWdGJsS0Q1Wlg3aVhxcHZB?oc=5",
       "category": "construction",
       "relevanceScore": 10,
+      "results": []
+    },
+    {
+      "id": "news-1023d3afa0a9",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Infoseek",
+      "title": "4年前から業者と癒着か...奈良市課長が複数回現金を受け取った疑い ごみ処理施設工事めぐる汚職事件",
+      "date": "2026-12-02",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91NHYzaVVVOVlWTkJrLV9JTkhIcXJlNnVtdExtcEdFaXMtQ1R6QmFTT1ZGaFlHMW1LejI4RFAxdUc5TWxvcHZBblphRnBoQzNMUGVKbDZuT2QtN2I4?oc=5",
+      "category": "construction",
+      "relevanceScore": 6,
       "results": []
     },
     {
