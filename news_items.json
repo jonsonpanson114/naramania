@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:44:14.256Z",
+  "generatedAt": "2026-12-04T11:10:31.585Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 64,
-      "kept": 23
+      "fetched": 81,
+      "kept": 31
     }
   ],
   "items": [
@@ -186,6 +186,70 @@
       "relevanceScore": 14
     },
     {
+      "id": "news-7ec2263cddd4",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "日建連 １０月 建設受注は１兆８８５０億円 前年同月比２６・８増、近畿も３７・３％増",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141768/",
+      "excerpt": "日本建設業連合会（日建連）が発表した１０月分の会員企業（９２社）対象受注調査結果によると、総受注額は１兆８８５０億円となり、前年同月比２６・８％増と増加に転じた。内訳を見ると、国内受注は１兆８５８０億円で同２９・８％増、海外受注は２７０億円で同５１・８％減となった。 発注者別では",
+      "orderer": "団体",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-f7a5147e993b",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "奈良県プレキャストコンクリート協会 奈良県コンクリート製品協会 県との情報交換会を開催",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141763/",
+      "excerpt": "奈良県プレキャストコンクリート協会と奈良県コンクリート製品協会は１１月１１日、奈良県県土マネジメント部技術管理課との「情報交換会」を奈良県コンベンションセンター（奈良市三条大路）で開催した。４年ぶりの開催となった今回は、同課による「県産品の活用促進」についての講演を基に、県内産建",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-aded694f11dc",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "遊び場の充実や公園等の治安改善など 市こども計画（素案）パブコメ",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141741/",
+      "excerpt": "大和高田市は「第１期大和高田市こども計画（素案）」に係るパブリックコメントの結果を公表した。今回の募集では36件の意見が提出された。遊び場・公園・公共施設等の環境整備等に関する意見では、交通の便は良いものの公園の環境整備（草刈りや清掃・遊具の設置）や雨天時の屋内遊び場の不足、商業",
+      "orderer": "大和高田市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-cc1389cfdcfb",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "９年１月８日まで参加受付 応援寄附金推進事業中間業務",
+      "date": "2026-12-04",
+      "link": "https://shinpou-nara.com/141739/",
+      "excerpt": "五條市は公募型プロポーザルにて「ふるさと五條市応援寄附金推進事業中間業務委託」を公告した。参加資格確認書の提出期限が９年１月８日、企画提案書等の提出期限が１月18日、選定委員会を１月26日に実施し下旬に事業者を選定する予定。提案上限額は５８５０万円、委託期間は12年３月31日。 ",
+      "orderer": "五條市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-dc2141a3443b",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Yahoo!ニュース",
+      "title": "ごみ処理施設の修繕めぐり贈賄か 土木建設業者の男性を書類送検（奈良テレビ放送）",
+      "date": "2026-12-04",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95ZEN4OW8tdEpOTC1xRHJmZGJEX0ZzNG9aMkVFb2wwUmNYUVZlUnF2OWxrUUg3dVZhel9WNTBIaWpfN0F1cUltSWdhQmxmaGNyTTRVRnZIRldHTzVtV05mckZheEdRdFh1MWlfdlQwNlZ0c2NnajJDSmdleEM3ZTg?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
       "id": "news-d0c8f1b53e1f",
       "source": "shinpou",
       "sourceLabel": "建設新報",
@@ -310,6 +374,18 @@
       "title": "収賄容疑の奈良市課長、同じ土木建設業者から複数回現金を受け取ったか…県警が勤務先の環境清美センターを捜索",
       "date": "2026-12-03",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14X2NrY2M1MmFGek56Q2tkNS1IeEFTZ1VkTWVzWjJ4dGVCNlpsNHlfcjFpUzBJZk5lRWxfeUV5SEExekFqeHZIUkFNSkJVb3NjcVYtazNFQW82YTkzM1AyUjdxQVJwSmhsQUJJX1l1QmwyU2oxX0hvdFN5Q3lXaUE?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-972cf334014c",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "47NEWS",
+      "title": "ほかほか笑顔に 奈良県天川村・薬湯センター「みずはの湯」 改修終わり 12月4日再開",
+      "date": "2026-12-03",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ENE84NG9VcHlkUzRjNk5WTUpiQVJMQVZYdm5KekNHM3luRlZfbWFyYkx3ZGl1YUxJYnJFdlVZRm5wMmxscGdGbTJCMA?oc=5",
       "category": "construction",
       "relevanceScore": 8,
       "results": []
@@ -665,6 +741,18 @@
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlR2pMMWFJdmNFQWRLQWdjeVVYbHpmQ1dnNTZzWmtuZks1cDRTTnNQZkN6RmVVZzA5b2FBYU1rc2EwZTdEOExvQlBkVnRwdEJ3MGc4VEJYRWJoeE5nZ3oyYjItUXF6SW5ob2dVWnhnd1ZGd2dHekE?oc=5",
       "category": "construction",
       "relevanceScore": 10,
+      "results": []
+    },
+    {
+      "id": "news-c4dbd01aba70",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "ktv.jp",
+      "title": "【速報】奈良市の53歳幹部職員を逮捕 市のごみ処理工場の修繕工事の業者選定にあたり便宜図り現金20万円を受け取った疑い",
+      "date": "2026-12-01",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE15UDUtZDlJTm4ydmhudmd6QVVkMkloMXg0WnVFSDQ5TVNfTVdQS3lEZnFSRG11NEJobFpKSFhhZnJUbFd4OGluc1NMZlJ1TzdHaGZkQQ?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
       "results": []
     },
     {
