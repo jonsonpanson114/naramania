@@ -1297,7 +1297,9 @@
       "announcementDate": "2026-11-02",
       "biddingDate": "2026-12-03",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "受付中",
+      "status": "落札",
+      "winningContractor": "株式会社彩都建築設計",
+      "winnerType": "設計事務所",
       "brief": {
         "checkedAt": "2026-11-06T07:57:29.452Z",
         "found": true,
@@ -1432,42 +1434,6 @@
       }
     },
     {
-      "id": "nara-city-0000002347",
-      "municipality": "奈良市",
-      "title": "西部生涯スポーツセンタートイレ改修に伴う建築設計業務委託",
-      "type": "コンサル",
-      "announcementDate": "2026-05-27",
-      "biddingDate": "2026-05-27",
-      "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
-      "winningContractor": "岡田建築設計事務所",
-      "winnerType": "設計事務所",
-      "brief": {
-        "checkedAt": "2026-11-06T13:18:17.995Z",
-        "found": true,
-        "price": "5,291,000円(税抜)",
-        "qualification": "一般競争入札 / 建築関係建設コンサルタント"
-      }
-    },
-    {
-      "id": "nara-city-0000002345",
-      "municipality": "奈良市",
-      "title": "第１０号市営住宅解体工事に伴う建築設計業務委託",
-      "type": "コンサル",
-      "announcementDate": "2026-05-27",
-      "biddingDate": "2026-05-27",
-      "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
-      "winningContractor": "株式会社ＵＬＴＲＡ　Ｃ",
-      "winnerType": "ゼネコン",
-      "brief": {
-        "checkedAt": "2026-11-06T13:11:34.795Z",
-        "found": true,
-        "price": "5,799,000円(税抜)",
-        "qualification": "一般競争入札 / 建築関係建設コンサルタント"
-      }
-    },
-    {
       "id": "nara-city-0000002440",
       "municipality": "奈良市",
       "title": "佐保バンビーホーム新築に伴う建築設計業務委託",
@@ -1496,7 +1462,7 @@
       "biddingDate": "2026-12-02",
       "link": "https://www.city.kashihara.nara.jp/jigyosha/nyusatsu_keiyaku/1/7/12149.html",
       "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001272.pdf",
-      "status": "受付中",
+      "status": "受付終了",
       "winnerType": "設計事務所",
       "constructionPeriod": "契約日の翌日から令和9年3月31日まで",
       "description": "畝傍南小学校 プールろ過装置修繕業務",
@@ -1524,7 +1490,7 @@
       "biddingDate": "2026-12-02",
       "link": "https://www.city.kashihara.nara.jp/jigyosha/nyusatsu_keiyaku/1/7/12149.html",
       "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001271.pdf",
-      "status": "受付中",
+      "status": "受付終了",
       "winnerType": "設計事務所",
       "estimatedPrice": "非公表",
       "constructionPeriod": "契約日の翌日から令和9年3月31日まで",
@@ -5305,7 +5271,7 @@
       "biddingDate": "2026-05-18",
       "link": "https://tawaramoto.efftis.jp/PPI/Public/PPUBC00100",
       "status": "落札",
-      "winningContractor": "村本建設(株)奈良本店",
+      "winningContractor": "村本建設 (株) 奈良本店",
       "brief": {
         "checkedAt": "2026-11-06T13:31:25.993Z",
         "found": true,

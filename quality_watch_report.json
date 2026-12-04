@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T12:02:57.857Z",
-  "qualityGeneratedAt": "2026-12-04T12:02:53.818Z",
-  "itemCount": 338,
+  "generatedAt": "2026-12-04T14:40:05.121Z",
+  "qualityGeneratedAt": "2026-12-04T14:35:55.595Z",
+  "itemCount": 336,
   "resultFollowUp": {
-    "totalCount": 20,
+    "totalCount": 19,
     "highCount": 13,
     "mediumCount": 3,
-    "lowCount": 4,
+    "lowCount": 3,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
       {
@@ -27,10 +27,6 @@
       },
       {
         "municipality": "五條市",
-        "count": 1
-      },
-      {
-        "municipality": "奈良市",
         "count": 1
       }
     ],
@@ -520,15 +516,15 @@
         "municipality": "奈良市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 11,
+        "totalCount": 9,
         "requiredLinkIncludes": [
           "nara.efftis.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "nara.efftis.jp": 11
+          "nara.efftis.jp": 9
         },
-        "message": "奈良市: 11件 (公告1/結果10) / sources OK"
+        "message": "奈良市: 9件 (公告0/結果9) / sources OK"
       },
       {
         "municipality": "橿原市",

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T12:03:00.978Z",
+  "generatedAt": "2026-12-04T14:40:05.923Z",
   "checkedMunicipalityCount": 24,
-  "expectedItemCount": 338,
-  "matchedItemCount": 338,
+  "expectedItemCount": 336,
+  "matchedItemCount": 336,
   "missingItemCount": 0,
   "duplicateTitleGroupCount": 24,
   "duplicateTitleItemCount": 53,
@@ -107,17 +107,6 @@
       "status": "ok"
     },
     {
-      "municipality": "奈良市",
-      "snapshotCount": 11,
-      "expectedCount": 11,
-      "matchedCount": 11,
-      "missingCount": 0,
-      "duplicateTitleGroupCount": 0,
-      "duplicateTitleItemCount": 0,
-      "missingItems": [],
-      "status": "ok"
-    },
-    {
       "municipality": "桜井市",
       "snapshotCount": 10,
       "expectedCount": 10,
@@ -133,6 +122,17 @@
       "snapshotCount": 10,
       "expectedCount": 10,
       "matchedCount": 10,
+      "missingCount": 0,
+      "duplicateTitleGroupCount": 0,
+      "duplicateTitleItemCount": 0,
+      "missingItems": [],
+      "status": "ok"
+    },
+    {
+      "municipality": "奈良市",
+      "snapshotCount": 9,
+      "expectedCount": 9,
+      "matchedCount": 9,
       "missingCount": 0,
       "duplicateTitleGroupCount": 0,
       "duplicateTitleItemCount": 0,
