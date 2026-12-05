@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:15:30.877Z",
+  "generatedAt": "2026-12-05T03:44:03.371Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,22 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 83,
-      "kept": 33
+      "fetched": 87,
+      "kept": 31
     }
   ],
   "items": [
+    {
+      "id": "news-751b1e418862",
+      "source": "naranp",
+      "sourceLabel": "奈良新聞",
+      "title": "奈良市、製品プラや使用済み紙おむつ 分別・再資源化強化へ リサイクル拠点整備検討",
+      "date": "2026-12-05",
+      "link": "https://www.nara-np.co.jp/news/20261205211704.html",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
     {
       "id": "news-c24fb0366e1e",
       "source": "constnews",
