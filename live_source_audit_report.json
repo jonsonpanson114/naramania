@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:39:54.749Z",
+  "generatedAt": "2026-12-07T10:58:58.203Z",
   "currentItemCount": 336,
   "checkedMunicipalities": [
     "奈良市",
@@ -32,7 +32,7 @@
     "奈良県"
   ],
   "scraperErrorCount": 0,
-  "transientWarningCount": 1,
+  "transientWarningCount": 0,
   "scraperResults": [
     {
       "municipality": "奈良市",
@@ -56,33 +56,29 @@
     },
     {
       "municipality": "生駒市",
-      "rawCount": 0,
-      "keptCount": 0,
-      "rejectedCount": 0,
+      "rawCount": 240,
+      "keptCount": 27,
+      "rejectedCount": 213,
       "keptAnnouncementCount": 0,
-      "keptResultCount": 0,
-      "warnings": [
-        "[生駒市] EPI 情報公開サービス停止中のため取得をスキップします。"
-      ],
+      "keptResultCount": 27,
+      "warnings": [],
       "errors": []
     },
     {
       "municipality": "大和高田市",
-      "rawCount": 35,
+      "rawCount": 223,
       "keptCount": 0,
-      "rejectedCount": 35,
+      "rejectedCount": 223,
       "keptAnnouncementCount": 0,
       "keptResultCount": 0,
-      "warnings": [
-        "一時的な取得失敗（次回再試行）: [大和高田市] EPIがサービス停止中のため取得をスキップしました(サイト側の一時停止。次回実行で復帰します)"
-      ],
+      "warnings": [],
       "errors": []
     },
     {
       "municipality": "大和郡山市",
-      "rawCount": 245,
+      "rawCount": 246,
       "keptCount": 25,
-      "rejectedCount": 220,
+      "rejectedCount": 221,
       "keptAnnouncementCount": 3,
       "keptResultCount": 22,
       "warnings": [],
@@ -90,21 +86,21 @@
     },
     {
       "municipality": "葛城市",
-      "rawCount": 266,
-      "keptCount": 15,
-      "rejectedCount": 251,
+      "rawCount": 392,
+      "keptCount": 25,
+      "rejectedCount": 367,
       "keptAnnouncementCount": 0,
-      "keptResultCount": 15,
+      "keptResultCount": 25,
       "warnings": [],
       "errors": []
     },
     {
       "municipality": "五條市",
-      "rawCount": 66,
-      "keptCount": 15,
-      "rejectedCount": 51,
+      "rawCount": 270,
+      "keptCount": 33,
+      "rejectedCount": 237,
       "keptAnnouncementCount": 3,
-      "keptResultCount": 12,
+      "keptResultCount": 30,
       "warnings": [],
       "errors": []
     },
@@ -130,24 +126,21 @@
     },
     {
       "municipality": "桜井市",
-      "rawCount": 4,
-      "keptCount": 2,
-      "rejectedCount": 2,
+      "rawCount": 131,
+      "keptCount": 9,
+      "rejectedCount": 122,
       "keptAnnouncementCount": 2,
-      "keptResultCount": 0,
-      "warnings": [
-        "[桜井市] EPIがサービス停止中のため取得をスキップしました(サイト側の一時停止。次回実行で復帰します)",
-        "桜井市: 取得4件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
-      ],
+      "keptResultCount": 7,
+      "warnings": [],
       "errors": []
     },
     {
       "municipality": "宇陀市",
-      "rawCount": 0,
-      "keptCount": 0,
-      "rejectedCount": 0,
-      "keptAnnouncementCount": 0,
-      "keptResultCount": 0,
+      "rawCount": 128,
+      "keptCount": 19,
+      "rejectedCount": 109,
+      "keptAnnouncementCount": 1,
+      "keptResultCount": 18,
       "warnings": [],
       "errors": []
     },
@@ -173,11 +166,11 @@
     },
     {
       "municipality": "香芝市",
-      "rawCount": 12,
-      "keptCount": 9,
-      "rejectedCount": 3,
+      "rawCount": 159,
+      "keptCount": 26,
+      "rejectedCount": 133,
       "keptAnnouncementCount": 5,
-      "keptResultCount": 4,
+      "keptResultCount": 21,
       "warnings": [],
       "errors": []
     },
@@ -245,23 +238,23 @@
     },
     {
       "municipality": "斑鳩町",
-      "rawCount": 48,
+      "rawCount": 37,
       "keptCount": 2,
-      "rejectedCount": 46,
+      "rejectedCount": 35,
       "keptAnnouncementCount": 2,
       "keptResultCount": 0,
       "warnings": [
-        "斑鳩町: 取得48件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
+        "斑鳩町: 取得37件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
       ],
       "errors": []
     },
     {
       "municipality": "三郷町",
-      "rawCount": 93,
-      "keptCount": 0,
-      "rejectedCount": 93,
-      "keptAnnouncementCount": 0,
-      "keptResultCount": 0,
+      "rawCount": 188,
+      "keptCount": 10,
+      "rejectedCount": 178,
+      "keptAnnouncementCount": 1,
+      "keptResultCount": 9,
       "warnings": [],
       "errors": []
     },
@@ -288,11 +281,11 @@
   ],
   "coverage": {
     "checkedMunicipalityCount": 24,
-    "expectedItemCount": 181,
-    "matchedItemCount": 181,
+    "expectedItemCount": 289,
+    "matchedItemCount": 289,
     "missingItemCount": 0,
-    "duplicateTitleGroupCount": 18,
-    "duplicateTitleItemCount": 39,
+    "duplicateTitleGroupCount": 32,
+    "duplicateTitleItemCount": 73,
     "results": [
       {
         "municipality": "橿原市",
@@ -306,13 +299,68 @@
         "status": "ok"
       },
       {
+        "municipality": "五條市",
+        "snapshotCount": 270,
+        "expectedCount": 33,
+        "matchedCount": 33,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 9,
+        "duplicateTitleItemCount": 23,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "生駒市",
+        "snapshotCount": 240,
+        "expectedCount": 27,
+        "matchedCount": 27,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 0,
+        "duplicateTitleItemCount": 0,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "香芝市",
+        "snapshotCount": 159,
+        "expectedCount": 26,
+        "matchedCount": 26,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 4,
+        "duplicateTitleItemCount": 9,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "葛城市",
+        "snapshotCount": 392,
+        "expectedCount": 25,
+        "matchedCount": 25,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 5,
+        "duplicateTitleItemCount": 10,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
         "municipality": "大和郡山市",
-        "snapshotCount": 245,
+        "snapshotCount": 246,
         "expectedCount": 25,
         "matchedCount": 25,
         "missingCount": 0,
         "duplicateTitleGroupCount": 3,
         "duplicateTitleItemCount": 9,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "宇陀市",
+        "snapshotCount": 128,
+        "expectedCount": 19,
+        "matchedCount": 19,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 0,
+        "duplicateTitleItemCount": 0,
         "missingItems": [],
         "status": "ok"
       },
@@ -328,28 +376,6 @@
         "status": "ok"
       },
       {
-        "municipality": "葛城市",
-        "snapshotCount": 266,
-        "expectedCount": 15,
-        "matchedCount": 15,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 4,
-        "duplicateTitleItemCount": 8,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
-        "municipality": "五條市",
-        "snapshotCount": 66,
-        "expectedCount": 15,
-        "matchedCount": 15,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 1,
-        "duplicateTitleItemCount": 2,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
         "municipality": "高取町",
         "snapshotCount": 53,
         "expectedCount": 15,
@@ -357,6 +383,17 @@
         "missingCount": 0,
         "duplicateTitleGroupCount": 0,
         "duplicateTitleItemCount": 0,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "三郷町",
+        "snapshotCount": 188,
+        "expectedCount": 10,
+        "matchedCount": 10,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 1,
+        "duplicateTitleItemCount": 2,
         "missingItems": [],
         "status": "ok"
       },
@@ -372,8 +409,8 @@
         "status": "ok"
       },
       {
-        "municipality": "香芝市",
-        "snapshotCount": 12,
+        "municipality": "桜井市",
+        "snapshotCount": 131,
         "expectedCount": 9,
         "matchedCount": 9,
         "missingCount": 0,
@@ -471,19 +508,8 @@
         "status": "ok"
       },
       {
-        "municipality": "桜井市",
-        "snapshotCount": 4,
-        "expectedCount": 2,
-        "matchedCount": 2,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 0,
-        "duplicateTitleItemCount": 0,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
         "municipality": "斑鳩町",
-        "snapshotCount": 48,
+        "snapshotCount": 37,
         "expectedCount": 2,
         "matchedCount": 2,
         "missingCount": 0,
@@ -515,41 +541,8 @@
         "status": "ok"
       },
       {
-        "municipality": "宇陀市",
-        "snapshotCount": 0,
-        "expectedCount": 0,
-        "matchedCount": 0,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 0,
-        "duplicateTitleItemCount": 0,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
-        "municipality": "三郷町",
-        "snapshotCount": 93,
-        "expectedCount": 0,
-        "matchedCount": 0,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 0,
-        "duplicateTitleItemCount": 0,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
-        "municipality": "生駒市",
-        "snapshotCount": 0,
-        "expectedCount": 0,
-        "matchedCount": 0,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 0,
-        "duplicateTitleItemCount": 0,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
         "municipality": "大和高田市",
-        "snapshotCount": 35,
+        "snapshotCount": 223,
         "expectedCount": 0,
         "matchedCount": 0,
         "missingCount": 0,
