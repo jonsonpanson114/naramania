@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T22:37:13.893Z",
-  "totalRejected": 649,
+  "generatedAt": "2026-12-07T02:18:36.031Z",
+  "totalRejected": 648,
   "totalBorderlineRescued": 53,
   "byMunicipality": {
     "奈良県": {
-      "rejected": 649,
+      "rejected": 648,
       "borderlineRescued": 53
     }
   },
@@ -3974,16 +3974,6 @@
       "matchedKeywords": [
         "地質",
         "調査"
-      ]
-    },
-    {
-      "municipality": "奈良県",
-      "title": "一般国道１６８号 神野工区 地質調査業務委託（緊急自然災害防止対策事業） ７４０－委２",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "地質",
-        "調査",
-        "国道"
       ]
     },
     {
