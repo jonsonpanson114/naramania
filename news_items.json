@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:02:23.081Z",
+  "generatedAt": "2026-12-07T23:10:00.247Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,12 +46,22 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 73,
-      "kept": 25,
-      "error": "Request failed with status code 429"
+      "fetched": 90,
+      "kept": 24
     }
   ],
   "items": [
+    {
+      "id": "news-0f0cc4179b93",
+      "source": "naranp",
+      "sourceLabel": "奈良新聞",
+      "title": "半世紀の役目終える 利便性追求した設計、暮らし支えた工夫",
+      "date": "2026-12-08",
+      "link": "https://www.nara-np.co.jp/news/20261208210220.html",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
     {
       "id": "news-fa4e2e6b24a5",
       "source": "naranp",
