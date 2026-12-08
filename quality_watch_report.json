@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-07T18:43:46.732Z",
-  "qualityGeneratedAt": "2026-12-07T18:39:31.320Z",
+  "generatedAt": "2026-12-08T02:59:54.614Z",
+  "qualityGeneratedAt": "2026-12-08T02:59:50.695Z",
   "itemCount": 336,
   "resultFollowUp": {
-    "totalCount": 20,
+    "totalCount": 19,
     "highCount": 13,
-    "mediumCount": 7,
+    "mediumCount": 6,
     "lowCount": 0,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
       {
         "municipality": "奈良県",
-        "count": 10
+        "count": 9
       },
       {
         "municipality": "大淀町",
@@ -510,7 +510,7 @@
         "sourceCounts": {
           "ppi.ebid-kouji-gyoumu.pref.nara.jp": 70
         },
-        "message": "奈良県: 70件 (公告11/結果59) / sources OK"
+        "message": "奈良県: 70件 (公告10/結果60) / sources OK"
       },
       {
         "municipality": "奈良市",
