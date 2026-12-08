@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:10:00.247Z",
+  "generatedAt": "2026-12-08T07:49:21.074Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 90,
-      "kept": 24
+      "fetched": 87,
+      "kept": 23
     }
   ],
   "items": [
@@ -61,6 +61,89 @@
       "category": "construction",
       "relevanceScore": 8,
       "results": []
+    },
+    {
+      "id": "news-93d3d1711ae4",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 １２月１７日まで参加受付 アクティブアリーナ利活用方法検討",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141805/",
+      "excerpt": "奈良県建設産業課は「（仮称）アクティブアリーナ利活用方法等検討業務委託第０１０―委４号」に総合評価落札方式一般競争入札を適用して去る８日に公告した。入札参加申込書を１２月１７日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を１２月２３日〜９年１月８日に受け付けて",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-2f400d17e4f3",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 １２月１８日まで参加受付 国道１６５号橿原跨線橋橋梁補修",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141802/",
+      "excerpt": "奈良県建設産業課は「一般国道１６５号橿原跨線橋橋梁補修工事（道路メンテナンス（橋梁））第３―Ｍ―４―２号」に総合評価落札方式一般競争入札を適用して去る８日に公告した。入札参加申込書を１２月１８日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を１２月２４日〜９年１",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-de3935165bbf",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "１２月１６日まで参加受付 萬歳橋（洞川）橋梁架設工事",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141800/",
+      "excerpt": "天川村は「萬歳橋橋梁架設工事産建第０８―３２号」に条件付一般競争入札を適用して去る３日に公告した。入札参加資格確認申請書等を１２月１６日まで受け付けて１２月２３日に開札する。 参加資格は▽建設業法の規定による特定建設業許可を受けていること▽建設業法に規定する土木１式（プレストレス",
+      "orderer": "天川村",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-eb0a63c28db6",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "道路部 長大と契約を締結 道路巡回支援資料作成等業務",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141798/",
+      "excerpt": "近畿地方整備局道路部は、簡易公募型プロポーザル「Ｒ８近畿地方整備局道路巡回支援資料作成等業務」について、長大大阪支社（大阪市西区新町）と１７９１万９０００円込（予定価格と同額２―２０―６）で契約を締結して委託、業務を進めている。 業務は、道路巡回のさらなる業務効率化のため、道路巡",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-238b50b0d3b2",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県畜産課 松嶋測量に業務委託 家畜保健衛生所薬事研究Ｃ測量 再編整備基本計画はＵＲで策定進む",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141795/",
+      "excerpt": "奈良県食農部畜産課は、老朽化及び耐震性の不足により改修等の対応が必要となっている家畜保健衛生所業務第二課（御所市南十三）等の整備に当たり、別途発注している「奈良県家畜保健衛生所・薬事研究センター再編整備基本計画策定業務委託」に必要となる測量等を行う。 一般競争入札「家畜保健衛生所",
+      "orderer": "県食と農の振興部",
+      "results": [
+        {
+          "kind": "選定",
+          "contractor": "松嶋測量"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 18
+    },
+    {
+      "id": "news-3343eed06862",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "まちづくり推進課 吉野町と包括協定締結 「龍門地区」のまちづくり 旧吉野北小学校を活用して 庁舎機能一部と土木事務所",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141792/",
+      "excerpt": "奈良県土マネジメント部まちづくり推進局まちづくり推進課は、吉野町と龍門地区についてまちづくりに関する包括協定を締結した。今後、相互に情報や意見の交換に努め、龍門地区のまちづくりについて協働で検討や取組みを進めて、基本構想の策定をめざす。 県と市町村とのまちづくりに関する連携協定は",
+      "orderer": "県地域デザイン推進局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
     },
     {
       "id": "news-fa4e2e6b24a5",
