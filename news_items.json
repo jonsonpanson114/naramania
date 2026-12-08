@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:48:48.895Z",
+  "generatedAt": "2026-12-08T21:30:25.881Z",
   "sources": [
     {
       "id": "constnews",
@@ -23,7 +23,7 @@
       "id": "decn",
       "label": "建設工業新聞",
       "fetched": 30,
-      "kept": 0
+      "kept": 1
     },
     {
       "id": "kensetsu",
@@ -47,10 +47,21 @@
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
       "fetched": 86,
-      "kept": 22
+      "kept": 23
     }
   ],
   "items": [
+    {
+      "id": "news-0b8993b8dc1d",
+      "source": "naranp",
+      "sourceLabel": "奈良新聞",
+      "title": "当時の先端行く空間 シンプルかつ洗練 次代の「あこがれ」施設も期待",
+      "date": "2026-12-09",
+      "link": "https://www.nara-np.co.jp/news/20261209205906.html",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
     {
       "id": "news-0f0cc4179b93",
       "source": "naranp",
@@ -222,6 +233,18 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 12
+    },
+    {
+      "id": "news-3f33bfa209e1",
+      "source": "decn",
+      "sourceLabel": "建設工業新聞",
+      "title": "所論諸論／杉岡秀紀／揺らぐ外部環境と底力が問われる日本",
+      "date": "2026-12-08",
+      "link": "https://www.decn.co.jp/?p=190469",
+      "excerpt": "２０２６年も年の瀬が近づいてきた。恒例の１年のニュースを振り返りたい。 １月は、安倍元首相銃撃事件の山上徹也被告に、奈良地裁が無期懲役を言い渡した。事件に一つの区切りがついたとはいえ、暴力によって自らの主張を実現しようとする行為は断じて許されまい。 ２月は、衆院選で自民党が３１６",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 4
     },
     {
       "id": "news-fa4e2e6b24a5",
