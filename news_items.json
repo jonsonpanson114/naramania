@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:49:21.074Z",
+  "generatedAt": "2026-12-08T14:48:48.895Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 87,
-      "kept": 23
+      "fetched": 86,
+      "kept": 22
     }
   ],
   "items": [
@@ -144,6 +144,84 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 10
+    },
+    {
+      "id": "news-f583f1ed09cd",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "近畿地整 ８年（１２月以降）建設コンサル発注手続予定 業務地が奈良県内の主な案件一覧 ９年４月１日以降契約、発注者支援業務など４１件",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141865/",
+      "excerpt": "近畿地方整備局は１２月以降に発注手続きを予定する令和９年度の建設コンサルタント業務等の発注見通しを明らかにした。港湾空港関係を除く予定価格２００万円超の業務が対象で、発注者支援業務等や行政事務補助業務、施設点検補助業務等が含まれる。このうち業務地が奈良県内の主な業務は次の通り（表",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
+    },
+    {
+      "id": "news-c05974a21a20",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "ムスブＨＤ 新体制初の清掃活動 結束新たに創業の地を美化",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141859/",
+      "excerpt": "240人体制で行った清掃ボランティア＝11月15日、広陵町平尾の村本建設奈良本店駐車場 今年６月に設立されたムスブホールディングス（大阪市天王寺区、久米生泰社長）がこのほど、広陵町内で恒例の「広陵町清掃ボランティア活動」を実施した。同町は、主要事業会社である村本建設（同、高貝和弘",
+      "orderer": "企業",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-070c149c93d8",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "下水道等の維持管理や公共施設マネジメント 第５次総合計画基本計画（案）",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141855/",
+      "excerpt": "田原本町は「田原本町第５次総合計画基本計画（案）」についてのパブリックコメントを実施する。計画素案はホームページまたは町役場（企画財政課、くつろぎスペース）、青垣生涯学習センター、道の駅レスティ唐古・鍵で閲覧に供する。意見の受付は９年１月５日までで、持参または郵便、ＦＡＸ、電子メ",
+      "orderer": "田原本町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-6a01e7f64a8c",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "川上村漁業協同組合を選定 白川渡オートキャンプ場",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141853/",
+      "excerpt": "川上村は、白川渡オートキャンプ場の指定管理候補者に川上村漁業協同組合を選定した。指定期間は13年３月31日。指定管理の対象となる白川渡オートキャンプ場は、大字白川渡地先紀ノ川水系吉野川に位置し敷地面積２万８７８６・26平方㍍、主な施設として管理棟１棟、炊事棟１棟、炊事兼便所棟１棟",
+      "orderer": "川上村",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-bb9217c3e680",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "10年度～11年度に整備工事予定 国スポ等開催予定施設整備基本構想",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141834/",
+      "excerpt": "桜井市は「第85回国民スポーツ大会・第30回全国パラスポーツ大会開催予定施設整備基本構想」を策定した。令和13年に奈良県において開催予定の第85回国民スポーツ大会・第30回全国パラスポーツ大会（国スポ等）のうち、国民スポーツ大会で芝運動公園運動場及び総合体育館がソフトボールの成年",
+      "orderer": "桜井市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-61bd5024b08e",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "９年１月18日～29日受付 三郷町指名願い",
+      "date": "2026-12-08",
+      "link": "https://shinpou-nara.com/141832/",
+      "excerpt": "三郷町は、令和９年度入札参加資格審査申請の建設工事または測量及び建設コンサルタント等を令和９年１月18日～29日に郵送で受け付ける。有効期間は９年度の１年間。問い合わせと提出先はまちづくり推進課（０７４５―７３―２１０１）。",
+      "orderer": "三郷町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
     },
     {
       "id": "news-fa4e2e6b24a5",
