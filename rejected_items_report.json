@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:02:47.715Z",
+  "generatedAt": "2026-12-09T05:21:59.821Z",
   "totalRejected": 651,
   "totalBorderlineRescued": 55,
   "byMunicipality": {
@@ -831,15 +831,6 @@
     },
     {
       "municipality": "奈良県",
-      "title": "一般国道１６８号 小規模附属物点検業務委託（公共施設等適正管理推進事業（標識）） 第２４５－委－１号",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "標識",
-        "国道"
-      ]
-    },
-    {
-      "municipality": "奈良県",
       "title": "一般国道１６９号 小規模附属物点検業務委託（公共施設等適正管理推進事業） 第４４５－委－１号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -859,6 +850,15 @@
       "title": "主要地方道奈良生駒線 小規模附属物点検業務委託（公共施設等適正管理推進事業他） 第１４５－委－１他号",
       "reason": "no_architecture_context",
       "matchedKeywords": []
+    },
+    {
+      "municipality": "奈良県",
+      "title": "一般国道１６８号 小規模附属物点検業務委託（公共施設等適正管理推進事業（標識）） 第２４５－委－１号",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "標識",
+        "国道"
+      ]
     },
     {
       "municipality": "奈良県",
@@ -2993,15 +2993,6 @@
     },
     {
       "municipality": "奈良県",
-      "title": "初瀬ダム 堆砂測量業務委託（ダム維持 他） ＣＤ－１－委－４他",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "ダム",
-        "測量"
-      ]
-    },
-    {
-      "municipality": "奈良県",
       "title": "大池川他 測量業務委託（緊急自然災害防止対策事業債対象事業（臨時・特別））第 Ｎ－１０７－委－１他 号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -3039,6 +3030,15 @@
       "matchedKeywords": [
         "河川",
         "護岸",
+        "測量"
+      ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "初瀬ダム 堆砂測量業務委託（ダム維持 他） ＣＤ－１－委－４他",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "ダム",
         "測量"
       ]
     },
