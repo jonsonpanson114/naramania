@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:21:59.821Z",
+  "generatedAt": "2026-12-09T06:36:04.998Z",
   "totalRejected": 651,
   "totalBorderlineRescued": 55,
   "byMunicipality": {
@@ -831,14 +831,6 @@
     },
     {
       "municipality": "奈良県",
-      "title": "一般国道１６９号 小規模附属物点検業務委託（公共施設等適正管理推進事業） 第４４５－委－１号",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "国道"
-      ]
-    },
-    {
-      "municipality": "奈良県",
       "title": "中和幹線 小規模附属物点検業務委託（公共施設等適正管理推進事業（標識）他） 第３４５－委１他号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -857,6 +849,14 @@
       "reason": "exclusion_keyword",
       "matchedKeywords": [
         "標識",
+        "国道"
+      ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "一般国道１６９号 小規模附属物点検業務委託（公共施設等適正管理推進事業） 第４４５－委－１号",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
         "国道"
       ]
     },
