@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:14:18.810Z",
+  "generatedAt": "2026-12-10T00:17:27.039Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,7 +46,7 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 81,
+      "fetched": 82,
       "kept": 21
     }
   ],
@@ -663,6 +663,18 @@
       "title": "奈良市の53歳課長を収賄容疑で逮捕 業者に便宜図った見返りに現金20万円受け取った疑い 市のごみ処理施設の修繕工事契約めぐり",
       "date": "2026-12-02",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SblBVdmhoU3VRa3ctczZ1RWktUjVZSXBCOFNQem5DaDM3Skw4NXdzU09KYkYxTW9jbjBXTXh5U1B0Y1phdjBFTmRrZ3RwMFlNOGN1Mnlhc0h6ektiVE1SY2JjN1o4Wnc?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
+    {
+      "id": "news-34415a969f87",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Infoseek",
+      "title": "奈良市の53歳課長を収賄容疑で逮捕 業者に便宜図った見返りに現金20万円受け取った疑い 市のごみ処理施設の修繕工事契約めぐり｜Infoseekニュース",
+      "date": "2026-12-02",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IRGpyQ2MzQmUzMEZKRXJvT1QxcWF4YkVOMVNqa1dwRllvTXRwNXpuWGlyRnppQTd1OW1LT2VqQjNvbVlmMjNXd280VHNzOXBQRFVRYTZ2Zk5hNHo1?oc=5",
       "category": "construction",
       "relevanceScore": 10,
       "results": []
