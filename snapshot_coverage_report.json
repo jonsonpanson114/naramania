@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T12:00:53.244Z",
+  "generatedAt": "2026-12-10T15:25:21.857Z",
   "checkedMunicipalityCount": 24,
   "expectedItemCount": 339,
   "matchedItemCount": 339,
   "missingItemCount": 0,
   "duplicateTitleGroupCount": 24,
-  "duplicateTitleItemCount": 53,
+  "duplicateTitleItemCount": 55,
   "results": [
     {
       "municipality": "奈良県",
@@ -30,6 +30,17 @@
       "status": "ok"
     },
     {
+      "municipality": "高取町",
+      "snapshotCount": 28,
+      "expectedCount": 28,
+      "matchedCount": 28,
+      "missingCount": 0,
+      "duplicateTitleGroupCount": 7,
+      "duplicateTitleItemCount": 20,
+      "missingItems": [],
+      "status": "ok"
+    },
+    {
       "municipality": "生駒市",
       "snapshotCount": 27,
       "expectedCount": 27,
@@ -37,17 +48,6 @@
       "missingCount": 0,
       "duplicateTitleGroupCount": 0,
       "duplicateTitleItemCount": 0,
-      "missingItems": [],
-      "status": "ok"
-    },
-    {
-      "municipality": "高取町",
-      "snapshotCount": 26,
-      "expectedCount": 26,
-      "matchedCount": 26,
-      "missingCount": 0,
-      "duplicateTitleGroupCount": 7,
-      "duplicateTitleItemCount": 18,
       "missingItems": [],
       "status": "ok"
     },
@@ -129,17 +129,6 @@
       "status": "ok"
     },
     {
-      "municipality": "奈良市",
-      "snapshotCount": 9,
-      "expectedCount": 9,
-      "matchedCount": 9,
-      "missingCount": 0,
-      "duplicateTitleGroupCount": 0,
-      "duplicateTitleItemCount": 0,
-      "missingItems": [],
-      "status": "ok"
-    },
-    {
       "municipality": "広陵町",
       "snapshotCount": 7,
       "expectedCount": 7,
@@ -152,6 +141,17 @@
     },
     {
       "municipality": "三宅町",
+      "snapshotCount": 7,
+      "expectedCount": 7,
+      "matchedCount": 7,
+      "missingCount": 0,
+      "duplicateTitleGroupCount": 0,
+      "duplicateTitleItemCount": 0,
+      "missingItems": [],
+      "status": "ok"
+    },
+    {
+      "municipality": "奈良市",
       "snapshotCount": 7,
       "expectedCount": 7,
       "matchedCount": 7,

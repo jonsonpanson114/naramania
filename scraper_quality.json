@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-10T12:00:41.319Z",
+  "generatedAt": "2026-12-10T15:20:26.448Z",
   "source": "daily_scrape",
   "municipalityLastScraped": {
-    "奈良市": "2026-12-09T20:13:15.929Z",
-    "橿原市": "2026-12-09T20:13:15.929Z",
-    "生駒市": "2026-12-09T20:13:15.929Z",
-    "大和高田市": "2026-12-09T20:13:15.929Z",
-    "大和郡山市": "2026-12-09T20:13:15.929Z",
-    "葛城市": "2026-12-09T20:13:15.929Z",
-    "五條市": "2026-12-09T20:13:15.929Z",
-    "御所市": "2026-12-09T20:13:15.929Z",
-    "天理市": "2026-12-09T20:13:15.929Z",
-    "桜井市": "2026-12-09T20:13:15.929Z",
-    "宇陀市": "2026-12-09T20:13:15.929Z",
-    "田原本町": "2026-12-09T20:13:15.929Z",
-    "広陵町": "2026-12-09T20:13:15.929Z",
-    "香芝市": "2026-12-09T20:13:15.929Z",
-    "川西町": "2026-12-09T20:13:15.929Z",
-    "山添村": "2026-12-09T20:13:15.929Z",
-    "平群町": "2026-12-09T20:13:15.929Z",
-    "三宅町": "2026-12-09T20:13:15.929Z",
-    "安堵町": "2026-12-09T20:13:15.929Z",
-    "高取町": "2026-12-09T20:13:15.929Z",
-    "斑鳩町": "2026-12-09T20:13:15.929Z",
-    "三郷町": "2026-12-09T20:13:15.929Z",
-    "王寺町": "2026-12-09T20:13:15.929Z",
-    "大淀町": "2026-12-09T20:13:15.929Z",
+    "奈良市": "2026-12-10T15:20:26.448Z",
+    "橿原市": "2026-12-10T15:20:26.448Z",
+    "生駒市": "2026-12-10T15:20:26.448Z",
+    "大和高田市": "2026-12-10T15:20:26.448Z",
+    "大和郡山市": "2026-12-10T15:20:26.448Z",
+    "葛城市": "2026-12-10T15:20:26.448Z",
+    "五條市": "2026-12-10T15:20:26.448Z",
+    "御所市": "2026-12-10T15:20:26.448Z",
+    "天理市": "2026-12-10T15:20:26.448Z",
+    "桜井市": "2026-12-10T15:20:26.448Z",
+    "宇陀市": "2026-12-10T15:20:26.448Z",
+    "田原本町": "2026-12-10T15:20:26.448Z",
+    "広陵町": "2026-12-10T15:20:26.448Z",
+    "香芝市": "2026-12-10T15:20:26.448Z",
+    "川西町": "2026-12-10T15:20:26.448Z",
+    "山添村": "2026-12-10T15:20:26.448Z",
+    "平群町": "2026-12-10T15:20:26.448Z",
+    "三宅町": "2026-12-10T15:20:26.448Z",
+    "安堵町": "2026-12-10T15:20:26.448Z",
+    "高取町": "2026-12-10T15:20:26.448Z",
+    "斑鳩町": "2026-12-10T15:20:26.448Z",
+    "三郷町": "2026-12-10T15:20:26.448Z",
+    "王寺町": "2026-12-10T15:20:26.448Z",
+    "大淀町": "2026-12-10T15:20:26.448Z",
     "奈良県": "2026-12-10T12:00:41.319Z"
   },
-  "scrapedCount": 74,
+  "scrapedCount": 1727,
   "keptCount": 339,
-  "rejectedCount": 1,
+  "rejectedCount": 1555,
   "oldestAnnouncementDate": "2025-02-02",
-  "latestAnnouncementDate": "2026-12-09",
+  "latestAnnouncementDate": "2026-12-10",
   "municipalityCount": 24,
   "municipalityAudit": {
     "expectedMunicipalityCount": 25,
@@ -55,13 +55,13 @@
         "changeFromPrevious": 0
       },
       {
-        "municipality": "生駒市",
-        "count": 27,
-        "changeFromPrevious": 0
+        "municipality": "高取町",
+        "count": 28,
+        "changeFromPrevious": 2
       },
       {
-        "municipality": "高取町",
-        "count": 26,
+        "municipality": "生駒市",
+        "count": 27,
         "changeFromPrevious": 0
       },
       {
@@ -100,11 +100,6 @@
         "changeFromPrevious": 0
       },
       {
-        "municipality": "奈良市",
-        "count": 9,
-        "changeFromPrevious": 0
-      },
-      {
         "municipality": "広陵町",
         "count": 7,
         "changeFromPrevious": 0
@@ -113,6 +108,11 @@
         "municipality": "三宅町",
         "count": 7,
         "changeFromPrevious": 0
+      },
+      {
+        "municipality": "奈良市",
+        "count": 7,
+        "changeFromPrevious": -2
       },
       {
         "municipality": "川西町",
@@ -165,8 +165,73 @@
         "changeFromPrevious": 0
       }
     ],
-    "retainedFromPrevious": [],
-    "issues": []
+    "retainedFromPrevious": [
+      "生駒市",
+      "葛城市",
+      "五條市",
+      "桜井市",
+      "宇陀市",
+      "香芝市",
+      "高取町",
+      "三郷町"
+    ],
+    "issues": [
+      {
+        "municipality": "生駒市",
+        "level": "warning",
+        "message": "[生駒市] EPI 情報公開サービス停止中のため取得をスキップします。"
+      },
+      {
+        "municipality": "生駒市",
+        "level": "warning",
+        "message": "[生駒市] 部分取得エラーのため既存データ 27件を維持しています (new kept=0)"
+      },
+      {
+        "municipality": "大和高田市",
+        "level": "error",
+        "message": "[大和高田市] EPIがサービス停止中のため取得をスキップしました(サイト側の一時停止。次回実行で復帰します)"
+      },
+      {
+        "municipality": "葛城市",
+        "level": "warning",
+        "message": "[葛城市] 取得件数が急減したため既存データ 10件を維持しつつ、新規 15件を反映しています (baseline=25)"
+      },
+      {
+        "municipality": "五條市",
+        "level": "warning",
+        "message": "[五條市] 取得件数が急減したため既存データ 8件を維持しつつ、新規 15件を反映しています (baseline=22)"
+      },
+      {
+        "municipality": "桜井市",
+        "level": "warning",
+        "message": "[桜井市] EPIがサービス停止中のため取得をスキップしました(サイト側の一時停止。次回実行で復帰します)"
+      },
+      {
+        "municipality": "桜井市",
+        "level": "warning",
+        "message": "[桜井市] 部分取得エラーのため既存データ 10件を維持しています (new kept=2)"
+      },
+      {
+        "municipality": "宇陀市",
+        "level": "warning",
+        "message": "[宇陀市] 取得件数が急減したため既存データ 19件を維持しつつ、新規 0件を反映しています (baseline=19)"
+      },
+      {
+        "municipality": "香芝市",
+        "level": "warning",
+        "message": "[香芝市] 取得件数が急減したため既存データ 12件を維持しつつ、新規 9件を反映しています (baseline=21)"
+      },
+      {
+        "municipality": "高取町",
+        "level": "warning",
+        "message": "[高取町] 取得件数が急減したため既存データ 13件を維持しつつ、新規 15件を反映しています (baseline=26)"
+      },
+      {
+        "municipality": "三郷町",
+        "level": "warning",
+        "message": "[三郷町] 取得件数が急減したため既存データ 3件を維持しつつ、新規 0件を反映しています (baseline=3)"
+      }
+    ]
   },
   "dateAudit": {
     "announcementAfterBiddingCount": 0,
@@ -234,14 +299,14 @@
         },
         "status": "ok",
         "severity": "error",
-        "totalCount": 9,
+        "totalCount": 7,
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "nara.efftis.jp": 9
+          "nara.efftis.jp": 7
         },
-        "announcementCount": 0,
-        "resultCount": 9,
-        "message": "奈良市: 9件 (公告0/結果9) / sources OK"
+        "announcementCount": 6,
+        "resultCount": 1,
+        "message": "奈良市: 7件 (公告6/結果1) / sources OK"
       },
       {
         "expectation": {
@@ -620,14 +685,14 @@
         },
         "status": "ok",
         "severity": "error",
-        "totalCount": 26,
+        "totalCount": 28,
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "town.takatori.nara.jp": 26
+          "town.takatori.nara.jp": 28
         },
-        "announcementCount": 0,
+        "announcementCount": 2,
         "resultCount": 26,
-        "message": "高取町: 26件 (公告0/結果26) / sources OK"
+        "message": "高取町: 28件 (公告2/結果26) / sources OK"
       },
       {
         "expectation": {
@@ -737,6 +802,7 @@
     "itemsWithDescription": 86,
     "intelligenceExtractedCount": 85,
     "geminiExtractedCount": 85,
-    "taggedCount": 85
+    "taggedCount": 85,
+    "lastAugmentedAt": "2026-12-10T15:25:11.374Z"
   }
 }

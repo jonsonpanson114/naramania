@@ -1342,29 +1342,11 @@
   ],
   "奈良市": [
     {
-      "id": "nara-city-0000002706",
-      "municipality": "奈良市",
-      "title": "中央体育館屋根改修に伴う建築設計業務委託",
-      "type": "コンサル",
-      "announcementDate": "2026-11-02",
-      "biddingDate": "2026-12-03",
-      "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
-      "winningContractor": "株式会社彩都建築設計",
-      "winnerType": "設計事務所",
-      "brief": {
-        "checkedAt": "2026-11-06T07:57:29.452Z",
-        "found": true,
-        "price": "4,087,000円(税抜)",
-        "qualification": "一般競争入札 / 建築関係建設コンサルタント"
-      }
-    },
-    {
       "id": "nara-city-0000002676",
       "municipality": "奈良市",
       "title": "東市コミュニティスポーツ会館トイレ改修工事",
       "type": "建築",
-      "announcementDate": "2026-10-15",
+      "announcementDate": "2026-11-06",
       "biddingDate": "2026-11-06",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
       "status": "落札",
@@ -1378,6 +1360,23 @@
       }
     },
     {
+      "id": "nara-city-0000002706",
+      "municipality": "奈良市",
+      "title": "中央体育館屋根改修に伴う建築設計業務委託",
+      "type": "コンサル",
+      "announcementDate": "2026-11-02",
+      "biddingDate": "2026-12-03",
+      "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
+      "status": "受付終了",
+      "winningContractor": "株式会社彩都建築設計",
+      "brief": {
+        "checkedAt": "2026-11-06T07:57:29.452Z",
+        "found": true,
+        "price": "4,087,000円(税抜)",
+        "qualification": "一般競争入札 / 建築関係建設コンサルタント"
+      }
+    },
+    {
       "id": "nara-city-0000002688",
       "municipality": "奈良市",
       "title": "青和バンビーホーム他１ホーム増築に伴う建築設計業務委託",
@@ -1385,9 +1384,8 @@
       "announcementDate": "2026-10-15",
       "biddingDate": "2026-11-19",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
+      "status": "受付終了",
       "winningContractor": "ＣＩＭパブリックファシリティーズ＆アソシエイツ株式会社",
-      "winnerType": "ゼネコン",
       "brief": {
         "checkedAt": "2026-11-06T07:57:38.467Z",
         "found": true,
@@ -1403,9 +1401,8 @@
       "announcementDate": "2026-10-15",
       "biddingDate": "2026-11-19",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
+      "status": "受付終了",
       "winningContractor": "簑原建築設計事務所",
-      "winnerType": "設計事務所",
       "brief": {
         "checkedAt": "2026-11-06T07:57:44.505Z",
         "found": true,
@@ -1421,9 +1418,8 @@
       "announcementDate": "2026-09-15",
       "biddingDate": "2026-10-21",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
+      "status": "受付終了",
       "winningContractor": "株式会社アーバンパイオニア設計",
-      "winnerType": "設計事務所",
       "brief": {
         "checkedAt": "2026-11-06T07:57:54.144Z",
         "found": true,
@@ -1439,49 +1435,12 @@
       "announcementDate": "2026-07-15",
       "biddingDate": "2026-08-27",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
+      "status": "受付終了",
       "winningContractor": "岡田建築設計事務所",
-      "winnerType": "設計事務所",
       "brief": {
         "checkedAt": "2026-11-06T07:58:21.103Z",
         "found": true,
         "price": "3,286,000円(税抜)",
-        "qualification": "一般競争入札 / 建築関係建設コンサルタント"
-      }
-    },
-    {
-      "id": "nara-city-0000002349",
-      "municipality": "奈良市",
-      "title": "南部生涯スポーツセンタートイレ改修に伴う建築設計業務委託",
-      "type": "コンサル",
-      "announcementDate": "2026-05-27",
-      "biddingDate": "2026-05-27",
-      "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
-      "winningContractor": "株式会社システムクリエイト",
-      "winnerType": "ゼネコン",
-      "brief": {
-        "checkedAt": "2026-11-06T13:18:04.093Z",
-        "found": true,
-        "price": "2,680,000円(税抜)",
-        "qualification": "一般競争入札 / 建築関係建設コンサルタント"
-      }
-    },
-    {
-      "id": "nara-city-0000002348",
-      "municipality": "奈良市",
-      "title": "鴻ノ池コートトイレ改修に伴う建築設計業務委託",
-      "type": "コンサル",
-      "announcementDate": "2026-05-27",
-      "biddingDate": "2026-05-27",
-      "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
-      "winningContractor": "株式会社建綜研",
-      "winnerType": "ゼネコン",
-      "brief": {
-        "checkedAt": "2026-11-06T13:18:10.076Z",
-        "found": true,
-        "price": "4,898,000円(税抜)",
         "qualification": "一般競争入札 / 建築関係建設コンサルタント"
       }
     },
@@ -1493,9 +1452,8 @@
       "announcementDate": "2026-05-01",
       "biddingDate": "2026-06-04",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
+      "status": "受付終了",
       "winningContractor": "株式会社システムクリエイト",
-      "winnerType": "ゼネコン",
       "brief": {
         "checkedAt": "2026-11-06T13:11:26.359Z",
         "found": true,
@@ -5323,7 +5281,7 @@
       "biddingDate": "2026-05-18",
       "link": "https://tawaramoto.efftis.jp/PPI/Public/PPUBC00100",
       "status": "落札",
-      "winningContractor": "村本建設(株) 奈良本店",
+      "winningContractor": "村本建設(株)奈良本店",
       "brief": {
         "checkedAt": "2026-11-06T13:31:25.993Z",
         "found": true,
@@ -5879,6 +5837,26 @@
     }
   ],
   "高取町": [
+    {
+      "id": "高取町-2026-12-10-町営住宅空家修繕工事監理業務",
+      "municipality": "高取町",
+      "title": "町営住宅空家修繕工事監理業務",
+      "type": "コンサル",
+      "announcementDate": "2026-12-10",
+      "biddingDate": "2026-12-24",
+      "link": "https://www.town.takatori.nara.jp/contents_detail.php?co=cat&frmId=2738&frmCd=2-6-0-0-0",
+      "status": "受付中"
+    },
+    {
+      "id": "高取町-2026-12-10-町営住宅空家修繕工事",
+      "municipality": "高取町",
+      "title": "町営住宅空家修繕工事",
+      "type": "建築",
+      "announcementDate": "2026-12-10",
+      "biddingDate": "2026-12-24",
+      "link": "https://www.town.takatori.nara.jp/contents_detail.php?co=cat&frmId=2738&frmCd=2-6-0-0-0",
+      "status": "受付中"
+    },
     {
       "id": "高取町-2026-09-29-公営住宅丹生谷第1団地屋根葺替等改修工事監理業務",
       "municipality": "高取町",

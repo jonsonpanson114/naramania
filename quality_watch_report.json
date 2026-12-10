@@ -1,17 +1,21 @@
 {
-  "generatedAt": "2026-12-10T12:00:48.218Z",
-  "qualityGeneratedAt": "2026-12-10T12:00:41.319Z",
+  "generatedAt": "2026-12-10T15:25:20.679Z",
+  "qualityGeneratedAt": "2026-12-10T15:20:26.448Z",
   "itemCount": 339,
   "resultFollowUp": {
-    "totalCount": 19,
-    "highCount": 13,
-    "mediumCount": 6,
+    "totalCount": 25,
+    "highCount": 21,
+    "mediumCount": 4,
     "lowCount": 0,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
       {
         "municipality": "奈良県",
         "count": 9
+      },
+      {
+        "municipality": "奈良市",
+        "count": 6
       },
       {
         "municipality": "大淀町",
@@ -33,7 +37,7 @@
     "samples": [
       {
         "priority": "high",
-        "ageDays": 233,
+        "ageDays": 234,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-79dc14038b",
@@ -49,8 +53,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 226,
-        "reason": "開札日から226日経過",
+        "ageDays": 227,
+        "reason": "開札日から227日経過",
         "item": {
           "id": "kashiba-web-f9a78168",
           "municipality": "香芝市",
@@ -65,8 +69,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 198,
-        "reason": "開札日から198日経過",
+        "ageDays": 199,
+        "reason": "開札日から199日経過",
         "item": {
           "id": "kashiba-web-1bf7b65a",
           "municipality": "香芝市",
@@ -81,7 +85,23 @@
       },
       {
         "priority": "high",
-        "ageDays": 178,
+        "ageDays": 190,
+        "reason": "開札日から190日経過",
+        "item": {
+          "id": "nara-city-0000002440",
+          "municipality": "奈良市",
+          "title": "佐保バンビーホーム新築に伴う建築設計業務委託",
+          "status": "受付終了",
+          "announcementDate": "2026-05-01",
+          "biddingDate": "2026-06-04",
+          "winningContractor": "株式会社システムクリエイト",
+          "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
+          "pdfUrl": null
+        }
+      },
+      {
+        "priority": "high",
+        "ageDays": 179,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-46ab50dbc8",
@@ -97,8 +117,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 175,
-        "reason": "開札日から175日経過",
+        "ageDays": 176,
+        "reason": "開札日から176日経過",
         "item": {
           "id": "nara-pref-29001013060020260055",
           "municipality": "奈良県",
@@ -113,8 +133,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 156,
-        "reason": "開札日から156日経過",
+        "ageDays": 157,
+        "reason": "開札日から157日経過",
         "item": {
           "id": "nara-pref-29005007060120260015",
           "municipality": "奈良県",
@@ -129,8 +149,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 153,
-        "reason": "開札日から153日経過",
+        "ageDays": 154,
+        "reason": "開札日から154日経過",
         "item": {
           "id": "kashiba-web-65a0eda8",
           "municipality": "香芝市",
@@ -145,8 +165,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 146,
-        "reason": "開札日から146日経過",
+        "ageDays": 147,
+        "reason": "開札日から147日経過",
         "item": {
           "id": "nara-pref-29005007060120260018",
           "municipality": "奈良県",
@@ -161,33 +181,17 @@
       },
       {
         "priority": "high",
-        "ageDays": 76,
-        "reason": "開札日から76日経過",
+        "ageDays": 106,
+        "reason": "開札日から106日経過",
         "item": {
-          "id": "nara-pref-29001013401020260007",
-          "municipality": "奈良県",
-          "title": "令和８年度秋津県営住宅55・56棟軒裏落下防止対策工事",
+          "id": "nara-city-0000002593",
+          "municipality": "奈良市",
+          "title": "庁舎中央棟地下書庫内部改修に伴う建築設計業務委託",
           "status": "受付終了",
-          "announcementDate": "2026-08-28",
-          "biddingDate": "2026-09-25",
-          "winningContractor": null,
-          "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013401020260007&gamenMode=0",
-          "pdfUrl": null
-        }
-      },
-      {
-        "priority": "high",
-        "ageDays": 57,
-        "reason": "開札日から57日経過",
-        "item": {
-          "id": "nara-pref-29004060025020260077",
-          "municipality": "奈良県",
-          "title": "香芝警察署箸尾駐在所解体撤去工事 設計委託",
-          "status": "受付終了",
-          "announcementDate": "2026-09-17",
-          "biddingDate": "2026-10-14",
-          "winningContractor": null,
-          "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29004060025020260077&gamenMode=0",
+          "announcementDate": "2026-07-15",
+          "biddingDate": "2026-08-27",
+          "winningContractor": "岡田建築設計事務所",
+          "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
           "pdfUrl": null
         }
       }
@@ -516,15 +520,15 @@
         "municipality": "奈良市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 9,
+        "totalCount": 7,
         "requiredLinkIncludes": [
           "nara.efftis.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "nara.efftis.jp": 9
+          "nara.efftis.jp": 7
         },
-        "message": "奈良市: 9件 (公告0/結果9) / sources OK"
+        "message": "奈良市: 7件 (公告6/結果1) / sources OK"
       },
       {
         "municipality": "橿原市",
@@ -788,15 +792,15 @@
         "municipality": "高取町",
         "status": "ok",
         "severity": "error",
-        "totalCount": 26,
+        "totalCount": 28,
         "requiredLinkIncludes": [
           "town.takatori.nara.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "town.takatori.nara.jp": 26
+          "town.takatori.nara.jp": 28
         },
-        "message": "高取町: 26件 (公告0/結果26) / sources OK"
+        "message": "高取町: 28件 (公告2/結果26) / sources OK"
       },
       {
         "municipality": "斑鳩町",
