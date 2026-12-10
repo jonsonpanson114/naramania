@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:17:27.039Z",
+  "generatedAt": "2026-12-10T10:37:21.400Z",
   "sources": [
     {
       "id": "constnews",
@@ -22,7 +22,7 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 30,
+      "fetched": 24,
       "kept": 0
     },
     {
@@ -46,11 +46,175 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 82,
-      "kept": 21
+      "fetched": 74,
+      "kept": 23
     }
   ],
   "items": [
+    {
+      "id": "news-bada465598ff",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "多機能複合型未来拠点施設整備基本計画策定支援で公募型プロポ／申請書を２４日まで受付／高取町",
+      "date": "2026-12-10",
+      "link": "https://www.constnews.com/?p=162182",
+      "excerpt": "奈良県高取町は１０日、「（仮称）高取町多機能複合型未来拠点施設整備基本計画策定支援業務」の公募型プロポーザルを再々公告した。申請書を２４日まで総務課で持参、郵送、電子メールのいずれかによって受け付ける。提案書を２５日から…",
+      "orderer": "高取町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-8f3c5468f022",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "プール施設の老朽化等に意見 町こども計画（素案）",
+      "date": "2026-12-10",
+      "link": "https://shinpou-nara.com/141966/",
+      "excerpt": "田原本町は「田原本町こども計画（素案）」のパブリックコメントの結果と町側の考え方を公表した。今回提出意見は７件で、計画の実施段階で参考とするものとされている。 提出された意見には、雨天時も使用できる室内の居場所に関して、公共施設の開放に加え町内の民間事業者等の既存屋内施設との連携",
+      "orderer": "田原本町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-c84143f3a1a3",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "アサヒ広告社を選定 観光案内看板情報更新に関する業務",
+      "date": "2026-12-10",
+      "link": "https://shinpou-nara.com/141964/",
+      "excerpt": "吉野町は公募型プロポーザル「観光案内看板情報更新に関する業務」にて、アサヒ広告社を委託候補者に選定した。委託期間は９年２月26日。 同業務は、吉野山エリアにおける観光案内看板の老朽化や視認性の低下、デザインの不統一及び多言語対応の不足といった課題を解消することが目的。景観や地域特",
+      "orderer": "吉野町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 4
+    },
+    {
+      "id": "news-ffa1ce9de47b",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "パスコを選定 藤原宮跡ガイダンス方針作成",
+      "date": "2026-12-10",
+      "link": "https://shinpou-nara.com/141962/",
+      "excerpt": "橿原市は、公募型プロポーザル「藤原宮跡ガイダンス方針作成業務委託」にて、パスコを委託事業者に選定した。事業期間は９年３月31日。同業務は、令和７年度に同市が策定した「特別史跡藤原宮跡保存活用計画」との整合を図り、市内の関連する観光資源及び近隣の世界遺産構成資産との連携にも配慮し、",
+      "orderer": "橿原市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-a548921b5cca",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 上香建設が落札 馬見丘陵公園大野沢橋橋梁改修工事",
+      "date": "2026-12-10",
+      "link": "https://shinpou-nara.com/141923/",
+      "excerpt": "奈良県建設産業課が１１月１１日に開札（１２月１４日に契約予定）の一般競争入札「馬見丘陵公園大野沢橋橋梁改修工事（補助都市計画公園事業（防災・安全））第２―７０―Ｂ２―５号」は上香建設が１億２９５８万１０００円（評価値８１・８４０）で落札した。入札書比較価格１億４２８９万８０００円",
+      "orderer": "県土マネジメント部",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "上香建設",
+          "amount": "1億2958万1000円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 18
+    },
+    {
+      "id": "news-cf09eaefefb5",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "安堵 １２月２５日まで参加受付 安堵町配水場廃止管路整備工事 ９年１月２２日に開札",
+      "date": "2026-12-10",
+      "link": "https://shinpou-nara.com/141920/",
+      "excerpt": "奈良県広域水道企業団安堵事務所は「安堵町配水場の廃止に伴う管路整備工事」に一般競争入札を適用して去る９日に公告した。入札参加資格確認申請書等を１２月２５日まで、入札書を９年１月２１日まで受け付けて９年１月２２日に開札する。 参加資格は▽安堵町入札参加資格者名簿（建設工事等）に登録",
+      "orderer": "県広域水道企業団",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-0985d11673b2",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 １２月２１日まで参加受付 二階堂と桜井高校トイレ環境改善",
+      "date": "2026-12-10",
+      "link": "https://shinpou-nara.com/141918/",
+      "excerpt": "奈良県建設産業課は二階堂高校と桜井高校のトイレ環境改善整備工事に総合評価落札方式一般競争入札を適用して去る９日に公告した。入札参加申込書を１２月２１日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を１２月２５日～９年１月１２日に受け付けて９年１月１３日に開札する",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-18744592d78b",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "都市再生機構 アセット活用部技術支援業務 １月１２日まで参加意思受付 賃貸宅地等の品質・ＣＳ対応",
+      "date": "2026-12-10",
+      "link": "https://shinpou-nara.com/141916/",
+      "excerpt": "独立行政法人都市再生機構西日本支社は、アセット活用部における業務の円滑な施行に当たり、多岐に亘る業務（計画調整、換地手続き、移転補償、造成工事等）がそれぞれに密接に関連したなかで、多くの関係者（権利者、公共団体、関係機関等）との調整・交渉が不可欠であることに留意した業務実施を必要",
+      "orderer": "独立行政法人",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-c7202dc68996",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県病院マネジメント課 県道大和高田斑鳩線道路改良 ミズハで橋梁地質調査 新西和医療センター移転整備 １３年頃の移転開院をめざす",
+      "date": "2026-12-10",
+      "link": "https://shinpou-nara.com/141912/",
+      "excerpt": "奈良県福祉医療部医療政策局病院マネジメント課は、１３年頃の移転開院をめざしている新西和医療センター整備に伴い、県道大和高田斑鳩線の改良を行う計画で橋梁の詳細設計を行うための基礎資料となる橋梁設置箇所における地層・地質を把握するための調査を令和８年度に実施する。 一般競争入札「新西",
+      "orderer": "県福祉医療部",
+      "results": [
+        {
+          "kind": "選定",
+          "contractor": "よりミズハ"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-c90790d260f0",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "公明党",
+      "title": "経済建設委員会・予算委員会分科会に出席します : ブログ : 奈良県生駒市議会議員 山下かずや",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPM2xsZ281S2lhcm1qcm1fT2sySHU2VzVxS2lfY3l6MzZXbVBDaXZac0gwTUJXNHhTTWRoOUwzWWpocDE4UGNNcl85T2EyUEtodHllSUVhbkJ0eGF5WG1kYnJ4Y0dwNkdxdFpJbVM5UmlSMU5iZ21UcFVYZ2QyZG5NbzZ2UENueG1ZT25xdlEzSk1VRWgtVXo3dmdWQXZuZS1GeGFNU3FESDIwaXdkN2FVWXZFakVmNDY3ZmVjY1BDM203dERNN0F5U3ZaeEY2cUF4NmtPSUc2X0NpdzJZREc3OVFLWmdtSUpDQTBFN092MTRZbW82d3M1SzFfOVZJU1FVZlQwY0xaMHhyblhLUzdSWGNSbThMQ19JbEVsSEZlem5PT1ZjajRYTmxSZFZHZVpZUnJVU1E2MmxIdmpJbzBxYlJtYVhzcUZRcFRreWRNYkFDUnYxRTNET2pvd28wQWZuYmh5R1RkbWQ0bTRBUEYxVFc2RXctdw?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-24821f7eff23",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "ニュース「奈良の声」",
+      "title": "城下外堀の面影、ため池姿消し公園に 奈良県大和郡山市、道路建設で 歴史示す説明板設置",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51YndXQUxfWXZaY1Z3MGM4VHd6RGxqR25pQkxLNm1fYjBRTm90UEp0QmxWdE5ablFZQ0hhc3d3aHhlWUtZVXhKdHhsVTBWYk5XQVRRUXZNR3Q?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-abba44c911a6",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "FNNプライムオンライン",
+      "title": "「銅線盗むため」建替工事中の小学校敷地に侵入 19歳と20歳のアルバイト従業員の男を逮捕 銅線25kgその場で発見、19歳は現行犯逮捕 逃げた20歳も警察に出頭 奈良",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QLV9WYVk4T3BmcU5oQ0FhN0lwS2paR2pjUGxnNk1NelpHMkE1Y2xaU0ZiUkgzaGt1d1RyWTVzbjc4N21ORGs1d2tmTjFaQQ?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
     {
       "id": "news-0b8993b8dc1d",
       "source": "naranp",
