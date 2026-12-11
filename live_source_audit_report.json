@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:20:30.720Z",
+  "generatedAt": "2026-12-11T21:42:52.246Z",
   "currentItemCount": 344,
   "checkedMunicipalities": [
     "奈良市",
@@ -36,11 +36,11 @@
   "scraperResults": [
     {
       "municipality": "奈良市",
-      "rawCount": 0,
-      "keptCount": 0,
-      "rejectedCount": 0,
-      "keptAnnouncementCount": 0,
-      "keptResultCount": 0,
+      "rawCount": 108,
+      "keptCount": 16,
+      "rejectedCount": 92,
+      "keptAnnouncementCount": 7,
+      "keptResultCount": 9,
       "warnings": [],
       "errors": []
     },
@@ -153,11 +153,11 @@
     },
     {
       "municipality": "田原本町",
-      "rawCount": 0,
-      "keptCount": 0,
-      "rejectedCount": 0,
+      "rawCount": 81,
+      "keptCount": 3,
+      "rejectedCount": 78,
       "keptAnnouncementCount": 0,
-      "keptResultCount": 0,
+      "keptResultCount": 3,
       "warnings": [],
       "errors": []
     },
@@ -288,11 +288,11 @@
   ],
   "coverage": {
     "checkedMunicipalityCount": 24,
-    "expectedItemCount": 162,
-    "matchedItemCount": 162,
+    "expectedItemCount": 181,
+    "matchedItemCount": 181,
     "missingItemCount": 0,
-    "duplicateTitleGroupCount": 11,
-    "duplicateTitleItemCount": 25,
+    "duplicateTitleGroupCount": 18,
+    "duplicateTitleItemCount": 39,
     "results": [
       {
         "municipality": "橿原市",
@@ -313,6 +313,17 @@
         "missingCount": 0,
         "duplicateTitleGroupCount": 3,
         "duplicateTitleItemCount": 9,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "奈良市",
+        "snapshotCount": 108,
+        "expectedCount": 16,
+        "matchedCount": 16,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 7,
+        "duplicateTitleItemCount": 14,
         "missingItems": [],
         "status": "ok"
       },
@@ -427,6 +438,17 @@
         "status": "ok"
       },
       {
+        "municipality": "田原本町",
+        "snapshotCount": 81,
+        "expectedCount": 3,
+        "matchedCount": 3,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 0,
+        "duplicateTitleItemCount": 0,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
         "municipality": "安堵町",
         "snapshotCount": 5,
         "expectedCount": 2,
@@ -528,28 +550,6 @@
       {
         "municipality": "大和高田市",
         "snapshotCount": 36,
-        "expectedCount": 0,
-        "matchedCount": 0,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 0,
-        "duplicateTitleItemCount": 0,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
-        "municipality": "田原本町",
-        "snapshotCount": 0,
-        "expectedCount": 0,
-        "matchedCount": 0,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 0,
-        "duplicateTitleItemCount": 0,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
-        "municipality": "奈良市",
-        "snapshotCount": 0,
         "expectedCount": 0,
         "matchedCount": 0,
         "missingCount": 0,
