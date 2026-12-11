@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-11T06:34:24.058Z",
-  "totalRejected": 657,
+  "generatedAt": "2026-12-11T10:50:33.839Z",
+  "totalRejected": 658,
   "totalBorderlineRescued": 56,
   "byMunicipality": {
     "奈良県": {
-      "rejected": 657,
+      "rejected": 658,
       "borderlineRescued": 56
     }
   },
@@ -4669,6 +4669,16 @@
       "title": "ため池整備事業 葛城山麓地区 神山池家屋事後調査業務委託 第 Ｒ８Ｂ１委１１ 号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
+        "補償",
+        "調査"
+      ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "秋篠川 地盤変動影響調査（事前調査）業務委託（特定都市河川浸水被害対策推進事業（河川改修）（中計）（国補））第 繰補３－１－用委－１ 号",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "河川",
         "補償",
         "調査"
       ]
