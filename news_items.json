@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:47:26.700Z",
+  "generatedAt": "2026-12-11T02:49:21.752Z",
   "sources": [
     {
       "id": "constnews",
@@ -22,7 +22,7 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 24,
+      "fetched": 22,
       "kept": 0
     },
     {
@@ -46,11 +46,36 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 65,
-      "kept": 20
+      "fetched": 71,
+      "kept": 21
     }
   ],
   "items": [
+    {
+      "id": "news-dacd809c4dd4",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "天理市にドラッグストアを新設／２７年８月の開業めざす／コスモス薬品",
+      "date": "2026-12-11",
+      "link": "https://www.constnews.com/?p=162241",
+      "excerpt": "コスモス薬品（福岡市博多区）は、奈良県天理市にドラッグストア「ドラッグコスモス天理別所店」を新設する。店舗面積は１３０８平方㍍。２０２７年８月３日の開業を予定している。 営業時間は午前９時から午後９時４５分まで。５０台分…",
+      "orderer": "コスモス薬品",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-9ada6f3b0726",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "選挙ドットコム",
+      "title": "奈良県議会 建設委員会で県政に関わる事項について質問",
+      "date": "2026-12-11",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nTGFmLTNqMmRya3p4LTdWUDJLQVNUVm1DQ2dwSC03dFNGSEZldmJkd21NV243MVVsRzFRQWU1TFhtWUpHQ2U2ZnhhbFJjQ1lDczQ5anc0T3lxXzQ5Vmtv?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
     {
       "id": "news-bada465598ff",
       "source": "constnews",
