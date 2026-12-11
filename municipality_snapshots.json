@@ -1,6 +1,57 @@
 {
   "奈良県": [
     {
+      "id": "nara-pref-29001013060020260248",
+      "municipality": "奈良県",
+      "title": "奈良高校トイレ環境改善整備工事及び山辺高校トイレ環境改善整備工事監理業務 委（監）第８－１９号",
+      "type": "コンサル",
+      "announcementDate": "2026-12-11",
+      "biddingDate": "2027-01-15",
+      "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013060020260248&gamenMode=0",
+      "status": "受付中",
+      "winnerType": "設計事務所",
+      "brief": {
+        "checkedAt": "2026-12-11T06:34:21.581Z",
+        "found": true,
+        "period": "令和9年2月2日 から 令和10年8月31日 まで",
+        "qualification": "一般競争入札(参加申請なし) / 建築設計"
+      }
+    },
+    {
+      "id": "nara-pref-29001013060020260247",
+      "municipality": "奈良県",
+      "title": "奈良高校トイレ環境改善整備工事 第８－３２号",
+      "type": "建築",
+      "announcementDate": "2026-12-11",
+      "biddingDate": "2027-01-15",
+      "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013060020260247&gamenMode=0",
+      "status": "受付中",
+      "winnerType": "ゼネコン",
+      "brief": {
+        "checkedAt": "2026-12-11T06:34:22.733Z",
+        "found": true,
+        "period": "令和9年2月2日 から 令和10年8月31日 まで",
+        "qualification": "一般競争入札[参加申請型](総合評価) / 建築一式 / A"
+      }
+    },
+    {
+      "id": "nara-pref-29001013060020260244",
+      "municipality": "奈良県",
+      "title": "山辺高校トイレ環境改善整備工事 第８－３１号",
+      "type": "建築",
+      "announcementDate": "2026-12-11",
+      "biddingDate": "2027-01-15",
+      "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013060020260244&gamenMode=0",
+      "status": "受付中",
+      "winnerType": "ゼネコン",
+      "brief": {
+        "checkedAt": "2026-12-11T06:34:23.822Z",
+        "found": true,
+        "period": "令和9年2月2日 から 令和10年1月31日 まで",
+        "qualification": "一般競争入札[参加申請型](総合評価) / 暖冷房衛生設備"
+      }
+    },
+    {
       "id": "nara-pref-29001013060020260246",
       "municipality": "奈良県",
       "title": "二階堂高校トイレ環境改善整備工事及び桜井高校トイレ環境改善整備工事監理業務 委（監）第８－２０号",
