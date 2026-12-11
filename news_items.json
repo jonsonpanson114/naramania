@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T11:41:10.890Z",
+  "generatedAt": "2026-12-11T19:59:41.345Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,9 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 61,
-      "kept": 19,
-      "error": "Request failed with status code 429"
+      "fetched": 66,
+      "kept": 20
     }
   ],
   "items": [
