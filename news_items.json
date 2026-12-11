@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T02:49:21.752Z",
+  "generatedAt": "2026-12-11T11:41:10.890Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,9 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 71,
-      "kept": 21
+      "fetched": 61,
+      "kept": 19,
+      "error": "Request failed with status code 429"
     }
   ],
   "items": [
@@ -63,6 +64,162 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 6
+    },
+    {
+      "id": "news-b7dc153e755b",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "施設機能の維持を望む意見など 公共施設等総合管理・個別施設計画（案）",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142047/",
+      "excerpt": "生駒市は「生駒市公共施設等総合管理計画（案）、生駒市個別施設計画（案）」に関するパブリックコメントの結果を公表した。今回のパブリックコメントには15件の意見が提出され、小平尾南スポーツ施設や人権文化センター等について意見が寄せられた。 小平尾南スポーツ施設については、計画的な修繕",
+      "orderer": "生駒市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-ff4527e1afe3",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "マーケットサウンディングを実施 下水道事業ウォーターＰＰＰ導入",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142040/",
+      "excerpt": "橿原市は、橿原市下水道事業ウォーターＰＰＰ導入に向けたマーケットサウンディングの結果を公表した。今回の調査は参加申込者にアンケート送付し実施、回答事業者は建設コンサルタント・空間情報や建設業などの４業種13社。 市の公共下水道は昭和44年の供用開始から58年目を迎え、汚水管路の老",
+      "orderer": "葛城市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-5ac969b14cb9",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "国交省 １１月の主要建設資材動向 県内は「横ばい・均衡」基調を維持 合材など一部に上昇の動き",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142043/",
+      "excerpt": "国土交通省が取りまとめた１１月（１日～５日現在）の主要建設資材需給・価格動向調査によると、生コンクリート、鋼材、木材など調査対象となる主要７資材１３品目の価格動向は、全国的にはアスファルト合材（新材・再生材）とＨ形鋼が「やや上昇」、その他の資材は「横ばい」となり、奈良県内でも一部",
+      "orderer": "国交省",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-fd612208436e",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "国交省 １０月の新設住宅着工戸数 奈良県は総着工戸数３５６戸 前年同月比２４・１％減",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142038/",
+      "excerpt": "国土交通省がまとめた１０月の建築着工統計調査報告によると、全国の新設住宅着工戸数は前年同月比１０・０％減の６万４６９５戸となり、２ヵ月連続の減少に転じた。着工床面積についても同９・５％減の４９２万５０００平方㍍と、同じく２ヵ月連続の減少となっている。また、季節調整済年率換算値では",
+      "orderer": "国交省",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-e9d8f5c25015",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "12月25日から申請受付 （仮称）高取町多機能複合型未来拠点施設",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142037/",
+      "excerpt": "高取町は、公募型プロポーザルにて「（仮称）高取町多機能複合型未来拠点施設整備基本計画策定支援業務」を再公告した。提案書の受付期間が12月25日～９年１月14日、プレゼンテーション及びヒアリングを１月21日に実施し、優先交渉権者を決定する予定。事業期間は９年３月31日。 参加資格は",
+      "orderer": "高取町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-6b05df7394c5",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "１２月１７日まで参加受付 附属病院周術期管理センター移転",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142016/",
+      "excerpt": "奈良県立医科大学は「奈良県立医科大学附属病院周術期管理センター移転工事工第０８―５０号」に一般競争入札を適用して去る１１日に公告した。入札参加資格の確認申請を１２月１７日まで、入札書を９年１月１４日まで受け付けて９年１月１５日に開札する。 参加資格は▽建築工事業の特定建設業許可▽",
+      "orderer": "県立医科大学",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-bc20e48fa3d1",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "１２月２１日まで参加受付 一般国道１６５号舗装補修工事",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142014/",
+      "excerpt": "奈良県宇陀土木事務所は「一般国道１６５号舗装補修工事（単独舗装道補修費）第５１３―２―３―２号」に総合評価落札方式一般競争入札を適用して去る１０日に公告した。入札参加申込書を１２月２１日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を１２月２５日～９年１月１５日",
+      "orderer": "県宇陀土木事務所",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-77f10e725552",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "奈良公園 １２月２２日まで参加受付 浮雲園地他長寿命化計画更新",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142012/",
+      "excerpt": "奈良県奈良公園事務所は「奈良公園浮雲園地他公園施設健全度調査・長寿命化計画更新業務委託（奈良公園施設長寿命化対策事業（防災・安全））５０６―１―委―５号」に総合評価落札方式一般競争入札を適用して去る１１日に公告した。入札参加申込書を１２月２２日まで、入札書・入札金額の内訳書及び低",
+      "orderer": "県産業・観光・雇用振興部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-3ea13078bc85",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "建設産業課 １２月２３日まで参加受付 山辺と奈良高校トイレ環境改善 ９年１月１５日に開札",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142010/",
+      "excerpt": "奈良県建設産業課は山辺高校と奈良高校のトイレ環境改善整備工事に総合評価落札方式一般競争入札を適用して去る１１日に公告した。入札参加申込書を１２月２３日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を９年１月４日～１４日に受け付けて９年１月１５日に開札する。 ▽山",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-1e499a6738b9",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "奈良国道 建設技術研究所を特定 曽我町他堀割地質リスク分析業務",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142008/",
+      "excerpt": "近畿地方整備局奈良国道事務所は、簡易公募型プロポーザル「Ｒ８大和御所道路曽我町他地質リスク分析業務」について、５者から提出された技術提案書を評価した結果、建設技術研究所の提案が１０３・５点満点中９９・５点の評価点で他者に比べて総合的に優れており、適切な提案と認められたため特定した",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-094163728a2e",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "オリコンで改良計画 葛下川薬井逆流防止樋門長寿命化",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142006/",
+      "excerpt": "奈良県高田土木事務所は、葛下川薬井逆流防止樋門において長寿命化計画により耐用年数が超過している設備があることから、令和８年度にコンクリート構造物や電気・機械設備の劣化度合いを調査し、また、ゲート開閉操作は人的操作となっていることから自動化に改良するための方針検討を行う。 一般競争",
+      "orderer": "県高田土木事務所",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-7eb347d3af7c",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県まちづくり推進課 事業スキームを作成 医大新駅西側アクティブアリーナ 社会実験を実施し効果を分析",
+      "date": "2026-12-11",
+      "link": "https://shinpou-nara.com/142004/",
+      "excerpt": "奈良県県土マネジメント部まちづくり推進局まちづくり推進課は、（仮称）医大新駅西側に新たに整備するアリーナに併設するサブアリーナ（アクティブアリーナ）について、令和８年度内に具体的な事業スキームをとりまとめる。 県建設産業課で一般競争入札「（仮称）アクティブアリーナ利活用方法等検討",
+      "orderer": "県地域デザイン推進局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
     },
     {
       "id": "news-9ada6f3b0726",
@@ -233,9 +390,21 @@
       "source": "googlenews",
       "sourceLabel": "一般紙・Web",
       "publisher": "FNNプライムオンライン",
-      "title": "「銅線盗むため」建替工事中の小学校敷地に侵入 19歳と20歳のアルバイト従業員の男を逮捕 銅線25kgその場で発見、19歳は現行犯逮捕 逃げた20歳も警察に出頭 奈良",
+      "title": "「銅線盗むため」建替工事中の小学校敷地に侵入 19歳と20歳のアルバイト従業員の男ら逮捕 銅線25kgその場で発見、19歳は現行犯逮捕 逃げた20歳も警察に出頭 奈良",
       "date": "2026-12-10",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QLV9WYVk4T3BmcU5oQ0FhN0lwS2paR2pjUGxnNk1NelpHMkE1Y2xaU0ZiUkgzaGt1d1RyWTVzbjc4N21ORGs1d2tmTjFaQQ?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
+    {
+      "id": "news-8e9527365b4e",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Yahoo!ニュース",
+      "title": "「銅線盗むため」建替工事中の小学校敷地に侵入 19歳と20歳のアルバイト従業員の男ら逮捕 銅線25kgその場で発見、19歳は現行犯逮捕 逃げた20歳も警察に出頭 奈良 (関西テレビ)",
+      "date": "2026-12-10",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2VldWlmWlNiSWhrdUpuQnhFUXgzM2R5UGtzOFd1OUN6NXFsT1JxSGxqSl9HM2M0UWx5d2thZnpIM2ptUkpfU0dFU0tGN2o4ZUlCZ1c5VEhENlJGS2hHVU5LOVpBdko2dVlpcjVjLTBSQUhnUzZIRmc4RE1wZ2ZLaWd2YjI3VEFxZkNPcmd3?oc=5",
       "category": "construction",
       "relevanceScore": 10,
       "results": []
