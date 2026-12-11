@@ -5696,7 +5696,23 @@
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5616.pdf",
       "status": "落札",
+      "estimatedPrice": "3,855,500円",
       "winningContractor": "光栄工業",
+      "description": "三宅町文化ホールトイレ改修工事",
+      "tags": [
+        "改修",
+        "衛生",
+        "建築"
+      ],
+      "isIntelligenceExtracted": true,
+      "extractionSource": "gemini",
+      "brief": {
+        "checkedAt": "2026-12-11T16:33:01.539Z",
+        "found": true,
+        "summary": "三宅町文化ホールにおいて、トイレの改修工事を実施する。",
+        "location": "磯城郡三宅町大字伴堂６８９番地 三宅町文化ホール地内",
+        "price": "予定価格：金 4,455,500 円、落札金額：金 4,400,000 円（令和8年9月1日入札）／予定価格：金 3,855,500 円（令和8年7月16日入札）"
+      },
       "winnerType": "ゼネコン"
     },
     {
@@ -5710,7 +5726,22 @@
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5774.pdf",
       "status": "落札",
       "winningContractor": "株式会社ゴセケン",
-      "winnerType": "ゼネコン"
+      "winnerType": "ゼネコン",
+      "estimatedPrice": "122,882,320円",
+      "description": "式下中学校体育館屋根・外壁その他改修工事",
+      "tags": [
+        "改修",
+        "屋根",
+        "外壁"
+      ],
+      "isIntelligenceExtracted": true,
+      "extractionSource": "gemini",
+      "brief": {
+        "checkedAt": "2026-12-11T16:33:16.339Z",
+        "found": true,
+        "location": "磯城郡川西町大字 結崎 地内",
+        "price": "予定価格：金 122,882,320 円、最低制限価格：金 113,051,734 円、落札金額：金 113,051,734 円"
+      }
     },
     {
       "id": "miyake-2026-12-11-三宅町デイサービスセンター介護浴槽改修工事",
@@ -5723,7 +5754,21 @@
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5906.pdf",
       "status": "落札",
       "winningContractor": "大倭殖産 株式会社",
-      "winnerType": "ゼネコン"
+      "winnerType": "ゼネコン",
+      "estimatedPrice": "13,310,000円",
+      "description": "三宅町デイサービスセンター介護浴槽改修工事",
+      "tags": [
+        "改修",
+        "設備"
+      ],
+      "isIntelligenceExtracted": true,
+      "extractionSource": "gemini",
+      "brief": {
+        "checkedAt": "2026-12-11T16:33:29.493Z",
+        "found": true,
+        "location": "磯城郡三宅町大字 伴堂 地内",
+        "price": "予定価格：金 13,310,000 円、最低制限価格：金 12,100,000 円、落札金額：金 12,100,000 円"
+      }
     },
     {
       "id": "miyake-2026-11-04-上但馬保育所解体工事設計委託業務",
