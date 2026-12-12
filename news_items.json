@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:59:41.345Z",
+  "generatedAt": "2026-12-12T02:43:32.958Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,9 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 66,
-      "kept": 20
+      "fetched": 0,
+      "kept": 0,
+      "error": "Request failed with status code 503"
     }
   ],
   "items": [
