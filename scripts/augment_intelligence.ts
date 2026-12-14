@@ -1,5 +1,5 @@
 import fs from 'fs';
-import { downloadPDFBuffer } from '../src/utils/pdf_utils';
+import { downloadPDFBufferWithStatus } from '../src/utils/pdf_utils';
 import { extractBiddingInfoFromPDF, extractBiddingInfoFromText } from '../src/services/gemini_service';
 import { extractPdfText } from '../src/scrapers/common/pdf_text';
 import { buildDateAuditSummary, buildIntelligenceSummary, readQualitySummary, writeQualitySummary } from '../src/lib/quality_summary';
@@ -115,6 +115,7 @@ async function main() {
     let augmentedCount = 0;
     let taggedCount = 0;
     let failedCount = 0;
+    let missingPdfCount = 0;
     const augmentedAt = new Date().toISOString();
 
     for (let i = 0; i < batch.length; i++) {
@@ -124,7 +125,7 @@ async function main() {
         try {
             if (supportsPdfExtraction(item) && !hasSummary(item)) {
                 console.log(`⚡ Using Native PDF Multimodal API: ${item.pdfUrl}`);
-                const pdfBuffer = await downloadPDFBuffer(item.pdfUrl!);
+                const { buffer: pdfBuffer, status } = await downloadPDFBufferWithStatus(item.pdfUrl!);
                 if (pdfBuffer) {
                     let info = await extractBiddingInfoFromPDF(pdfBuffer);
 
@@ -154,6 +155,9 @@ async function main() {
                         failedCount++;
                         console.log('⚠ Intelligence extraction returned no result.');
                     }
+                } else if (status === 404 || status === 410) {
+                    missingPdfCount++;
+                    console.warn(`::warning::Skipping AI extraction because the source PDF returned HTTP ${status}.`);
                 } else {
                     failedCount++;
                 }
@@ -200,11 +204,13 @@ async function main() {
 
     console.log(`\nAI summaries added: ${augmentedCount}`);
     console.log(`Tags added: ${taggedCount}`);
+    console.log(`Missing source PDFs skipped: ${missingPdfCount}`);
     console.log(`Failures: ${failedCount}`);
 
-    if (batch.length > 0 && augmentedCount === 0 && taggedCount === 0 && failedCount >= batch.length) {
+    const attemptedCount = batch.length - missingPdfCount;
+    if (attemptedCount > 0 && augmentedCount === 0 && taggedCount === 0 && failedCount >= attemptedCount) {
         throw new Error(
-            `AI augmentation failed for all ${batch.length} targeted items. Refusing to treat this run as successful.`,
+            `AI augmentation failed for all ${attemptedCount} targeted items. Refusing to treat this run as successful.`,
         );
     }
 

@@ -51,6 +51,11 @@ export async function downloadAndExtractText(url: string): Promise<PDFData | nul
 }
 
 export async function downloadPDFBuffer(url: string): Promise<Buffer | null> {
+    const { buffer } = await downloadPDFBufferWithStatus(url);
+    return buffer;
+}
+
+export async function downloadPDFBufferWithStatus(url: string): Promise<{ buffer: Buffer | null; status?: number }> {
     try {
         const response = await axios.get(url, {
             responseType: 'arraybuffer',
@@ -59,10 +64,10 @@ export async function downloadPDFBuffer(url: string): Promise<Buffer | null> {
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
             }
         });
-        return Buffer.from(response.data);
+        return { buffer: Buffer.from(response.data) };
     } catch (error: unknown) {
         console.error(`Error downloading PDF from ${url}:`, error instanceof Error ? error.message : String(error));
-        return null;
+        return { buffer: null, status: axios.isAxiosError(error) ? error.response?.status : undefined };
     }
 }
 
