@@ -117,8 +117,13 @@ jobs:
         env:
           NODE_ENV: production
 
+      # AIの読み取りが失敗しても(APIキーの失効・Geminiの不調)、集めたデータの保存は止めない。
+      # 以前はここで止まって保存の手順まで進まず、12/14 にAPIキーが無効になってから
+      # 市町村のデータが更新されなくなった。失敗は最後の手順で実行ごと失敗にして知らせる。
       - name: Run AI Augmentation
+        id: augment
         if: ${{ env.GOOGLE_GENERATIVE_AI_API_KEY != '' }}
+        continue-on-error: true
         run: npm run augment:intelligence
         env:
           NODE_ENV: production
@@ -157,3 +162,9 @@ jobs:
             git pull --rebase --autostash origin main
             git push origin main
           }
+
+      - name: Report AI augmentation failure
+        if: ${{ steps.augment.outcome == 'failure' }}
+        run: |
+          echo "::error::AIの読み取りに失敗しました(APIキーの失効やGeminiの不調)。集めたデータは保存済みです。ログの Run AI Augmentation を確認してください。"
+          exit 1
