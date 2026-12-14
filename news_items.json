@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:06:48.980Z",
+  "generatedAt": "2026-12-14T19:55:32.154Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,23 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 83,
-      "kept": 15
+      "fetched": 81,
+      "kept": 16
     }
   ],
   "items": [
+    {
+      "id": "news-ebf6a6e4de33",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "47NEWS",
+      "title": "26年1１月の奈良県公共工事動向 件数、請負金額とも2カ月ぶりに前年同月を上回る‐西日本建設業保証奈良支店調べ",
+      "date": "2026-12-14",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01c1o4TEMwRmNfN2VYUUw3N3JEczBERjdUTEJGUHhwOTBtTllSZGJEd1h0SW5BbFpDb1RaUEloeU42QUFTWjBXOUU5bw?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
     {
       "id": "news-dacd809c4dd4",
       "source": "constnews",
