@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:10:20.947Z",
+  "generatedAt": "2026-12-14T16:38:00.079Z",
   "currentItemCount": 344,
   "checkedMunicipalities": [
     "奈良市",
@@ -156,9 +156,11 @@
       "rawCount": 81,
       "keptCount": 3,
       "rejectedCount": 78,
-      "keptAnnouncementCount": 0,
-      "keptResultCount": 3,
-      "warnings": [],
+      "keptAnnouncementCount": 3,
+      "keptResultCount": 0,
+      "warnings": [
+        "田原本町: 取得81件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
+      ],
       "errors": []
     },
     {
