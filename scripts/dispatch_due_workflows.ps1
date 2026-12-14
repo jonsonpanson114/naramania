@@ -18,7 +18,10 @@
 ログ: %LOCALAPPDATA%\naramania\dispatch.log
 #>
 
-$ErrorActionPreference = 'Stop'
+# 'Stop' にしない。PowerShell 5.1 では gh が標準エラーに書く案内(「✓ Created workflow_dispatch event」)が
+# 例外になり、実行を送ったあと記録を残す前にスクリプトが止まる(2026-12-15 6:35 に実例。
+# 記録が無いので15分ごとに送り直しかけた)。終了コードで成否を見る。
+$ErrorActionPreference = 'Continue'
 $Repo = 'jonsonpanson114/naramania'
 $GraceMinutes = 180
 
@@ -89,10 +92,12 @@ foreach ($slot in $Slots) {
         continue
     }
 
-    & $gh workflow run $slot.Workflow -R $Repo --ref main 2>&1 | Out-Null
+    $null = & $gh workflow run $slot.Workflow -R $Repo --ref main 2>$null
     if ($LASTEXITCODE -eq 0) {
-        Write-DispatchLog "$key 実行を送りました"
         $Sent[$key] = 'sent'
+        # 送ったらすぐ記録する(このあと何かで止まっても、同じ枠を送り直さない)
+        $Sent | ConvertTo-Json | Set-Content -Path $StateFile -Encoding UTF8
+        Write-DispatchLog "$key 実行を送りました"
     } else {
         Write-DispatchLog "$key 送れませんでした(gh の終了コード $LASTEXITCODE)。次の回でやり直します"
     }
