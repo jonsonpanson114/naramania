@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:14:02.966Z",
+  "generatedAt": "2026-12-14T10:06:48.980Z",
   "sources": [
     {
       "id": "constnews",
@@ -22,7 +22,7 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 22,
+      "fetched": 23,
       "kept": 0
     },
     {
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 82,
-      "kept": 17
+      "fetched": 83,
+      "kept": 15
     }
   ],
   "items": [
@@ -2181,6 +2181,27 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 12
+    },
+    {
+      "id": "osaka-award-sakai-5082000196",
+      "source": "sakai",
+      "sourceLabel": "堺市 入札結果",
+      "title": "エム・アイ・エー・アーキテクツ有限会社が落札／百舌鳥小学校のびのびルーム改築ほか工事設計業務（監理一括発注方式）／堺市",
+      "date": "2026-11-19",
+      "link": "https://sakai.efftis.jp/ebid01/PPI/Public/PPUBC00100#5082000196",
+      "excerpt": "落札金額: 29,380,000円",
+      "category": "construction",
+      "orderer": "堺市",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "エム・アイ・エー・アーキテクツ有限会社",
+          "amount": "29,380,000円"
+        }
+      ],
+      "watchedFirms": [
+        "エム・アイ・エー・アーキテクツ有限会社"
+      ]
     },
     {
       "id": "news-f9fe3f9790b8",
