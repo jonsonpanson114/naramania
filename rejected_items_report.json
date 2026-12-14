@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T06:30:25.781Z",
-  "totalRejected": 658,
+  "generatedAt": "2026-12-14T09:23:30.233Z",
+  "totalRejected": 659,
   "totalBorderlineRescued": 56,
   "byMunicipality": {
     "奈良県": {
-      "rejected": 658,
+      "rejected": 659,
       "borderlineRescued": 56
     }
   },
@@ -454,6 +454,23 @@
     },
     {
       "municipality": "奈良県",
+      "title": "奈良公園 鹿苑管理用道路実施設計業務（飛火野周辺地区整備事業（社会資本）他） 第繰２０１－２－委６他号",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "道路"
+      ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "大和川水系河川整備計画（生駒いかるが圏域）進捗点検業務委託（河川水辺の国勢調査） 第１－委－２号",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "河川",
+        "調査"
+      ]
+    },
+    {
+      "municipality": "奈良県",
       "title": "一般県道毛原切幡線 道路詳細設計業務委託（道路改良事業等基礎調査費） 第 １５－委－２ 号",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -469,23 +486,6 @@
         "道路",
         "調査",
         "国道"
-      ]
-    },
-    {
-      "municipality": "奈良県",
-      "title": "奈良公園 鹿苑管理用道路実施設計業務（飛火野周辺地区整備事業（社会資本）他） 第繰２０１－２－委６他号",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "道路"
-      ]
-    },
-    {
-      "municipality": "奈良県",
-      "title": "大和川水系河川整備計画（生駒いかるが圏域）進捗点検業務委託（河川水辺の国勢調査） 第１－委－２号",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "河川",
-        "調査"
       ]
     },
     {
@@ -4503,6 +4503,17 @@
         "調査",
         "国道",
         "技術"
+      ]
+    },
+    {
+      "municipality": "奈良県",
+      "title": "五條吉野線 用地調査等業務委託（防災・安全交付金事業（道路改良）） ７－３－Ａ１０－用委２",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "道路",
+        "用地",
+        "補償",
+        "調査"
       ]
     },
     {
