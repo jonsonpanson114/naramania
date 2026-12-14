@@ -20,15 +20,49 @@ on:
           - 'false'
           - 'true'
 
-concurrency:
-  group: naramania-live-source-audit
-  cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
+  # GitHub の予約実行は指定時刻から8〜16時間遅れることがある(2026-12 の実測。
+  # 10時の枠が夜中や翌日に動いていた)。収集用PCのタスク
+  # (scripts/dispatch_due_workflows.ps1)が時刻どおりに手動実行を送るので、
+  # 予約の回は、直近8時間にその手動実行が成功または実行中なら何もせず終わる
+  # (外部サイトへ二重にアクセスしない)。PCが落ちていた日は、予約の回が遅れて拾う。
+  guard:
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          skip=false
+          if [ "$EVENT" = "schedule" ]; then
+            since=$(date -u -d '-8 hours' +%Y-%m-%dT%H:%M:%SZ)
+            n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow live_source_audit.yml --event workflow_dispatch \
+                  --created ">=$since" --limit 20 --json status,conclusion \
+                  --jq '[.[] | select(.status != "completed" or .conclusion == "success")] | length') || n=0
+            if [ "${n:-0}" -gt 0 ]; then
+              skip=true
+              echo "直近8時間に収集用PCからの実行があるので、この予約の回は飛ばします"
+            fi
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+
   audit-live-sources:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
+    # 同時実行の制限はジョブに付ける。実行全体に付けると、飛ばすだけの予約の回が
+    # 実行中・順番待ちの回を取り消してしまう。
+    concurrency:
+      group: naramania-live-source-audit
+      cancel-in-progress: false
     runs-on: ubuntu-24.04
     # ubuntu-latest は 2026-10 に Ubuntu 26.04 へ切り替わり、Playwright 1.58.2 が
     # 「chromium on ubuntu26.04-x64 は未対応」で落ちて収集が止まった(10/21 以降)。
