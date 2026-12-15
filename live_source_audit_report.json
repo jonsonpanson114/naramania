@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T07:10:28.561Z",
-  "currentItemCount": 350,
+  "generatedAt": "2026-12-15T21:19:30.842Z",
+  "currentItemCount": 349,
   "checkedMunicipalities": [
     "奈良市",
     "橿原市",
@@ -106,9 +106,9 @@
     },
     {
       "municipality": "御所市",
-      "rawCount": 17,
+      "rawCount": 16,
       "keptCount": 1,
-      "rejectedCount": 16,
+      "rejectedCount": 15,
       "keptAnnouncementCount": 0,
       "keptResultCount": 1,
       "warnings": [],
@@ -240,13 +240,13 @@
     },
     {
       "municipality": "斑鳩町",
-      "rawCount": 37,
+      "rawCount": 2,
       "keptCount": 2,
-      "rejectedCount": 35,
+      "rejectedCount": 0,
       "keptAnnouncementCount": 2,
       "keptResultCount": 0,
       "warnings": [
-        "斑鳩町: 取得37件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
+        "斑鳩町: 取得2件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
       ],
       "errors": []
     },
@@ -511,7 +511,7 @@
       },
       {
         "municipality": "斑鳩町",
-        "snapshotCount": 37,
+        "snapshotCount": 2,
         "expectedCount": 2,
         "matchedCount": 2,
         "missingCount": 0,
@@ -533,7 +533,7 @@
       },
       {
         "municipality": "御所市",
-        "snapshotCount": 17,
+        "snapshotCount": 16,
         "expectedCount": 1,
         "matchedCount": 1,
         "missingCount": 0,
