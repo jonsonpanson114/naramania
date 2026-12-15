@@ -1,8 +1,113 @@
 {
-  "generatedAt": "2026-12-14T23:06:28.137Z",
+  "generatedAt": "2026-12-15T00:49:14.974Z",
   "source": "daily_scrape",
-  "updates": [],
+  "updates": [
+    {
+      "id": "gojo-epi-2601067",
+      "municipality": "五條市",
+      "title": "五條市消防団第3方面隊7分団4部屯所庫解体工事",
+      "announcementDate": "2026-12-01",
+      "biddingDate": "2026-12-11",
+      "status": "落札",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_opened_status"
+    },
+    {
+      "id": "gojo-epi-2601063",
+      "municipality": "五條市",
+      "title": "市営住宅空家修繕工事",
+      "announcementDate": "2026-11-17",
+      "biddingDate": "2026-11-27",
+      "status": "落札",
+      "winningContractor": "（有）ダイイチ",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601063",
+      "previousStatus": "落札",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_winner"
+    },
+    {
+      "id": "kashiba-r8-g5-5",
+      "municipality": "香芝市",
+      "title": "志都美小学校改築工事に伴う実施設計業務",
+      "announcementDate": "2026-06-18",
+      "biddingDate": "2026-07-10",
+      "status": "落札",
+      "winningContractor": "株式会社長大 奈良事務所",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=011792050100r8-g5-5",
+      "previousStatus": "受付終了",
+      "previousWinningContractor": "株式会社長大 奈良事務所",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_winner"
+    },
+    {
+      "id": "kashiba-r8-g4-06",
+      "municipality": "香芝市",
+      "title": "五位堂小学校改築工事に伴う実施設計業務",
+      "announcementDate": "2026-04-23",
+      "biddingDate": "2026-05-26",
+      "status": "落札",
+      "winningContractor": "株式会社綜企画設計 奈良支店",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=011792050100r8-g4-06",
+      "previousStatus": "受付終了",
+      "previousWinningContractor": "株式会社綜企画設計 奈良支店",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_winner"
+    },
+    {
+      "id": "kashiba-r8-g4-05",
+      "municipality": "香芝市",
+      "title": "三和小学校校舎増築工事に伴う設計業務",
+      "announcementDate": "2026-04-09",
+      "biddingDate": "2026-04-28",
+      "status": "落札",
+      "winningContractor": "株式会社福本設計",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=011792050100r8-g4-05",
+      "previousStatus": "受付終了",
+      "previousWinningContractor": "株式会社福本設計",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_winner"
+    },
+    {
+      "id": "gojo-epi-2501039",
+      "municipality": "五條市",
+      "title": "市営住宅空家修繕工事",
+      "announcementDate": "2025-10-07",
+      "biddingDate": "2025-10-20",
+      "status": "落札",
+      "winningContractor": "前根建設",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002501039",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_winner"
+    },
+    {
+      "id": "gojo-epi-2501001",
+      "municipality": "五條市",
+      "title": "市営住宅空家修繕工事",
+      "announcementDate": "2025-05-27",
+      "biddingDate": "2025-06-27",
+      "status": "落札",
+      "winningContractor": "（株）近井工務店",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002501001",
+      "previousStatus": "落札",
+      "previousWinningContractor": "前根建設",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_winner"
+    }
+  ],
   "latestResults": [
+    {
+      "id": "sango-epi-5Luk5ZKM77yY",
+      "municipality": "三郷町",
+      "title": "令和８年度 町営住宅空部屋修繕工事（Ⅱ期）",
+      "announcementDate": "2026-09-02",
+      "biddingDate": "2026-12-17",
+      "status": "落札",
+      "winningContractor": "株式会社ふくろ工房",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0660064007200640",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_winner"
+    },
     {
       "id": "miyake-2026-12-11-式下中学校体育館屋根・外壁その他改修工事",
       "municipality": "三宅町",
@@ -13,7 +118,7 @@
       "winningContractor": "株式会社ゴセケン",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5774.pdf",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_winner"
     },
     {
@@ -26,7 +131,7 @@
       "winningContractor": "光栄工業",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5616.pdf",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_winner"
     },
     {
@@ -39,8 +144,19 @@
       "winningContractor": "大倭殖産 株式会社",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5906.pdf",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_winner"
+    },
+    {
+      "id": "gojo-epi-2601067",
+      "municipality": "五條市",
+      "title": "五條市消防団第3方面隊7分団4部屯所庫解体工事",
+      "announcementDate": "2026-12-01",
+      "biddingDate": "2026-12-11",
+      "status": "落札",
+      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_opened_status"
     },
     {
       "id": "nara-city-0000002706",
@@ -51,7 +167,7 @@
       "status": "落札",
       "winningContractor": "株式会社彩都建築設計",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_winner"
     },
     {
@@ -63,7 +179,7 @@
       "status": "落札",
       "winningContractor": "株式会社システムクリエイト",
       "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013305020260028&gamenMode=0",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_winner"
     },
     {
@@ -73,9 +189,10 @@
       "announcementDate": "2026-11-17",
       "biddingDate": "2026-11-27",
       "status": "落札",
+      "winningContractor": "（有）ダイイチ",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601063",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
-      "kind": "new_opened_status"
+      "detectedAt": "2026-12-15T00:49:14.974Z",
+      "kind": "new_winner"
     },
     {
       "id": "yamato-koriyama-cb7f6bfa",
@@ -87,7 +204,7 @@
       "winningContractor": "株式会社 田中組",
       "link": "https://www.city.yamatokoriyama.lg.jp/soshiki/nyusatsukensaka/nyusatsu_keiyaku/2/1892.html",
       "pdfUrl": "https://www.city.yamatokoriyama.lg.jp/material/files/group/26/nk_kekka8-088.pdf",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_winner"
     },
     {
@@ -98,7 +215,7 @@
       "biddingDate": "2026-11-20",
       "status": "落札",
       "link": "https://www.town.oyodo.lg.jp/./cmsfiles/contents/0000001/1945/ko08112005.pdf",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_opened_status"
     },
     {
@@ -109,7 +226,7 @@
       "biddingDate": "2026-11-20",
       "status": "落札",
       "link": "https://www.town.oyodo.lg.jp/./cmsfiles/contents/0000001/1945/ko08112004.pdf",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_opened_status"
     },
     {
@@ -121,31 +238,8 @@
       "status": "落札",
       "winningContractor": "簑原建築設計事務所",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
+      "detectedAt": "2026-12-15T00:49:14.974Z",
       "kind": "new_winner"
-    },
-    {
-      "id": "nara-city-0000002688",
-      "municipality": "奈良市",
-      "title": "青和バンビーホーム他１ホーム増築に伴う建築設計業務委託",
-      "announcementDate": "2026-10-15",
-      "biddingDate": "2026-11-19",
-      "status": "落札",
-      "winningContractor": "ＣＩＭパブリックファシリティーズ＆アソシエイツ株式会社",
-      "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
-      "kind": "new_winner"
-    },
-    {
-      "id": "ikoma-result-2601100031",
-      "municipality": "生駒市",
-      "title": "市営住宅（緑ヶ丘・第２元町・小平尾桜ヶ丘）ＬＥＤ改修工事設計業務",
-      "announcementDate": "2026-10-09",
-      "biddingDate": "2026-11-19",
-      "status": "不調",
-      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200680",
-      "detectedAt": "2026-12-14T23:06:28.137Z",
-      "kind": "new_failure"
     }
   ]
 }
