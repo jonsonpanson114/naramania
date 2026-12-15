@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:55:57.906Z",
+  "generatedAt": "2026-12-15T16:09:17.548Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,140 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 84,
-      "kept": 15
+      "fetched": 85,
+      "kept": 11
     }
   ],
   "items": [
+    {
+      "id": "news-c9ab726791fb",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "駅の機能維持・充実など 橿原市総合個通戦略（案）パブコメ",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142139/",
+      "excerpt": "橿原市は「橿原市総合個通戦略（案）」についてパブリックコメントを実施する。戦略案はリサイクル館かしはらやミグランス分庁舎、保健センター北館等で閲覧に供する。意見の受付は９年１月13日までで、持参または郵送、ＦＡＸ、電子メール等で受け付ける。問い合わせは市街地整備課（電話０７４４―",
+      "orderer": "橿原市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-b011ee875f7a",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "9年1月15日まで参加受付 青垣生涯学習Ｃコミュニティ育成支援等",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142136/",
+      "excerpt": "田原本町は公募型プロポーザルにて「田原本青垣生涯学習センターコミュニティ育成支援等業務」を公告した。参加申込の受付締切が９年１月15日、書類による第１次審査を１月中旬に、プレゼンテーションによる第２次審査を１月下旬に実施し優先交渉権者を決定する予定。契約上限額は３億２３００万円込",
+      "orderer": "田原本町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-4ffa295184be",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "天理 吉村建設が落札 重要給水施設配水管改良工事２４―７４",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142127/",
+      "excerpt": "奈良県広域水道企業団天理事務所が去る９日に開札した一般競争入札「重要給水施設配水管改良工事（２４―７４工区）」は吉村建設（勇人）が９５７８万１０００円（入札書比較価格１億５３４万円）で落札した。他の参加者は三国建設（無効）、岡徳建設（無効）、岡部工務店（無効）、桐山工務店（応札な",
+      "orderer": "県広域水道企業団",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-c4ef350c1bc1",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "１２月２８日まで参加受付 第１０号市営住宅解体工事など３件",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142124/",
+      "excerpt": "奈良市は第１０号市営住宅解体工事など３件に事後審査型一般競争入札を適用して去る１５日に公告した。入札参加申請を１２月２８日まで受け付ける。 ▽第１０号市営住宅解体工事（１４３号～１５７号）（古市町）＝入札書を９年１月５日～１９日に受け付けて９年１月２０日に開札する。参加資格は同市",
+      "orderer": "奈良市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-19ff9cc3b8b5",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "紀伊山系 森下組が落札 Ｒ８長野砂防堰堤整備他工事",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142122/",
+      "excerpt": "近畿地方整備局紀伊山系砂防事務所が１１月１８日に開札（１２月１１日に契約）した一般競争入札「Ｒ８長野砂防堰堤整備他工事」は森下組が２億３０００万円（評価値７２・２８３）で落札した。予定価格２億４９５４万円）。他の参加者は鳳隆建設、松塚建設、長谷川建設、ハクリュウ（無効）。 工事場",
+      "orderer": "近畿地方整備局",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "森下組",
+          "amount": "2億3000万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-4af6374a32cc",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "オリコンで業務進む 新天辻工区環境調査（猛禽類）",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142119/",
+      "excerpt": "奈良県五條土木事務所は、過年度調査において確認されているクマタカ及びサシバ等の繁殖に関して、一般国道１６８号新天辻工区のバイパス事業による影響を把握するための調査を令和９年度上半期にかけて行う。 一般競争入札「一般国道１６８号新天辻工区環境調査業務委託（猛禽類）（単独道路整備事業",
+      "orderer": "県五條土木事務所",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-5f3811da037d",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "国際航業で補修設計 北今市（イ）地区急傾斜地対策 法枠工及び護岸工を想定",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142117/",
+      "excerpt": "奈良県高田土木事務所は、一般競争入札「北今市（イ）地区急傾斜地崩壊防止施設対策検討業務委託（砂防関係調査費）第３―２―委２号」を落札した国際航業奈良支店（奈良市大宮町６―２―１０奈良タカタニビル）に業務を委託した。業務場所は香芝市北今市６丁目。業務概要は急傾斜地崩壊防止施設対策検",
+      "orderer": "県高田土木事務所",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-1ad6d78a4d34",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "奈良県は耐震化率９９．９％ 公立学校施設耐震改修状況 幼稚園１棟耐震化未完了",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142114/",
+      "excerpt": "奈良県教育委員会は、文部科学省が公表した「令和８年度公立学校施設の耐震改修状況フォローアップ調査（８年４月１日現在）」の結果における奈良県の概要を明らかにした。担当は学校支援課（電話０７４２―２７―９８２４）。 構造体の耐震化（非木造）では、耐震性のない建物数が幼稚園の１棟のみで",
+      "orderer": "県教育委員会",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
+    },
+    {
+      "id": "news-9d6bc37becb5",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "中部地整北勢国道 米杉建設が落札 名阪国道交通安全整備",
+      "date": "2026-12-15",
+      "link": "https://shinpou-nara.com/142095/",
+      "excerpt": "中部地方整備局北勢国道事務所が去る１０日に開札した一般競争入札「令和８年度名阪国道交通安全整備工事」は米杉建設が８８００万円（評価値１８・１２５０）で落札した。予定価格９１５２万円。他の参加者は竹島建設（無効）、東進産業（無効）。 工事場所は三重県亀山市太岡寺町～奈良市針町。工事",
+      "orderer": "国交省",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "米杉建設",
+          "amount": "8800万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 14
+    },
     {
       "id": "news-ebf6a6e4de33",
       "source": "googlenews",
@@ -1049,6 +1178,18 @@
       "results": []
     },
     {
+      "id": "news-a2d67141d041",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Yahoo!ニュース",
+      "title": "ごみ処理施設大規模改修工事巡り 20万円収賄疑い 奈良市の工場整備課長を逮捕 （産経新聞）",
+      "date": "2026-12-02",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HdHlPWk15NUU1NzhWbnp4NTVjLXVzalZxUGNWTXhqSFNrSy0zV2h3NkVXNEFseDRnbVNUclYwbkMzRkNZeEM1UDl5a1BIdWJEbzc4YjZlR2xWZ0M5eHR5anNPbEwybkp5c21BSFVhWDlwY1lmcUNrb1lab1BxV1k?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
+    },
+    {
       "id": "news-5d5a82883007",
       "source": "constnews",
       "sourceLabel": "建設ニュース",
@@ -1302,18 +1443,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6azZXakRvcklyRUxldFVoSVVaZXM5TDAtOUxHWnBGWlhseTRCVXhmeGVadTNodVBLbGxreXVqbVdxTlAtQVkwa2ZGLXVCVGQ1ZEhMVQ?oc=5",
       "category": "construction",
       "relevanceScore": 8,
-      "results": []
-    },
-    {
-      "id": "news-a2d67141d041",
-      "source": "googlenews",
-      "sourceLabel": "一般紙・Web",
-      "publisher": "Yahoo!ニュース",
-      "title": "ごみ処理施設大規模改修工事巡り 20万円収賄疑い 奈良市の工場整備課長を逮捕 （産経新聞）",
-      "date": "2026-12-01",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HdHlPWk15NUU1NzhWbnp4NTVjLXVzalZxUGNWTXhqSFNrSy0zV2h3NkVXNEFseDRnbVNUclYwbkMzRkNZeEM1UDl5a1BIdWJEbzc4YjZlR2xWZ0M5eHR5anNPbEwybkp5c21BSFVhWDlwY1lmcUNrb1lab1BxV1k?oc=5",
-      "category": "construction",
-      "relevanceScore": 10,
       "results": []
     },
     {
