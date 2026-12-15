@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:09:17.548Z",
+  "generatedAt": "2026-12-15T23:42:37.698Z",
   "sources": [
     {
       "id": "constnews",
@@ -22,7 +22,7 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 24,
+      "fetched": 30,
       "kept": 0
     },
     {
@@ -34,8 +34,9 @@
     {
       "id": "xtech",
       "label": "日経クロステック",
-      "fetched": 100,
-      "kept": 0
+      "fetched": 0,
+      "kept": 0,
+      "error": "timeout of 15000ms exceeded"
     },
     {
       "id": "naranp",
@@ -46,8 +47,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 85,
-      "kept": 11
+      "fetched": 76,
+      "kept": 12
     }
   ],
   "items": [
@@ -190,6 +191,18 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01c1o4TEMwRmNfN2VYUUw3N3JEczBERjdUTEJGUHhwOTBtTllSZGJEd1h0SW5BbFpDb1RaUEloeU42QUFTWjBXOUU5bw?oc=5",
       "category": "construction",
       "relevanceScore": 10,
+      "results": []
+    },
+    {
+      "id": "news-2e30af8fbacc",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "47NEWS",
+      "title": "【奈良マラソン2026】だるまに決意託して 特注の巨大サイズ 村本建設",
+      "date": "2026-12-13",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmeXNXeUlHcW9Yb1E1dmFKNFlKeEs4eGZRMjhaQ0duNGR1dXdjMEdnSmpMaFZhZldQaE9YNWpXS1N4emRsSUE1MHZSNA?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
       "results": []
     },
     {
