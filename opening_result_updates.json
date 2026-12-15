@@ -1,22 +1,7 @@
 {
-  "generatedAt": "2026-12-15T20:20:11.291Z",
+  "generatedAt": "2026-12-15T22:02:46.809Z",
   "source": "daily_scrape",
-  "updates": [
-    {
-      "id": "gojo-6bb4979d",
-      "municipality": "五條市",
-      "title": "市営住宅空家修繕工事",
-      "announcementDate": "2025-05-27",
-      "biddingDate": "2025-10-07",
-      "status": "落札",
-      "winningContractor": "前根建設",
-      "link": "https://www.city.gojo.lg.jp/jigyousha/nyuusatsu/8/R7/index.html",
-      "previousStatus": "落札",
-      "previousWinningContractor": "（株）近井工務店",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
-      "kind": "new_winner"
-    }
-  ],
+  "updates": [],
   "latestResults": [
     {
       "id": "sango-epi-5Luk5ZKM77yY",
@@ -27,7 +12,7 @@
       "status": "落札",
       "winningContractor": "株式会社ふくろ工房",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0660064007200640",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -40,7 +25,7 @@
       "winningContractor": "株式会社ゴセケン",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5774.pdf",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -53,7 +38,7 @@
       "winningContractor": "光栄工業",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5616.pdf",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -66,7 +51,7 @@
       "winningContractor": "大倭殖産 株式会社",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5906.pdf",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -78,7 +63,7 @@
       "status": "落札",
       "winningContractor": "逢坂建設",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -90,7 +75,7 @@
       "status": "落札",
       "winningContractor": "株式会社彩都建築設計",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -102,7 +87,7 @@
       "status": "落札",
       "winningContractor": "株式会社システムクリエイト",
       "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013305020260028&gamenMode=0",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -114,7 +99,7 @@
       "status": "落札",
       "winningContractor": "（有）ダイイチ",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601063",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -127,7 +112,7 @@
       "winningContractor": "株式会社 田中組",
       "link": "https://www.city.yamatokoriyama.lg.jp/soshiki/nyusatsukensaka/nyusatsu_keiyaku/2/1892.html",
       "pdfUrl": "https://www.city.yamatokoriyama.lg.jp/material/files/group/26/nk_kekka8-088.pdf",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     },
     {
@@ -138,7 +123,7 @@
       "biddingDate": "2026-11-20",
       "status": "落札",
       "link": "https://www.town.oyodo.lg.jp/./cmsfiles/contents/0000001/1945/ko08112005.pdf",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_opened_status"
     },
     {
@@ -149,7 +134,7 @@
       "biddingDate": "2026-11-20",
       "status": "落札",
       "link": "https://www.town.oyodo.lg.jp/./cmsfiles/contents/0000001/1945/ko08112004.pdf",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_opened_status"
     },
     {
@@ -161,7 +146,7 @@
       "status": "落札",
       "winningContractor": "簑原建築設計事務所",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "detectedAt": "2026-12-15T20:20:11.291Z",
+      "detectedAt": "2026-12-15T22:02:46.809Z",
       "kind": "new_winner"
     }
   ]
