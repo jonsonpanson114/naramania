@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T01:27:33.024Z",
-  "qualityGeneratedAt": "2026-12-15T01:24:47.356Z",
+  "generatedAt": "2026-12-15T06:29:26.814Z",
+  "qualityGeneratedAt": "2026-12-15T06:26:53.622Z",
   "itemCount": 350,
   "resultFollowUp": {
-    "totalCount": 20,
+    "totalCount": 19,
     "highCount": 15,
-    "mediumCount": 4,
+    "mediumCount": 3,
     "lowCount": 1,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
@@ -24,10 +24,6 @@
       {
         "municipality": "橿原市",
         "count": 2
-      },
-      {
-        "municipality": "五條市",
-        "count": 1
       }
     ],
     "samples": [
@@ -367,7 +363,7 @@
             "status": "落札",
             "announcementDate": "2026-12-01",
             "biddingDate": "2026-12-11",
-            "winningContractor": null,
+            "winningContractor": "逢坂建設",
             "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
             "pdfUrl": null
           },
@@ -477,16 +473,9 @@
   "dateIntegrity": {
     "announcementAfterBiddingCount": 0,
     "awardedWithoutBiddingDateCount": 0,
-    "awardedWithoutWinnerCount": 7,
+    "awardedWithoutWinnerCount": 6,
     "openWithWinnerCount": 0,
     "sampleTitles": [
-      {
-        "municipality": "五條市",
-        "title": "五條市消防団第3方面隊7分団4部屯所庫解体工事",
-        "status": "落札",
-        "announcementDate": "2026-12-01",
-        "biddingDate": "2026-12-11"
-      },
       {
         "municipality": "大淀町",
         "title": "岩壺地区農業用施設復旧工事（第8－農災－工－1号）【令和8年11月20日執行】 （pdf, 78.10KB）",
@@ -500,6 +489,13 @@
         "status": "落札",
         "announcementDate": "2026-11-20",
         "biddingDate": "2026-11-20"
+      },
+      {
+        "municipality": "大淀町",
+        "title": "大淀町立平畑運動公園体育館大規模改修工事に伴う実施設計業務【令和8年6月15日執行】 （pdf, 47.46KB）",
+        "status": "落札",
+        "announcementDate": "2026-06-15",
+        "biddingDate": "2026-06-15"
       }
     ]
   },

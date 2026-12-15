@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T01:24:47.358Z",
-  "totalRejected": 14448,
+  "generatedAt": "2026-12-15T06:26:53.626Z",
+  "totalRejected": 14460,
   "totalBorderlineRescued": 33,
   "byMunicipality": {
     "奈良市": {
@@ -60,7 +60,7 @@
       "borderlineRescued": 0
     },
     "川西町": {
-      "rejected": 48,
+      "rejected": 60,
       "borderlineRescued": 3
     },
     "平群町": {
@@ -67061,6 +67061,18 @@
     },
     {
       "municipality": "御所市",
+      "title": "競争入札等参加資格追加申請（建設工事）",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
+    },
+    {
+      "municipality": "御所市",
+      "title": "競争入札等参加資格追加申請（建設工事） ",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
+    },
+    {
+      "municipality": "御所市",
       "title": "競争入札等参加資格追加申請（物品購入）",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -67076,18 +67088,6 @@
         "購入",
         "物品"
       ]
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
     },
     {
       "municipality": "御所市",
@@ -67171,6 +67171,18 @@
     },
     {
       "municipality": "御所市",
+      "title": "競争入札等参加資格追加申請（建設工事）",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
+    },
+    {
+      "municipality": "御所市",
+      "title": "競争入札等参加資格追加申請（建設工事） ",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
+    },
+    {
+      "municipality": "御所市",
       "title": "競争入札等参加資格追加申請（物品購入）",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -67186,18 +67198,6 @@
         "購入",
         "物品"
       ]
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
     },
     {
       "municipality": "御所市",
@@ -67281,6 +67281,18 @@
     },
     {
       "municipality": "御所市",
+      "title": "競争入札等参加資格追加申請（建設工事）",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
+    },
+    {
+      "municipality": "御所市",
+      "title": "競争入札等参加資格追加申請（建設工事） ",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
+    },
+    {
+      "municipality": "御所市",
       "title": "競争入札等参加資格追加申請（物品購入）",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -67296,18 +67308,6 @@
         "購入",
         "物品"
       ]
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
     },
     {
       "municipality": "御所市",
@@ -94053,6 +94053,44 @@
       "title": "磯壁地区公園整備設計業務 ",
       "reason": "no_architecture_context",
       "matchedKeywords": []
+    },
+    {
+      "municipality": "川西町",
+      "title": "建設工事入札参加資格審査申請について（R9年度・R10年度 県外）",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "建設工事入札参加資格審査申請について（R9年度・R10年度 県外） ",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "測量・建設コンサルタント及び物品購入等入札参加資格審査申請について（R９年度、R１０年度 県外）",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "測量",
+        "購入",
+        "物品",
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "測量・建設コンサルタント及び物品購入等入札参加資格審査申請について（R９年度、R１０年度 県外） ",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "測量",
+        "購入",
+        "物品",
+        "資格審査"
+      ]
     },
     {
       "municipality": "川西町",
@@ -94197,6 +94235,44 @@
     },
     {
       "municipality": "川西町",
+      "title": "建設工事入札参加資格審査申請について（R9年度・R10年度 県外）",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "建設工事入札参加資格審査申請について（R9年度・R10年度 県外） ",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "測量・建設コンサルタント及び物品購入等入札参加資格審査申請について（R９年度、R１０年度 県外）",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "測量",
+        "購入",
+        "物品",
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "測量・建設コンサルタント及び物品購入等入札参加資格審査申請について（R９年度、R１０年度 県外） ",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "測量",
+        "購入",
+        "物品",
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
       "title": "令和8年度執行分 入札結果の公表",
       "reason": "no_architecture_context",
       "matchedKeywords": []
@@ -94335,6 +94411,44 @@
         "外壁"
       ],
       "borderlineRescue": true
+    },
+    {
+      "municipality": "川西町",
+      "title": "建設工事入札参加資格審査申請について（R9年度・R10年度 県外）",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "建設工事入札参加資格審査申請について（R9年度・R10年度 県外） ",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "測量・建設コンサルタント及び物品購入等入札参加資格審査申請について（R９年度、R１０年度 県外）",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "測量",
+        "購入",
+        "物品",
+        "資格審査"
+      ]
+    },
+    {
+      "municipality": "川西町",
+      "title": "測量・建設コンサルタント及び物品購入等入札参加資格審査申請について（R９年度、R１０年度 県外） ",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "測量",
+        "購入",
+        "物品",
+        "資格審査"
+      ]
     },
     {
       "municipality": "川西町",
