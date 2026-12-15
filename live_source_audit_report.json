@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T22:03:52.079Z",
-  "currentItemCount": 344,
+  "generatedAt": "2026-12-15T02:12:00.980Z",
+  "currentItemCount": 350,
   "checkedMunicipalities": [
     "奈良市",
     "橿原市",
@@ -36,10 +36,10 @@
   "scraperResults": [
     {
       "municipality": "奈良市",
-      "rawCount": 108,
-      "keptCount": 16,
-      "rejectedCount": 92,
-      "keptAnnouncementCount": 7,
+      "rawCount": 114,
+      "keptCount": 21,
+      "rejectedCount": 93,
+      "keptAnnouncementCount": 12,
       "keptResultCount": 9,
       "warnings": [],
       "errors": []
@@ -76,9 +76,9 @@
     },
     {
       "municipality": "大和郡山市",
-      "rawCount": 244,
+      "rawCount": 246,
       "keptCount": 25,
-      "rejectedCount": 219,
+      "rejectedCount": 221,
       "keptAnnouncementCount": 3,
       "keptResultCount": 22,
       "warnings": [],
@@ -178,9 +178,9 @@
     },
     {
       "municipality": "川西町",
-      "rawCount": 13,
+      "rawCount": 15,
       "keptCount": 5,
-      "rejectedCount": 8,
+      "rejectedCount": 10,
       "keptAnnouncementCount": 4,
       "keptResultCount": 1,
       "warnings": [],
@@ -283,34 +283,12 @@
   ],
   "coverage": {
     "checkedMunicipalityCount": 24,
-    "expectedItemCount": 290,
-    "matchedItemCount": 289,
-    "missingItemCount": 1,
+    "expectedItemCount": 295,
+    "matchedItemCount": 295,
+    "missingItemCount": 0,
     "duplicateTitleGroupCount": 32,
     "duplicateTitleItemCount": 73,
     "results": [
-      {
-        "municipality": "五條市",
-        "snapshotCount": 273,
-        "expectedCount": 34,
-        "matchedCount": 33,
-        "missingCount": 1,
-        "duplicateTitleGroupCount": 9,
-        "duplicateTitleItemCount": 23,
-        "missingItems": [
-          {
-            "id": "gojo-epi-2601067",
-            "municipality": "五條市",
-            "title": "五條市消防団第3方面隊7分団4部屯所庫解体工事",
-            "status": "落札",
-            "announcementDate": "2026-12-01",
-            "biddingDate": "2026-12-11",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
-            "reason": "snapshot item should be present in scraper_result"
-          }
-        ],
-        "status": "missing"
-      },
       {
         "municipality": "橿原市",
         "snapshotCount": 452,
@@ -319,6 +297,17 @@
         "missingCount": 0,
         "duplicateTitleGroupCount": 2,
         "duplicateTitleItemCount": 4,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "五條市",
+        "snapshotCount": 273,
+        "expectedCount": 34,
+        "matchedCount": 34,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 9,
+        "duplicateTitleItemCount": 23,
         "missingItems": [],
         "status": "ok"
       },
@@ -357,12 +346,23 @@
       },
       {
         "municipality": "大和郡山市",
-        "snapshotCount": 244,
+        "snapshotCount": 246,
         "expectedCount": 25,
         "matchedCount": 25,
         "missingCount": 0,
         "duplicateTitleGroupCount": 3,
         "duplicateTitleItemCount": 9,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "奈良市",
+        "snapshotCount": 114,
+        "expectedCount": 21,
+        "matchedCount": 21,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 7,
+        "duplicateTitleItemCount": 14,
         "missingItems": [],
         "status": "ok"
       },
@@ -374,17 +374,6 @@
         "missingCount": 0,
         "duplicateTitleGroupCount": 0,
         "duplicateTitleItemCount": 0,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
-        "municipality": "奈良市",
-        "snapshotCount": 108,
-        "expectedCount": 16,
-        "matchedCount": 16,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 7,
-        "duplicateTitleItemCount": 14,
         "missingItems": [],
         "status": "ok"
       },
@@ -456,7 +445,7 @@
       },
       {
         "municipality": "川西町",
-        "snapshotCount": 13,
+        "snapshotCount": 15,
         "expectedCount": 5,
         "matchedCount": 5,
         "missingCount": 0,
