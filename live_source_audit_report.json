@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:19:30.842Z",
+  "generatedAt": "2026-12-16T01:11:51.219Z",
   "currentItemCount": 349,
   "checkedMunicipalities": [
     "奈良市",
@@ -188,9 +188,9 @@
     },
     {
       "municipality": "山添村",
-      "rawCount": 3,
+      "rawCount": 4,
       "keptCount": 3,
-      "rejectedCount": 0,
+      "rejectedCount": 1,
       "keptAnnouncementCount": 2,
       "keptResultCount": 1,
       "warnings": [],
@@ -467,7 +467,7 @@
       },
       {
         "municipality": "山添村",
-        "snapshotCount": 3,
+        "snapshotCount": 4,
         "expectedCount": 3,
         "matchedCount": 3,
         "missingCount": 0,
