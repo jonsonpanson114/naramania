@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:42:37.698Z",
+  "generatedAt": "2026-12-16T04:29:09.263Z",
   "sources": [
     {
       "id": "constnews",
@@ -34,9 +34,8 @@
     {
       "id": "xtech",
       "label": "日経クロステック",
-      "fetched": 0,
-      "kept": 0,
-      "error": "timeout of 15000ms exceeded"
+      "fetched": 100,
+      "kept": 0
     },
     {
       "id": "naranp",
@@ -47,11 +46,24 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 76,
-      "kept": 12
+      "fetched": 75,
+      "kept": 11
     }
   ],
   "items": [
+    {
+      "id": "news-e4698c0ed1f5",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "森林技術センター整備基本構想・基本計画策定で公募型プロポ／参加表明書を２８日まで受付／奈良県",
+      "date": "2026-12-16",
+      "link": "https://www.constnews.com/?p=162384",
+      "excerpt": "奈良県は、「奈良県森林技術センター整備基本構想・基本計画策定業務」の公募型プロポーザルを公告した。参加表明書を２８日まで環境森林部森林環境課で持参または郵送によって受け付ける。企画提案書を２０２７年１月２２日までに提出さ…",
+      "orderer": "奈良県",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
     {
       "id": "news-c9ab726791fb",
       "source": "shinpou",
