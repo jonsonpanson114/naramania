@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:56:14.343Z",
+  "generatedAt": "2026-12-16T14:45:53.166Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 68,
-      "kept": 9
+      "fetched": 69,
+      "kept": 10
     }
   ],
   "items": [
@@ -76,6 +76,18 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 20
+    },
+    {
+      "id": "news-d593a8e6e7bc",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "再都市化",
+      "title": "閉校から17年、旧奈良工業高校跡地が大規模住宅街に！近鉄菖蒲池駅近くの約6.3haを再開発、奈良県が三都住建を選定、2027年春に土地引き渡しへ",
+      "date": "2026-12-16",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44d3o5SWVnZDNJbnlYcFBTRFFGZ1BXclU2MWpuQXVFZW1SWTNtWmNQVzR0NDA4Qk85R2xNNEdIOWh0RFVUcUhveU9fUWM2eTFOUWQ4aGt6Q2NMc1VXOEE?oc=5",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
     },
     {
       "id": "news-c9ab726791fb",
@@ -211,11 +223,11 @@
       "source": "googlenews",
       "sourceLabel": "一般紙・Web",
       "publisher": "47NEWS",
-      "title": "26年1１月の奈良県公共工事動向 件数、請負金額とも2カ月ぶりに前年同月を上回る‐西日本建設業保証奈良支店調べ",
+      "title": "2026年11月の奈良県公共工事動向 件数、請負金額とも2カ月ぶりに前年同月を上回る",
       "date": "2026-12-14",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01c1o4TEMwRmNfN2VYUUw3N3JEczBERjdUTEJGUHhwOTBtTllSZGJEd1h0SW5BbFpDb1RaUEloeU42QUFTWjBXOUU5bw?oc=5",
       "category": "construction",
-      "relevanceScore": 10,
+      "relevanceScore": 8,
       "results": []
     },
     {
