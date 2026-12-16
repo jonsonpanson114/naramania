@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:29:09.263Z",
+  "generatedAt": "2026-12-16T09:56:14.343Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 75,
-      "kept": 11
+      "fetched": 68,
+      "kept": 9
     }
   ],
   "items": [
@@ -63,6 +63,19 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 10
+    },
+    {
+      "id": "news-380fd80171b6",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "大建設計に決まる／高田こども家庭相談センター新築等工事基本・実施設計／奈良県",
+      "date": "2026-12-16",
+      "link": "https://www.constnews.com/?p=162395",
+      "excerpt": "奈良県は、「高田こども家庭相談センター新築等工事基本・実施設計業務」を一般競争入札し、１億０３５０万円（税別）で大建設計（東京都品川区）に決めた。１４日に契約した。予定価格は、１億２６３１万円（税別）。 施設の用途は、児…",
+      "orderer": "奈良県",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 20
     },
     {
       "id": "news-c9ab726791fb",
