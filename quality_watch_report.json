@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T06:28:14.693Z",
-  "qualityGeneratedAt": "2026-12-16T06:25:22.522Z",
-  "itemCount": 350,
+  "generatedAt": "2026-12-16T09:30:34.525Z",
+  "qualityGeneratedAt": "2026-12-16T09:30:28.122Z",
+  "itemCount": 352,
   "resultFollowUp": {
     "totalCount": 19,
     "highCount": 17,
@@ -509,15 +509,15 @@
         "municipality": "奈良県",
         "status": "ok",
         "severity": "error",
-        "totalCount": 76,
+        "totalCount": 78,
         "requiredLinkIncludes": [
           "ppi.ebid-kouji-gyoumu.pref.nara.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "ppi.ebid-kouji-gyoumu.pref.nara.jp": 76
+          "ppi.ebid-kouji-gyoumu.pref.nara.jp": 78
         },
-        "message": "奈良県: 76件 (公告16/結果60) / sources OK"
+        "message": "奈良県: 78件 (公告18/結果60) / sources OK"
       },
       {
         "municipality": "奈良市",
