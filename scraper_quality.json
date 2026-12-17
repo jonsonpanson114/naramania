@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-16T22:35:02.990Z",
+  "generatedAt": "2026-12-17T01:25:03.331Z",
   "source": "daily_scrape",
   "municipalityLastScraped": {
-    "奈良市": "2026-12-16T16:56:38.546Z",
-    "橿原市": "2026-12-16T16:56:38.546Z",
-    "生駒市": "2026-12-16T16:56:38.546Z",
-    "大和高田市": "2026-12-16T16:56:38.546Z",
-    "大和郡山市": "2026-12-16T16:56:38.546Z",
-    "葛城市": "2026-12-16T16:56:38.546Z",
-    "五條市": "2026-12-16T16:56:38.546Z",
-    "御所市": "2026-12-16T16:56:38.546Z",
-    "天理市": "2026-12-16T16:56:38.546Z",
-    "桜井市": "2026-12-16T16:56:38.546Z",
-    "宇陀市": "2026-12-16T16:56:38.546Z",
-    "田原本町": "2026-12-16T16:56:38.546Z",
-    "広陵町": "2026-12-16T16:56:38.546Z",
-    "香芝市": "2026-12-16T16:56:38.546Z",
-    "川西町": "2026-12-16T16:56:38.546Z",
-    "山添村": "2026-12-16T16:56:38.546Z",
-    "平群町": "2026-12-16T16:56:38.546Z",
-    "三宅町": "2026-12-16T16:56:38.546Z",
-    "安堵町": "2026-12-16T16:56:38.546Z",
-    "高取町": "2026-12-16T16:56:38.546Z",
-    "斑鳩町": "2026-12-16T16:56:38.546Z",
-    "三郷町": "2026-12-16T16:56:38.546Z",
-    "王寺町": "2026-12-16T16:56:38.546Z",
-    "大淀町": "2026-12-16T16:56:38.546Z",
+    "奈良市": "2026-12-17T01:25:03.331Z",
+    "橿原市": "2026-12-17T01:25:03.331Z",
+    "生駒市": "2026-12-17T01:25:03.331Z",
+    "大和高田市": "2026-12-17T01:25:03.331Z",
+    "大和郡山市": "2026-12-17T01:25:03.331Z",
+    "葛城市": "2026-12-17T01:25:03.331Z",
+    "五條市": "2026-12-17T01:25:03.331Z",
+    "御所市": "2026-12-17T01:25:03.331Z",
+    "天理市": "2026-12-17T01:25:03.331Z",
+    "桜井市": "2026-12-17T01:25:03.331Z",
+    "宇陀市": "2026-12-17T01:25:03.331Z",
+    "田原本町": "2026-12-17T01:25:03.331Z",
+    "広陵町": "2026-12-17T01:25:03.331Z",
+    "香芝市": "2026-12-17T01:25:03.331Z",
+    "川西町": "2026-12-17T01:25:03.331Z",
+    "山添村": "2026-12-17T01:25:03.331Z",
+    "平群町": "2026-12-17T01:25:03.331Z",
+    "三宅町": "2026-12-17T01:25:03.331Z",
+    "安堵町": "2026-12-17T01:25:03.331Z",
+    "高取町": "2026-12-17T01:25:03.331Z",
+    "斑鳩町": "2026-12-17T01:25:03.331Z",
+    "三郷町": "2026-12-17T01:25:03.331Z",
+    "王寺町": "2026-12-17T01:25:03.331Z",
+    "大淀町": "2026-12-17T01:25:03.331Z",
     "奈良県": "2026-12-16T22:35:02.990Z"
   },
-  "scrapedCount": 79,
-  "keptCount": 351,
-  "rejectedCount": 1,
+  "scrapedCount": 3022,
+  "keptCount": 352,
+  "rejectedCount": 2727,
   "oldestAnnouncementDate": "2025-02-02",
   "latestAnnouncementDate": "2026-12-16",
   "municipalityCount": 24,
@@ -71,8 +71,8 @@
       },
       {
         "municipality": "五條市",
-        "count": 23,
-        "changeFromPrevious": 0
+        "count": 24,
+        "changeFromPrevious": 1
       },
       {
         "municipality": "香芝市",
@@ -165,8 +165,16 @@
         "changeFromPrevious": 0
       }
     ],
-    "retainedFromPrevious": [],
-    "issues": []
+    "retainedFromPrevious": [
+      "高取町"
+    ],
+    "issues": [
+      {
+        "municipality": "高取町",
+        "level": "warning",
+        "message": "[高取町] 取得件数が急減したため既存データ 13件を維持しつつ、新規 15件を反映しています (baseline=28)"
+      }
+    ]
   },
   "dateAudit": {
     "announcementAfterBiddingCount": 0,
@@ -359,15 +367,15 @@
         },
         "status": "ok",
         "severity": "error",
-        "totalCount": 23,
+        "totalCount": 24,
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.gojo.lg.jp": 13,
-          "epi-cloud.fwd.ne.jp": 10
+          "city.gojo.lg.jp": 4,
+          "epi-cloud.fwd.ne.jp": 20
         },
         "announcementCount": 3,
-        "resultCount": 20,
-        "message": "五條市: 23件 (公告3/結果20) / sources OK"
+        "resultCount": 21,
+        "message": "五條市: 24件 (公告3/結果21) / sources OK"
       },
       {
         "expectation": {
@@ -503,11 +511,11 @@
         "totalCount": 21,
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.kashiba.lg.jp": 9
+          "city.kashiba.lg.jp": 5
         },
-        "announcementCount": 5,
-        "resultCount": 16,
-        "message": "香芝市: 21件 (公告5/結果16) / sources OK"
+        "announcementCount": 2,
+        "resultCount": 19,
+        "message": "香芝市: 21件 (公告2/結果19) / sources OK"
       },
       {
         "expectation": {
@@ -724,11 +732,11 @@
         "totalCount": 21,
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "epi-cloud.fwd.ne.jp": 12
+          "epi-cloud.fwd.ne.jp": 16
         },
-        "announcementCount": 5,
-        "resultCount": 16,
-        "message": "香芝市: 21件 (公告5/結果16) / sources OK"
+        "announcementCount": 2,
+        "resultCount": 19,
+        "message": "香芝市: 21件 (公告2/結果19) / sources OK"
       }
     ]
   },
@@ -737,6 +745,7 @@
     "itemsWithDescription": 85,
     "intelligenceExtractedCount": 85,
     "geminiExtractedCount": 85,
-    "taggedCount": 85
+    "taggedCount": 85,
+    "lastAugmentedAt": "2026-12-17T01:27:49.061Z"
   }
 }
