@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17T06:29:41.382Z",
-  "qualityGeneratedAt": "2026-12-17T06:27:18.567Z",
+  "generatedAt": "2026-12-17T21:59:38.169Z",
+  "qualityGeneratedAt": "2026-12-17T21:59:32.190Z",
   "itemCount": 352,
   "resultFollowUp": {
-    "totalCount": 19,
+    "totalCount": 18,
     "highCount": 17,
-    "mediumCount": 2,
+    "mediumCount": 1,
     "lowCount": 0,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
       {
         "municipality": "奈良県",
-        "count": 10
+        "count": 9
       },
       {
         "municipality": "大淀町",
@@ -29,7 +29,7 @@
     "samples": [
       {
         "priority": "high",
-        "ageDays": 240,
+        "ageDays": 241,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-79dc14038b",
@@ -45,8 +45,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 213,
-        "reason": "開札日から213日経過",
+        "ageDays": 214,
+        "reason": "開札日から214日経過",
         "item": {
           "id": "tawaramoto-2026051803",
           "municipality": "田原本町",
@@ -61,7 +61,7 @@
       },
       {
         "priority": "high",
-        "ageDays": 185,
+        "ageDays": 186,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-46ab50dbc8",
@@ -77,8 +77,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 182,
-        "reason": "開札日から182日経過",
+        "ageDays": 183,
+        "reason": "開札日から183日経過",
         "item": {
           "id": "nara-pref-29001013060020260055",
           "municipality": "奈良県",
@@ -93,8 +93,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 178,
-        "reason": "開札日から178日経過",
+        "ageDays": 179,
+        "reason": "開札日から179日経過",
         "item": {
           "id": "tawaramoto-1008062207",
           "municipality": "田原本町",
@@ -109,8 +109,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 178,
-        "reason": "開札日から178日経過",
+        "ageDays": 179,
+        "reason": "開札日から179日経過",
         "item": {
           "id": "tawaramoto-2026062201",
           "municipality": "田原本町",
@@ -125,8 +125,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 163,
-        "reason": "開札日から163日経過",
+        "ageDays": 164,
+        "reason": "開札日から164日経過",
         "item": {
           "id": "nara-pref-29005007060120260015",
           "municipality": "奈良県",
@@ -141,8 +141,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 153,
-        "reason": "開札日から153日経過",
+        "ageDays": 154,
+        "reason": "開札日から154日経過",
         "item": {
           "id": "nara-pref-29005007060120260018",
           "municipality": "奈良県",
@@ -157,8 +157,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 83,
-        "reason": "開札日から83日経過",
+        "ageDays": 84,
+        "reason": "開札日から84日経過",
         "item": {
           "id": "nara-pref-29001013401020260007",
           "municipality": "奈良県",
@@ -173,8 +173,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 64,
-        "reason": "開札日から64日経過",
+        "ageDays": 65,
+        "reason": "開札日から65日経過",
         "item": {
           "id": "nara-pref-29004060025020260077",
           "municipality": "奈良県",
@@ -517,7 +517,7 @@
         "sourceCounts": {
           "ppi.ebid-kouji-gyoumu.pref.nara.jp": 78
         },
-        "message": "奈良県: 78件 (公告18/結果60) / sources OK"
+        "message": "奈良県: 78件 (公告17/結果61) / sources OK"
       },
       {
         "municipality": "奈良市",

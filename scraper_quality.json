@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:27:18.567Z",
+  "generatedAt": "2026-12-17T21:59:32.190Z",
   "source": "daily_scrape",
   "municipalityLastScraped": {
     "奈良市": "2026-12-17T06:27:18.567Z",
@@ -26,11 +26,11 @@
     "三郷町": "2026-12-17T06:27:18.567Z",
     "王寺町": "2026-12-17T06:27:18.567Z",
     "大淀町": "2026-12-17T06:27:18.567Z",
-    "奈良県": "2026-12-16T22:35:02.990Z"
+    "奈良県": "2026-12-17T21:59:32.190Z"
   },
-  "scrapedCount": 3025,
+  "scrapedCount": 79,
   "keptCount": 352,
-  "rejectedCount": 2730,
+  "rejectedCount": 1,
   "oldestAnnouncementDate": "2025-02-02",
   "latestAnnouncementDate": "2026-12-16",
   "municipalityCount": 24,
@@ -165,16 +165,8 @@
         "changeFromPrevious": 0
       }
     ],
-    "retainedFromPrevious": [
-      "高取町"
-    ],
-    "issues": [
-      {
-        "municipality": "高取町",
-        "level": "warning",
-        "message": "[高取町] 取得件数が急減したため既存データ 13件を維持しつつ、新規 15件を反映しています (baseline=28)"
-      }
-    ]
+    "retainedFromPrevious": [],
+    "issues": []
   },
   "dateAudit": {
     "announcementAfterBiddingCount": 0,
@@ -227,9 +219,9 @@
         "sourceCounts": {
           "ppi.ebid-kouji-gyoumu.pref.nara.jp": 78
         },
-        "announcementCount": 18,
-        "resultCount": 60,
-        "message": "奈良県: 78件 (公告18/結果60) / sources OK"
+        "announcementCount": 17,
+        "resultCount": 61,
+        "message": "奈良県: 78件 (公告17/結果61) / sources OK"
       },
       {
         "expectation": {
@@ -745,7 +737,6 @@
     "itemsWithDescription": 85,
     "intelligenceExtractedCount": 85,
     "geminiExtractedCount": 85,
-    "taggedCount": 85,
-    "lastAugmentedAt": "2026-12-17T06:29:36.591Z"
+    "taggedCount": 85
   }
 }
