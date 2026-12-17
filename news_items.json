@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:22:36.852Z",
+  "generatedAt": "2026-12-17T15:57:52.459Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 64,
-      "kept": 9
+      "fetched": 67,
+      "kept": 10
     }
   ],
   "items": [
@@ -158,6 +158,44 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 12
+    },
+    {
+      "id": "news-87003e4bd7e0",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "アクセスしやすい都市拠点へ 立地適正化計画（案）",
+      "date": "2026-12-17",
+      "link": "https://shinpou-nara.com/142249/",
+      "excerpt": "橿原市は「橿原市立地適正化計画（案）」についてパブリックコメントを実施する。計画案は都市計画課やミグランス分庁舎、保健センター等で閲覧に供する。意見の受付は９年１月13日までで、持参または郵送、ＦＡＸ、電子メール等で受け付ける。問い合わせは都市計画課（電話０７４４―４７―３５４９",
+      "orderer": "橿原市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-c7dacd7124c1",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "自治体フロントヤード改革の推進など 第２期市ＤＸ推進計画（案）",
+      "date": "2026-12-17",
+      "link": "https://shinpou-nara.com/142247/",
+      "excerpt": "葛城市は「第２期葛城市ＤＸ推進計画（案）」についてパブリックコメントを実施する。計画案は市役所や新庄図書館、ゆうあいステーション等で閲覧に供する。意見の受付は９年１月15日までで、持参または郵送、ＦＡＸ、電子メールで受け付ける。問い合わせは企画政策課ＤＸ推進室（電話０７４５―４４",
+      "orderer": "葛城市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-76450023da5e",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "公明党",
+      "title": "リニア中央新幹線建設促進奈良県期成同盟会の総会",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOVUhKWE02R2V3RC01eWQ3cUIwdHFfcGRkNVFaOGQ2N185RWV2ODFLNDQ3cTRGdXJ6RHF4Y1lTWEZQNkVpOEtac3pERExCcUI4OXJUckNLZGtoYmZzcjNkWkwxaERLRGl1MzFXeXNFVU4wUXFtcFVlcUhzR2xrTXhfcXZKWFQ4ZzZvY0FQUzlVTDhrV01ZVUdCWjBRcnNybmhnLWZQQ0ozU0F0Ul9kaFlJWHlxVlg0Y3Z5OEJUN0l4NkVnOWx3c2ZLYTJsNmo3VXY0cDVvV2NGWldwckNJUW9OYThGNjVqVjU5Ymp0V3hHTDRudlVvMTdSU1dSTk9rWGZ4aDJGeDRuZGNWcl93YUJXRzliM19nZEhNampOakhHVWRiR3dPV0xwckZRb2N2cmxnaDlpUW90UVBUM3Nla0pmNXZScDNKMmxtb2g5aTM1RUJYelhZeXJlay03dU9LM1ZUamh4MjdFVEpzVG1yckt6UThQWW51TXRHR2c?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
     },
     {
       "id": "news-e4698c0ed1f5",
