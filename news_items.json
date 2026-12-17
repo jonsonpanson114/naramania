@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:40:11.760Z",
+  "generatedAt": "2026-12-17T10:22:36.852Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,119 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 68,
-      "kept": 10
+      "fetched": 64,
+      "kept": 9
     }
   ],
   "items": [
+    {
+      "id": "news-e8bff0427cb2",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "県立美術館整備基本計画の素案を公表／奈良春日野国際フォーラム甍を改修、施設整備費は１００億円を想定／奈良県",
+      "date": "2026-12-17",
+      "link": "https://www.constnews.com/?p=162470",
+      "excerpt": "奈良県は、「奈良県立美術館整備基本計画（素案）」を公表した。奈良公園内の「奈良春日野国際フォーラム甍」を改修して整備する。規模は既存建物も含めて延べ約１万３０００平方㍍とし、施設整備費は約１００億円を想定している。２０２…",
+      "orderer": "奈良県",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-e1b54330d4b0",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "１月２５日まで参加受付 同報系防災行政無線再整備工事 工期１０年３月２１日",
+      "date": "2026-12-17",
+      "link": "https://shinpou-nara.com/142214/",
+      "excerpt": "田原本町は「田原本町同報系防災行政無線再整備工事」に事後審査型条件付一般競争入札を適用して去る１７日に公告した。入札参加資格確認申請等を９年１月２５日まで受け付け、入札期間９年２月１日～５日で９年２月８日に開札する。 参加資格は▽電気通信工事業について建設業法第３条第６項に規定す",
+      "orderer": "田原本町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-26eaf95275de",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県こども家庭課 大建設計が落札 高田こども家庭相談Ｃ新築等設計",
+      "date": "2026-12-17",
+      "link": "https://shinpou-nara.com/142212/",
+      "excerpt": "奈良県こども家庭課が１１月２７日に開札（１２月１４日に契約）した一般競争入札「高田こども家庭相談センター新築等工事基本・実施設計業務」は大建設計が１億３５０万円（評価値８１・１４）で落札した。入札書比較価格１億２６３１万円。他の参加者は共同設計、内藤建築事務所、伊藤喜三郎建築研究",
+      "orderer": "県こども・女性局",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "大建設計",
+          "amount": "1億350万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 24
+    },
+    {
+      "id": "news-a7b2cf4fc0b9",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 和田エンジニアリングへ 石楠花トンネル照明ＬＥＤ化工事",
+      "date": "2026-12-17",
+      "link": "https://shinpou-nara.com/142209/",
+      "excerpt": "奈良県建設産業課が去る７日に開札（１２月１６日に契約）した一般競争入札「一般国道３６９号石楠花トンネル照明ＬＥＤ化工事（社会資本整備総合交付金事業（照明）（重点））第９―Ｐ１１―５―１号」は和田エンジニアリングが１億３５２０万円（評価値７９・７８５）で落札した。入札書比較価格１億",
+      "orderer": "県土マネジメント部",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "和田エンジニアリング",
+          "amount": "1億3520万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-0c99eb4276ee",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 １２月２８日まで参加受付 奈良商工高校トイレ環境改善整備 ９年１月１８日に開札",
+      "date": "2026-12-17",
+      "link": "https://shinpou-nara.com/142207/",
+      "excerpt": "奈良県建設産業課は「奈良商工高校ＷＣ棟（１３）、教室管理棟（１８）及び教室管理棟（１９）トイレ環境改善整備工事第８―３９号」に総合評価落札方式一般競争入札を適用して去る１６日に公告した。入札参加申込書を１２月２８日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-ba6ae492096f",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県土・施設企画課 三都住建を選定 奈良工業高校跡地戸建住宅事業者 ６・３㌶、９年４月以降引渡し",
+      "date": "2026-12-17",
+      "link": "https://shinpou-nara.com/142205/",
+      "excerpt": "奈良県総務部知事公室県土・施設企画課は、公募型プロポーザル「奈良工業高等学校跡地事業者選定事業」について、宅地の開発・造成並びに売買業、マンション・住宅の建設及び販売を手掛ける三都住建（大阪市中央区瓦町２丁目４番５号、五十嵐直秀代表取締役）を優先交渉権者に決定した。 参加申込書を",
+      "orderer": "県総務部",
+      "results": [
+        {
+          "kind": "選定",
+          "contractor": "３００点満点中２６１・５０点で三都住建"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-3e80cf5fac9b",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "防災統括室 セントラルで見直し 南部中核拠点基本計画検討 第２段階の具体化めざし 造成基本設計へ条件整理",
+      "date": "2026-12-17",
+      "link": "https://shinpou-nara.com/142202/",
+      "excerpt": "奈良県総務部知事公室防災統括室は、南部中核拠点（第２段階のコアゾーン）において防災上必要となる機能と施設規模・配置計画や概算事業費及び整備スケジュール等をとりまとめた「南部中核拠点（五條県有地）整備基本計画（令和７年６月策定）」について見直し、９年度にかけて造成基本設計に向けた与",
+      "orderer": "県総務部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
+    },
     {
       "id": "news-e4698c0ed1f5",
       "source": "constnews",
@@ -1141,6 +1249,27 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 8
+    },
+    {
+      "id": "osaka-award-sakai-5082000110",
+      "source": "sakai",
+      "sourceLabel": "堺市 入札結果",
+      "title": "奈良屋建築設計事務所が落札／東浅香山小学校ほか６校体育館空調整備工事設計業務／堺市",
+      "date": "2026-12-03",
+      "link": "https://sakai.efftis.jp/ebid01/PPI/Public/PPUBC00100#5082000110",
+      "excerpt": "落札金額: 20,210,000円",
+      "category": "construction",
+      "orderer": "堺市",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "奈良屋建築設計事務所",
+          "amount": "20,210,000円"
+        }
+      ],
+      "watchedFirms": [
+        "奈良屋建築設計事務所"
+      ]
     },
     {
       "id": "news-a17140f0963e",
