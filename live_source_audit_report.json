@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T07:10:38.174Z",
-  "currentItemCount": 352,
+  "generatedAt": "2026-12-18T02:10:41.775Z",
+  "currentItemCount": 353,
   "checkedMunicipalities": [
     "奈良市",
     "橿原市",
@@ -46,10 +46,10 @@
     },
     {
       "municipality": "橿原市",
-      "rawCount": 452,
-      "keptCount": 34,
-      "rejectedCount": 418,
-      "keptAnnouncementCount": 2,
+      "rawCount": 463,
+      "keptCount": 35,
+      "rejectedCount": 428,
+      "keptAnnouncementCount": 3,
       "keptResultCount": 32,
       "warnings": [],
       "errors": []
@@ -76,9 +76,9 @@
     },
     {
       "municipality": "大和郡山市",
-      "rawCount": 247,
+      "rawCount": 249,
       "keptCount": 25,
-      "rejectedCount": 222,
+      "rejectedCount": 224,
       "keptAnnouncementCount": 3,
       "keptResultCount": 22,
       "warnings": [],
@@ -96,9 +96,9 @@
     },
     {
       "municipality": "五條市",
-      "rawCount": 273,
+      "rawCount": 276,
       "keptCount": 34,
-      "rejectedCount": 239,
+      "rejectedCount": 242,
       "keptAnnouncementCount": 3,
       "keptResultCount": 31,
       "warnings": [],
@@ -252,11 +252,11 @@
     },
     {
       "municipality": "三郷町",
-      "rawCount": 187,
+      "rawCount": 189,
       "keptCount": 10,
-      "rejectedCount": 177,
-      "keptAnnouncementCount": 1,
-      "keptResultCount": 9,
+      "rejectedCount": 179,
+      "keptAnnouncementCount": 0,
+      "keptResultCount": 10,
       "warnings": [],
       "errors": []
     },
@@ -283,17 +283,17 @@
   ],
   "coverage": {
     "checkedMunicipalityCount": 24,
-    "expectedItemCount": 295,
-    "matchedItemCount": 295,
+    "expectedItemCount": 296,
+    "matchedItemCount": 296,
     "missingItemCount": 0,
     "duplicateTitleGroupCount": 32,
     "duplicateTitleItemCount": 73,
     "results": [
       {
         "municipality": "橿原市",
-        "snapshotCount": 452,
-        "expectedCount": 34,
-        "matchedCount": 34,
+        "snapshotCount": 463,
+        "expectedCount": 35,
+        "matchedCount": 35,
         "missingCount": 0,
         "duplicateTitleGroupCount": 2,
         "duplicateTitleItemCount": 4,
@@ -302,7 +302,7 @@
       },
       {
         "municipality": "五條市",
-        "snapshotCount": 273,
+        "snapshotCount": 276,
         "expectedCount": 34,
         "matchedCount": 34,
         "missingCount": 0,
@@ -346,7 +346,7 @@
       },
       {
         "municipality": "大和郡山市",
-        "snapshotCount": 247,
+        "snapshotCount": 249,
         "expectedCount": 25,
         "matchedCount": 25,
         "missingCount": 0,
@@ -390,7 +390,7 @@
       },
       {
         "municipality": "三郷町",
-        "snapshotCount": 187,
+        "snapshotCount": 189,
         "expectedCount": 10,
         "matchedCount": 10,
         "missingCount": 0,
