@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:57:52.459Z",
+  "generatedAt": "2026-12-18T01:38:15.480Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,61 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 67,
-      "kept": 10
+      "fetched": 64,
+      "kept": 9
     }
   ],
   "items": [
+    {
+      "id": "news-fd926efb26cb",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "日建機 内外需とも２桁増と堅調 １０月の建設機械出荷 トラクタ・油圧ショベル好調、１２ヵ月連続増",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142257/",
+      "excerpt": "日本建設機械工業会が発表した１０月度の建設機械出荷金額統計によると、総合計は前年同月比１２・９％増の３１３７億円となり、１２ヵ月連続の増加を記録した。内需・外需ともに２桁の伸びを見せ、業界全体として堅調な推移が続いている。 内需は、前年同月比１５・５％増の９８９億円となり、５ヵ月",
+      "orderer": "団体",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-2c9f524ff269",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "近畿地整 インフラＤＸ認定、令和８年度分の受付進む 来年１月１２日まで 直轄総合評価で加点対象",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142255/",
+      "excerpt": "近畿地方整備局は現在、ＩＣＴ施工の実践やデジタル技術を活用した人材育成に継続して取り組む建設企業を評価する「インフラＤＸ認定」の令和８年度募集を受け付けている。受付期間は来年１月１２日午後４時まで。 同制度は、建設業界の「新４Ｋ」実現や地元建設会社におけるＤＸの普及・定着を目的に",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-e96eeae368ef",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "セメント協会 奈良県の販売高は１万４１３７㌧ １０月度のセメント需給実績 国内販売は５０ヵ月連続減、輸出も大幅な前年割れ",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142251/",
+      "excerpt": "セメント協会がまとめた１０月度のセメント需給実績によると、全国のセメント生産量は３７１万７０００㌧で前年同月比９５・５％となり、３ヵ月連続で前年を下回った。国内販売が２７９万㌧で前年同月比９７・０％（５０ヵ月連続のマイナス）、輸出は５３万５０００㌧（同７８・５％）と４ヵ月連続で減",
+      "orderer": "団体",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-725fea721e13",
+      "source": "naranp",
+      "sourceLabel": "奈良新聞",
+      "title": "【地域この1年2026】五條市 官民協働で活性化",
+      "date": "2026-12-18",
+      "link": "https://www.nara-np.co.jp/news/20261218211742.html",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
     {
       "id": "news-e8bff0427cb2",
       "source": "constnews",
