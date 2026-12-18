@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:10:41.775Z",
+  "generatedAt": "2026-12-18T05:11:22.409Z",
   "currentItemCount": 353,
   "checkedMunicipalities": [
     "奈良市",
@@ -240,13 +240,13 @@
     },
     {
       "municipality": "斑鳩町",
-      "rawCount": 2,
+      "rawCount": 37,
       "keptCount": 2,
-      "rejectedCount": 0,
+      "rejectedCount": 35,
       "keptAnnouncementCount": 2,
       "keptResultCount": 0,
       "warnings": [
-        "斑鳩町: 取得2件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
+        "斑鳩町: 取得37件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
       ],
       "errors": []
     },
@@ -511,7 +511,7 @@
       },
       {
         "municipality": "斑鳩町",
-        "snapshotCount": 2,
+        "snapshotCount": 37,
         "expectedCount": 2,
         "matchedCount": 2,
         "missingCount": 0,
