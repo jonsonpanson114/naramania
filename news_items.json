@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:38:15.480Z",
+  "generatedAt": "2026-12-18T09:58:38.563Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,7 +46,7 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 64,
+      "fetched": 61,
       "kept": 9
     }
   ],
@@ -100,6 +100,103 @@
       "category": "construction",
       "relevanceScore": 6,
       "results": []
+    },
+    {
+      "id": "news-7eae45583956",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "延べ２万７０００平方㍍を想定／新西和医療センター整備基本計画案を公表／奈良県",
+      "date": "2026-12-18",
+      "link": "https://www.constnews.com/?p=162533",
+      "excerpt": "奈良県は、「新西和医療センター整備基本計画（案）」を公表した。既存の病院が老朽化し、耐震性にも課題があるため、ＪＲ法隆寺駅南側地区に移転して整備する。建物の規模は、４階建て延べ約２万７０００平方㍍。病床数は３００床。２０…",
+      "orderer": "奈良県",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-5166830084e1",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "１月４日まで参加受付 高野天川線庵住橋他橋梁補修工事",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142290/",
+      "excerpt": "奈良県吉野土木事務所は「主要地方道高野天川線庵住橋他橋梁補修工事（道路メンテナンス（橋梁））第３―Ｍ―６―３―３号」に総合評価落札方式一般競争入札を適用して去る１８日に公告した。入札参加申込書を９年１月４日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を９年１月",
+      "orderer": "県吉野土木事務所",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-acc10dde2ed1",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "広域水道Ｃ １月６日まで参加受付 下市―農水省間情報伝送設備更新",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142288/",
+      "excerpt": "奈良県広域水道企業団広域水道センターは「下市―農水省間情報伝送設備更新工事」に総合評価落札方式一般競争入札を適用して去る１６日に公告した。入札参加申込書を９年１月６日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を９年１月１３日～１９日に受け付けて９年１月２２日",
+      "orderer": "県広域水道企業団",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-362ee51b32d1",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県建設産業課 日水コンが落札 流域下水効率的な事業実施計画",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142284/",
+      "excerpt": "奈良県建設産業課が去る４日に開札（１２月１７日に契約）した一般競争入札「大和川上流・宇陀川流域下水道他効率的な事業実施のための基本的な計画策定委託（社会資本整備総合交付金事業）Ｒ８浄化委第７号・第二委第１０号・宇陀委第４号・吉野委第３号」は日水コンが６９１６万円（評価値７１・６５",
+      "orderer": "県土マネジメント部",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "日水コン",
+          "amount": "6916万円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-a9aa5d2e30ab",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "広域水道Ｃ １２月２８日まで参加受付 北葛線第１工区モニタリング支援",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142281/",
+      "excerpt": "奈良県広域水道企業団広域水道センターは「北葛線第１工区更新事業モニタリング支援業務委託」に総合評価落札方式一般競争入札を適用して去る１７日に公告した。入札参加申込書を１２月２８日まで、入札書・入札金額の内訳書及び低入札価格調査を受ける旨の届出を９年１月１２日～１８日に受け付けて９",
+      "orderer": "県広域水道企業団",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-7efdfa98f5bf",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "大店法届出を受理 ドラッグコスモス天理別所店 ９年４月１２日まで意見受付 店舗新設予定９年８月３日",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142278/",
+      "excerpt": "奈良県産業部は、コスモス薬品（福岡市博多区博多駅東２丁目１０番１号。横山英昭代表取締役）から「ドラッグコスモス天理別所店」に係る大規模小売店舗立地法第五条第一項の規定による大規模小売店舗新設の届出を１２月２日に受けたことから、９年４月１２日まで経営支援課及び天理市環境経済部産業振",
+      "orderer": "県産業・観光・雇用振興部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-b5e4fdeb4c78",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "森林環境課 １２月２８日まで参加受付 県森林技術Ｃ整備基本計画策定 施設・敷地は現センターを基本に 移転先候補地と各種比較検討実施",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142275/",
+      "excerpt": "奈良県環境森林部森林環境課は、去る１４日に公告した公募型プロポーザル「奈良県森林技術センター整備基本構想・基本計画策定業務委託」に係る参加表明書等を１２月２８日まで、企画提案書等を９年１月２２日まで郵便または持参により受け付ける。９年２月３日にプレゼンテーション及びヒアリングを行",
+      "orderer": "県水循環・森林・景観環境部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
     },
     {
       "id": "news-e8bff0427cb2",
