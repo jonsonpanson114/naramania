@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T21:59:38.169Z",
-  "qualityGeneratedAt": "2026-12-17T21:59:32.190Z",
-  "itemCount": 352,
+  "generatedAt": "2026-12-18T01:29:47.662Z",
+  "qualityGeneratedAt": "2026-12-18T01:26:53.417Z",
+  "itemCount": 353,
   "resultFollowUp": {
     "totalCount": 18,
     "highCount": 17,
@@ -537,15 +537,15 @@
         "municipality": "橿原市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 34,
+        "totalCount": 35,
         "requiredLinkIncludes": [
           "city.kashihara.nara.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.kashihara.nara.jp": 34
+          "city.kashihara.nara.jp": 35
         },
-        "message": "橿原市: 34件 (公告2/結果32) / sources OK"
+        "message": "橿原市: 35件 (公告3/結果32) / sources OK"
       },
       {
         "municipality": "生駒市",
