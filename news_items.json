@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:58:38.563Z",
+  "generatedAt": "2026-12-18T15:54:19.560Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 61,
-      "kept": 9
+      "fetched": 60,
+      "kept": 10
     }
   ],
   "items": [
@@ -197,6 +197,32 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 12
+    },
+    {
+      "id": "news-1db39d912451",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "９年１月１８日まで意見受付 地域公共交通計画（案）",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142334/",
+      "excerpt": "生駒市は「生駒市地域公共交通計画（案）」についてのパブリックコメントを実施する。計画案は市役所や鹿ノ台ふれあいホール、北コミュニティセンターＩＳＴＡはばたき、図書館等で閲覧に供する。意見の受付は９年１月18日までで、持参または郵送、ＦＡＸ、電子メールで受け付ける。問い合わせは防犯",
+      "orderer": "生駒市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-9c4c7c34ec46",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "新施設名称は「ＨＡＫＯＭＯ」 近鉄郡山駅周辺整備",
+      "date": "2026-12-18",
+      "link": "https://shinpou-nara.com/142329/",
+      "excerpt": "新施設イメージ 大和郡山市は12月市議会定例会にて、近鉄郡山駅周辺整備事業に伴う「近鉄郡山駅前店舗等公共駐車場共同開発事業」について報告を行った。今回の報告では、官民複合施設新施設の名称が「ＨＡＫＯＭＯ（ハコモ）」に決定したことや今後のスケジュール等が報告された。 ＨＡＫＯＭＯは",
+      "orderer": "大和郡山市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
     },
     {
       "id": "news-e8bff0427cb2",
