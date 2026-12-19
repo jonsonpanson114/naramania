@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:54:19.560Z",
+  "generatedAt": "2026-12-19T01:29:45.695Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,22 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 60,
-      "kept": 10
+      "fetched": 66,
+      "kept": 9
     }
   ],
   "items": [
+    {
+      "id": "news-14ed17c67038",
+      "source": "naranp",
+      "sourceLabel": "奈良新聞",
+      "title": "奈良市側が勝訴確定 奈良市新斎苑の土地取得を巡る住民訴訟",
+      "date": "2026-12-19",
+      "link": "https://www.nara-np.co.jp/news/20261219211214.html",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
     {
       "id": "news-fd926efb26cb",
       "source": "shinpou",
