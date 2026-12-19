@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:34:51.630Z",
+  "generatedAt": "2026-12-19T15:06:37.023Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,9 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 0,
-      "kept": 0,
-      "error": "Request failed with status code 503"
+      "fetched": 68,
+      "kept": 11
     }
   ],
   "items": [
@@ -75,6 +74,31 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 12
+    },
+    {
+      "id": "news-83f36eaca3b1",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "西保証奈良支店 １１月 県公共工事動向 １２２件で対前年同月比０・８％増 請負金額は５９億７９００万円に 累計は１０９９億円超で大幅増を維持",
+      "date": "2026-12-19",
+      "link": "https://shinpou-nara.com/142340/",
+      "excerpt": "西日本建設業保証奈良支店がまとめた１１月の県内公共工事動向（前払金保証実績）によると、同月の保証契約実績は件数が１２２件で前年同月比０・８％の増、請負金額は５９億７９００万円で同４１・３％の増となり、件数・金額ともに前年同月を上回った。 単月の発注者別動向を見ると、国は件数が８件",
+      "orderer": "民間",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-ff8b12a9e076",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "朝日新聞",
+      "title": "利用低迷で高山サイエンスプラザ解体へ 先端大支援財団も解散に [奈良県]",
+      "date": "2026-12-19",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84TUxOOEtiV3h2OW1iLWk0c1Nhd1FkOEVTMHU3T0xZTmNpX0g3NGdGeC1YVE90aWRjTEdTb2luQUFjUUJQcTd2VFJVLS1GT2RBQ3BxSmZJRDlMVjI3VHRueHVkTHBKd3M?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
     },
     {
       "id": "news-fd926efb26cb",
