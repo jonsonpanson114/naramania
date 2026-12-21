@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:23:39.177Z",
+  "generatedAt": "2026-12-21T01:27:41.949Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,22 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 72,
+      "fetched": 75,
       "kept": 13
     }
   ],
   "items": [
+    {
+      "id": "news-85b38a81a122",
+      "source": "naranp",
+      "sourceLabel": "奈良新聞",
+      "title": "考古学ファン、前方後円墳の可能性を確かめる 奈良市の葛城塚古墳で現地説明会",
+      "date": "2026-12-21",
+      "link": "https://www.nara-np.co.jp/news/20261221211319.html",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
     {
       "id": "news-14ed17c67038",
       "source": "naranp",
