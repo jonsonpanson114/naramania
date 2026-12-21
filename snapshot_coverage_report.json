@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T07:26:45.809Z",
+  "generatedAt": "2026-12-21T14:28:59.611Z",
   "checkedMunicipalityCount": 24,
-  "expectedItemCount": 355,
-  "matchedItemCount": 355,
+  "expectedItemCount": 354,
+  "matchedItemCount": 354,
   "missingItemCount": 0,
   "duplicateTitleGroupCount": 25,
-  "duplicateTitleItemCount": 58,
+  "duplicateTitleItemCount": 57,
   "results": [
     {
       "municipality": "奈良県",
@@ -64,12 +64,12 @@
     },
     {
       "municipality": "五條市",
-      "snapshotCount": 25,
-      "expectedCount": 25,
-      "matchedCount": 25,
+      "snapshotCount": 24,
+      "expectedCount": 24,
+      "matchedCount": 24,
       "missingCount": 0,
       "duplicateTitleGroupCount": 2,
-      "duplicateTitleItemCount": 6,
+      "duplicateTitleItemCount": 5,
       "missingItems": [],
       "status": "ok"
     },
