@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:13:06.653Z",
+  "generatedAt": "2026-12-21T07:10:43.337Z",
   "currentItemCount": 355,
   "checkedMunicipalities": [
     "奈良市",
@@ -106,9 +106,9 @@
     },
     {
       "municipality": "御所市",
-      "rawCount": 15,
+      "rawCount": 13,
       "keptCount": 1,
-      "rejectedCount": 14,
+      "rejectedCount": 12,
       "keptAnnouncementCount": 0,
       "keptResultCount": 1,
       "warnings": [],
@@ -533,7 +533,7 @@
       },
       {
         "municipality": "御所市",
-        "snapshotCount": 15,
+        "snapshotCount": 13,
         "expectedCount": 1,
         "matchedCount": 1,
         "missingCount": 0,
