@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T23:05:51.830Z",
-  "qualityGeneratedAt": "2026-12-20T23:05:45.364Z",
-  "itemCount": 353,
+  "generatedAt": "2026-12-21T01:31:05.029Z",
+  "qualityGeneratedAt": "2026-12-21T01:28:18.936Z",
+  "itemCount": 355,
   "resultFollowUp": {
     "totalCount": 18,
     "highCount": 17,
@@ -350,11 +350,11 @@
         "municipality": "五條市",
         "status": "ok",
         "severity": "error",
-        "count": 20,
+        "count": 21,
         "requiredLinkIncludes": [
           "epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction"
         ],
-        "message": "五條市 情報公開サイト: 20件確認",
+        "message": "五條市 情報公開サイト: 21件確認",
         "matches": [
           {
             "id": "gojo-epi-2601067",
@@ -365,6 +365,17 @@
             "biddingDate": "2026-12-11",
             "winningContractor": "逢坂建設",
             "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
+            "pdfUrl": null
+          },
+          {
+            "id": "gojo-epi-2601062",
+            "municipality": "五條市",
+            "title": "ベストラインスタジアム施設改修工事",
+            "status": "不調",
+            "announcementDate": "2026-11-18",
+            "biddingDate": "2026-12-21",
+            "winningContractor": null,
+            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601062",
             "pdfUrl": null
           },
           {
@@ -454,17 +465,6 @@
             "winningContractor": "（株）タツミ建設",
             "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601014",
             "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601002",
-            "municipality": "五條市",
-            "title": "宗桧公民館改修工事",
-            "status": "不調",
-            "announcementDate": "2026-05-01",
-            "biddingDate": "2026-05-27",
-            "winningContractor": null,
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601002",
-            "pdfUrl": null
           }
         ]
       }
@@ -537,15 +537,15 @@
         "municipality": "橿原市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 35,
+        "totalCount": 36,
         "requiredLinkIncludes": [
           "city.kashihara.nara.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.kashihara.nara.jp": 35
+          "city.kashihara.nara.jp": 36
         },
-        "message": "橿原市: 35件 (公告3/結果32) / sources OK"
+        "message": "橿原市: 36件 (公告3/結果33) / sources OK"
       },
       {
         "municipality": "生駒市",
@@ -611,7 +611,7 @@
         "municipality": "五條市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 24,
+        "totalCount": 25,
         "requiredLinkIncludes": [
           "city.gojo.lg.jp",
           "epi-cloud.fwd.ne.jp"
@@ -619,9 +619,9 @@
         "missingLinkIncludes": [],
         "sourceCounts": {
           "city.gojo.lg.jp": 4,
-          "epi-cloud.fwd.ne.jp": 20
+          "epi-cloud.fwd.ne.jp": 21
         },
-        "message": "五條市: 24件 (公告3/結果21) / sources OK"
+        "message": "五條市: 25件 (公告3/結果22) / sources OK"
       },
       {
         "municipality": "御所市",
