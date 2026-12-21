@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T06:27:19.042Z",
-  "totalRejected": 14546,
+  "generatedAt": "2026-12-21T07:23:57.812Z",
+  "totalRejected": 14534,
   "totalBorderlineRescued": 33,
   "byMunicipality": {
     "奈良市": {
@@ -32,7 +32,7 @@
       "borderlineRescued": 0
     },
     "御所市": {
-      "rejected": 36,
+      "rejected": 24,
       "borderlineRescued": 0
     },
     "天理市": {
@@ -67641,30 +67641,6 @@
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（業務委託等）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（業務委託等） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
       "title": "競争入札等参加資格追加申請（物品購入）",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -67683,19 +67659,15 @@
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（測量・建設コンサルタント等業務委託）",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "測量"
-      ]
+      "title": "競争入札等参加資格追加申請（建設工事）",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（測量・建設コンサルタント等業務委託） ",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "測量"
-      ]
+      "title": "競争入札等参加資格追加申請（建設工事） ",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
     },
     {
       "municipality": "御所市",
@@ -67723,30 +67695,6 @@
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（業務委託等）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（業務委託等） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
       "title": "競争入札等参加資格追加申請（物品購入）",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -67765,19 +67713,15 @@
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（測量・建設コンサルタント等業務委託）",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "測量"
-      ]
+      "title": "競争入札等参加資格追加申請（建設工事）",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（測量・建設コンサルタント等業務委託） ",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "測量"
-      ]
+      "title": "競争入札等参加資格追加申請（建設工事） ",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
     },
     {
       "municipality": "御所市",
@@ -67805,30 +67749,6 @@
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（業務委託等）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（業務委託等） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事）",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（建設工事） ",
-      "reason": "no_architecture_context",
-      "matchedKeywords": []
-    },
-    {
-      "municipality": "御所市",
       "title": "競争入札等参加資格追加申請（物品購入）",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -67847,19 +67767,15 @@
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（測量・建設コンサルタント等業務委託）",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "測量"
-      ]
+      "title": "競争入札等参加資格追加申請（建設工事）",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
     },
     {
       "municipality": "御所市",
-      "title": "競争入札等参加資格追加申請（測量・建設コンサルタント等業務委託） ",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "測量"
-      ]
+      "title": "競争入札等参加資格追加申請（建設工事） ",
+      "reason": "no_architecture_context",
+      "matchedKeywords": []
     },
     {
       "municipality": "天理市",
