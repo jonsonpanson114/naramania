@@ -1,32 +1,7 @@
 {
-  "generatedAt": "2026-12-21T01:28:18.929Z",
+  "generatedAt": "2026-12-21T06:27:19.033Z",
   "source": "daily_scrape",
-  "updates": [
-    {
-      "id": "gojo-epi-2601062",
-      "municipality": "五條市",
-      "title": "ベストラインスタジアム施設改修工事",
-      "announcementDate": "2026-11-18",
-      "biddingDate": "2026-12-21",
-      "status": "不調",
-      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601062",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
-      "kind": "new_failure"
-    },
-    {
-      "id": "kashihara-result-5083001272",
-      "municipality": "橿原市",
-      "title": "畝傍南小学校 プールろ過装置修繕業務",
-      "announcementDate": "2026-12-17",
-      "biddingDate": "2026-12-17",
-      "status": "落札",
-      "winningContractor": "光伸㈱",
-      "link": "https://www.city.kashihara.nara.jp/soshiki/1019/gyomu/1/1/1/reiwa8nen/20259.html",
-      "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001272k.pdf",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
-      "kind": "new_winner"
-    }
-  ],
+  "updates": [],
   "latestResults": [
     {
       "id": "gojo-epi-2601062",
@@ -36,7 +11,7 @@
       "biddingDate": "2026-12-21",
       "status": "不調",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601062",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_failure"
     },
     {
@@ -48,7 +23,7 @@
       "status": "落札",
       "winningContractor": "有限会社三矢建設",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0660064007200640",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -61,7 +36,7 @@
       "winningContractor": "光伸㈱",
       "link": "https://www.city.kashihara.nara.jp/soshiki/1019/gyomu/1/1/1/reiwa8nen/20259.html",
       "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001272k.pdf",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -74,7 +49,7 @@
       "winningContractor": "株式会社ゴセケン",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5774.pdf",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -87,7 +62,7 @@
       "winningContractor": "光栄工業",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5616.pdf",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -100,7 +75,7 @@
       "winningContractor": "大倭殖産 株式会社",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5906.pdf",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -112,7 +87,7 @@
       "status": "落札",
       "winningContractor": "逢坂建設",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -124,7 +99,7 @@
       "status": "落札",
       "winningContractor": "中央コンサルタンツ株式会社",
       "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013060020260235&gamenMode=0",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -136,7 +111,7 @@
       "status": "落札",
       "winningContractor": "株式会社彩都建築設計",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -148,7 +123,7 @@
       "status": "落札",
       "winningContractor": "株式会社システムクリエイト",
       "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013305020260028&gamenMode=0",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -160,7 +135,7 @@
       "status": "落札",
       "winningContractor": "（有）ダイイチ",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601063",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     },
     {
@@ -173,7 +148,7 @@
       "winningContractor": "株式会社 田中組",
       "link": "https://www.city.yamatokoriyama.lg.jp/soshiki/nyusatsukensaka/nyusatsu_keiyaku/2/1892.html",
       "pdfUrl": "https://www.city.yamatokoriyama.lg.jp/material/files/group/26/nk_kekka8-088.pdf",
-      "detectedAt": "2026-12-21T01:28:18.929Z",
+      "detectedAt": "2026-12-21T06:27:19.033Z",
       "kind": "new_winner"
     }
   ]
