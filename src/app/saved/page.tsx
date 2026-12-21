@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { BiddingItem } from '@/types/bidding';
 import { AppShell } from '@/components/AppShell';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -77,8 +77,8 @@ function itemTone(distance: ReturnType<typeof biddingDistance>) {
     };
     return {
         rail: 'border-amber-100 bg-amber-50/80',
-        badge: 'bg-amber-300 text-stone-950',
-        date: 'text-stone-950',
+        badge: 'bg-amber-300 text-primary',
+        date: 'text-primary',
     };
 }
 
@@ -89,26 +89,30 @@ function statusTone(status: BiddingItem['status']) {
     return 'border-stone-200 bg-stone-50 text-stone-600';
 }
 
-export default function SavedPage() {
-    const [savedItems, setSavedItems] = useState<SavedBiddingItem[]>(() => {
-        if (typeof window === 'undefined') {
-            return [];
-        }
-        const stored = localStorage.getItem('naramania_saved');
-        if (stored) {
-            try {
-                const items = JSON.parse(stored) as SavedBiddingItem[];
-                return items.map(item => ({
-                    ...item,
-                    salesStatus: item.salesStatus || 'pending',
-                }));
-            } catch (e) {
-                console.error(e);
-                return [];
-            }
-        }
+function readSavedItems(): SavedBiddingItem[] {
+    const stored = localStorage.getItem('naramania_saved');
+    if (!stored) return [];
+    try {
+        const items = JSON.parse(stored) as SavedBiddingItem[];
+        return items.map(item => ({ ...item, salesStatus: item.salesStatus || 'pending' }));
+    } catch (e) {
+        console.error(e);
         return [];
-    });
+    }
+}
+
+export default function SavedPage() {
+    const [savedItems, setSavedItems] = useState<SavedBiddingItem[]>([]);
+    const [loaded, setLoaded] = useState(false);
+
+    // 端末に保存した案件は、表示してから読む(組み立て中に読むと、サーバー側の0件と食い違ってエラーになる)
+    useEffect(() => {
+        const timer = window.setTimeout(() => {
+            setSavedItems(readSavedItems());
+            setLoaded(true);
+        }, 0);
+        return () => window.clearTimeout(timer);
+    }, []);
 
     const [activeTab, setActiveTab] = useState<SalesStatus | 'all'>('all');
 
@@ -152,74 +156,58 @@ export default function SavedPage() {
 
     return (
         <AppShell>
-            <div className="[font-family:'BIZ_UDPGothic','Yu_Gothic','Hiragino_Kaku_Gothic_ProN',sans-serif]">
-                <motion.section
-                    initial={{ opacity: 0, y: 18 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.45 }}
-                    className="mb-6 overflow-hidden rounded-[2rem] border border-amber-200/70 bg-gradient-to-br from-stone-950 via-stone-900 to-amber-950 p-6 text-white shadow-soft lg:p-7"
-                >
-                    <div className="flex flex-col gap-6 xl:flex-row xl:items-end xl:justify-between">
-                        <div>
-                            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.24em] text-amber-100">
-                                <Bookmark size={14} />
-                                Saved Pipeline
-                            </div>
-                            <h2 className="mt-4 text-3xl font-bold tracking-[0.04em]">保存済み案件</h2>
-                            <p className="mt-3 max-w-3xl text-sm leading-7 tracking-[0.04em] text-stone-200/75">
-                                保存した案件を、公告日・開札日・残り日数・営業状況で確認できます。近い開札から優先して並べています。
-                            </p>
-                            <nav aria-label="営業の関連ページ" className="mt-4 flex flex-wrap gap-2">
-                                {[
-                                    ['/tracking', '施設・事業の追跡'],
-                                    ['/firms', '設計事務所の訪問準備'],
-                                    ['/design-map', '設計案件マップで見る'],
-                                ].map(([href, label]) => (
-                                    <Link key={href} href={href} className="inline-flex rounded-full border border-white/25 px-4 py-2 text-xs font-bold tracking-[0.12em] text-white transition hover:bg-white/10">{label}</Link>
-                                ))}
-                            </nav>
-                        </div>
-                        <div className="grid w-full max-w-xl grid-cols-3 gap-2 rounded-3xl border border-white/10 bg-white/10 p-2 text-center backdrop-blur">
-                            <div className="rounded-2xl bg-white/10 px-3 py-3">
-                                <p className="text-[9px] uppercase tracking-[0.2em] text-stone-300">保存中</p>
-                                <p className="mt-1 text-2xl font-light tabular-nums text-white">{savedItems.length}</p>
-                            </div>
-                            <div className="rounded-2xl bg-white/10 px-3 py-3">
-                                <p className="text-[9px] uppercase tracking-[0.2em] text-stone-300">7日以内</p>
-                                <p className="mt-1 text-2xl font-light tabular-nums text-rose-200">{upcomingCount}</p>
-                            </div>
-                            <div className="rounded-2xl bg-white/10 px-3 py-3">
-                                <p className="text-[9px] uppercase tracking-[0.2em] text-stone-300">受注</p>
-                                <p className="mt-1 text-2xl font-light tabular-nums text-emerald-200">{wonCount}</p>
-                            </div>
-                        </div>
+            <div>
+                <header className="mb-5">
+                    <h1 className="paper-title">営業管理</h1>
+                    <p className="mt-1.5 text-sm leading-6 text-secondary">
+                        保存した案件を、近い開札から順に並べています。営業状況もここで変えられます。
+                    </p>
+                    <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+                        <nav aria-label="営業の関連ページ" className="flex flex-wrap gap-2">
+                            {[
+                                ['/tracking', '施設・事業の追跡'],
+                                ['/firms', '設計事務所の訪問準備'],
+                                ['/design-map', '設計案件マップ'],
+                            ].map(([href, label]) => (
+                                <Link key={href} href={href} className="paper-button">{label}</Link>
+                            ))}
+                        </nav>
+                        <dl className="flex gap-5 text-sm">
+                            {[
+                                ['保存中', savedItems.length],
+                                ['7日以内に開札', upcomingCount],
+                                ['受注', wonCount],
+                            ].map(([label, count]) => (
+                                <div key={label} className="flex items-baseline gap-1.5">
+                                    <dt className="text-secondary">{label}</dt>
+                                    <dd className="text-xl font-bold tabular-nums">{count}<span className="ml-0.5 text-xs font-normal">件</span></dd>
+                                </div>
+                            ))}
+                        </dl>
                     </div>
-                </motion.section>
+                </header>
 
-                {savedItems.length === 0 ? (
+                {!loaded ? null : savedItems.length === 0 ? (
                     <motion.div
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
-                        className="rounded-[2rem] border border-dashed border-stone-300 bg-white/75 px-6 py-16 text-center shadow-sm"
+                        className="paper-panel px-6 py-12 text-center"
                     >
-                        <Bookmark className="mx-auto mb-6 h-12 w-12 text-stone-300" />
-                        <p className="text-sm font-bold tracking-[0.08em] text-stone-500">保存済み案件はありません</p>
-                        <p className="mt-3 text-xs leading-6 tracking-[0.06em] text-stone-400">
-                            案件検索やダッシュボードから、営業したい案件を保存してください。
+                        <Bookmark className="mx-auto mb-4 h-10 w-10 text-accent" aria-hidden />
+                        <p className="font-bold">保存した案件はまだありません</p>
+                        <p className="mt-2 text-sm leading-6 text-secondary">
+                            案件の詳細で「営業管理に保存」を押すと、ここに並びます。
                         </p>
-                        <Link href="/search" className="mt-8 inline-flex rounded-full bg-stone-950 px-6 py-3 text-xs font-bold tracking-[0.14em] text-white transition hover:bg-amber-700">
+                        <Link href="/search" className="paper-button paper-button-primary mt-6">
                             案件を探す
                         </Link>
                     </motion.div>
                 ) : (
                     <div className="space-y-5">
-                        <div className="overflow-hidden rounded-[2rem] border border-stone-200 bg-white/80 shadow-sm">
-                            <div className="flex flex-col gap-4 border-b border-stone-200 bg-white p-5 lg:flex-row lg:items-center lg:justify-between">
-                                <div>
-                                    <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-stone-400">Sales Status</p>
-                                    <h3 className="mt-2 text-xl font-bold tracking-[0.04em] text-stone-950">営業状況で絞り込み</h3>
-                                </div>
-                                <div className="inline-flex items-center gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-2 text-xs font-bold tracking-[0.08em] text-amber-800">
+                        <div className="paper-panel overflow-hidden">
+                            <div className="home-section-heading">
+                                <h2>営業状況で絞り込み</h2>
+                                <div className="inline-flex items-center gap-2 rounded-md border border-amber-200 bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-800">
                                     <Briefcase size={15} />
                                     アプローチ前 {unsentCount} 件
                                 </div>
@@ -229,10 +217,10 @@ export default function SavedPage() {
                                 <button
                                     type="button"
                                     onClick={() => setActiveTab('all')}
-                                    className={`rounded-full border px-4 py-2 text-xs font-bold tracking-[0.1em] transition ${
+                                    className={`rounded-md border px-3 py-2 text-xs font-bold transition ${
                                         activeTab === 'all'
-                                            ? 'border-stone-950 bg-stone-950 text-white'
-                                            : 'border-stone-200 bg-white text-stone-500 hover:border-stone-500 hover:text-stone-950'
+                                            ? 'border-accent bg-accent text-white'
+                                            : 'border-stone-200 bg-white text-secondary hover:border-stone-500 hover:text-primary'
                                     }`}
                                 >
                                     すべて <span className="ml-2 rounded-full bg-white/15 px-2 py-0.5">{savedItems.length}</span>
@@ -246,15 +234,15 @@ export default function SavedPage() {
                                             key={status}
                                             type="button"
                                             onClick={() => setActiveTab(status)}
-                                            className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-xs font-bold tracking-[0.1em] transition ${
+                                            className={`inline-flex items-center gap-2 rounded-md border px-3 py-2 text-xs font-bold transition ${
                                                 isActive
                                                     ? `${config.bg} ${config.color} ${config.border} shadow-sm`
-                                                    : 'border-stone-200 bg-white text-stone-500 hover:border-stone-500 hover:text-stone-950'
+                                                    : 'border-stone-200 bg-white text-secondary hover:border-stone-500 hover:text-primary'
                                             }`}
                                         >
                                             <Icon size={14} />
                                             {config.label}
-                                            <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[10px] text-stone-500">{getCount(status)}</span>
+                                            <span className="rounded-full bg-stone-100 px-2 py-0.5 text-xs text-secondary">{getCount(status)}</span>
                                         </button>
                                     );
                                 })}
@@ -262,8 +250,8 @@ export default function SavedPage() {
                         </div>
 
                         {filteredItems.length === 0 ? (
-                            <div className="rounded-[2rem] border border-dashed border-stone-300 bg-white/60 px-6 py-14 text-center">
-                                <p className="text-sm tracking-[0.08em] text-stone-400">このステータスの保存案件はありません。</p>
+                            <div className="paper-panel px-6 py-10 text-center">
+                                <p className="text-sm text-secondary">このステータスの保存案件はありません。</p>
                             </div>
                         ) : (
                             <motion.div layout className="grid gap-3">
@@ -283,35 +271,35 @@ export default function SavedPage() {
                                                 animate={{ opacity: 1, y: 0 }}
                                                 exit={{ opacity: 0, scale: 0.98 }}
                                                 transition={{ duration: 0.25, delay: Math.min(index * 0.015, 0.15) }}
-                                                className="group overflow-hidden rounded-[1.25rem] border border-stone-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:border-amber-300 hover:shadow-md"
+                                                className="paper-panel group overflow-hidden"
                                             >
                                                 <div className="grid lg:grid-cols-[128px_minmax(0,1fr)_270px]">
                                                     <div className={`border-b p-4 lg:border-b-0 lg:border-r ${tone.rail}`}>
-                                                        <p className={`inline-flex rounded-full px-2.5 py-1 text-[10px] font-bold tracking-[0.14em] ${tone.badge}`}>
+                                                        <p className={`inline-flex rounded-full px-2.5 py-1 text-xs font-bold ${tone.badge}`}>
                                                             {distance.label}
                                                         </p>
-                                                        <p className="mt-3 flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-[0.18em] text-stone-500">
+                                                        <p className="mt-3 flex items-center gap-1.5 text-xs font-bold text-secondary">
                                                             <CalendarClock size={12} /> 開札日
                                                         </p>
-                                                        <p className={`mt-1 text-2xl font-bold tabular-nums tracking-tight ${tone.date}`}>
+                                                        <p className={`mt-1 text-2xl font-bold tabular-nums ${tone.date}`}>
                                                             {formatDate(item.biddingDate)}
                                                         </p>
-                                                        <div className="mt-3 rounded-xl border border-white/80 bg-white/70 px-3 py-2">
-                                                            <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-stone-400">公告</p>
+                                                        <div className="mt-3 rounded-md border border-white/80 bg-white/70 px-3 py-2">
+                                                            <p className="text-xs font-bold text-secondary">公告</p>
                                                             <p className="mt-0.5 text-sm tabular-nums text-stone-700">{formatDate(item.announcementDate)}</p>
                                                         </div>
                                                     </div>
 
                                                     <div className="p-4 lg:p-5">
                                                         <div className="flex flex-wrap items-center gap-2.5">
-                                                            <span className={`rounded-full border px-3 py-1 text-[10px] font-bold tracking-[0.14em] ${statusTone(item.status)}`}>
+                                                            <span className={`rounded-full border px-3 py-1 text-xs font-bold ${statusTone(item.status)}`}>
                                                                 {item.status}
                                                             </span>
-                                                            <span className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-stone-50 px-2.5 py-1 text-[10px] font-bold tracking-[0.12em] text-stone-600">
+                                                            <span className="inline-flex items-center gap-1.5 rounded-full border border-stone-200 bg-stone-50 px-2.5 py-1 text-xs font-bold text-stone-600">
                                                                 <MapPin size={12} />
                                                                 {item.municipality}
                                                             </span>
-                                                            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-100 bg-amber-50 px-2.5 py-1 text-[10px] font-bold tracking-[0.12em] text-amber-700">
+                                                            <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-100 bg-amber-50 px-2.5 py-1 text-xs font-bold text-amber-700">
                                                                 <Building2 size={12} />
                                                                 {item.type}
                                                             </span>
@@ -319,45 +307,45 @@ export default function SavedPage() {
 
                                                         <Link
                                                             href={`/project/${item.id}`}
-                                                            className="mt-3 block text-[18px] font-bold leading-8 tracking-[0.02em] text-stone-950 transition group-hover:text-amber-700 lg:text-[20px]"
+                                                            className="mt-3 block text-[18px] font-bold leading-8 text-primary transition group-hover:text-accent group-hover:underline lg:text-[20px]"
                                                         >
                                                             {item.title}
                                                         </Link>
 
                                                         <div className="mt-4 grid gap-2 sm:grid-cols-3">
-                                                            <div className="rounded-xl border border-stone-200 bg-stone-50 px-3 py-2">
-                                                                <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-stone-400">予定価格</p>
-                                                                <p className="mt-1 line-clamp-1 text-xs font-bold tracking-[0.04em] text-stone-700">{item.estimatedPrice || '未取得'}</p>
+                                                            <div className="rounded-md border border-stone-200 bg-stone-50 px-3 py-2">
+                                                                <p className="text-xs font-bold text-secondary">予定価格</p>
+                                                                <p className="mt-1 line-clamp-1 text-xs font-bold text-stone-700">{item.estimatedPrice || '未取得'}</p>
                                                             </div>
-                                                            <div className="rounded-xl border border-stone-200 bg-stone-50 px-3 py-2">
-                                                                <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-stone-400">工期</p>
-                                                                <p className="mt-1 line-clamp-1 text-xs font-bold tracking-[0.04em] text-stone-700">{item.constructionPeriod || '未取得'}</p>
+                                                            <div className="rounded-md border border-stone-200 bg-stone-50 px-3 py-2">
+                                                                <p className="text-xs font-bold text-secondary">工期</p>
+                                                                <p className="mt-1 line-clamp-1 text-xs font-bold text-stone-700">{item.constructionPeriod || '未取得'}</p>
                                                             </div>
-                                                            <div className="rounded-xl border border-stone-200 bg-stone-50 px-3 py-2">
-                                                                <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-stone-400">資料</p>
-                                                                <p className="mt-1 line-clamp-1 text-xs font-bold tracking-[0.04em] text-stone-700">{item.pdfUrl ? 'PDFあり' : '公式ページ'}</p>
+                                                            <div className="rounded-md border border-stone-200 bg-stone-50 px-3 py-2">
+                                                                <p className="text-xs font-bold text-secondary">資料</p>
+                                                                <p className="mt-1 line-clamp-1 text-xs font-bold text-stone-700">{item.pdfUrl ? 'PDFあり' : '公式ページ'}</p>
                                                             </div>
                                                         </div>
 
                                                         {item.description && (
-                                                            <p className="mt-3 line-clamp-1 text-xs leading-6 tracking-[0.04em] text-stone-500">
+                                                            <p className="mt-3 line-clamp-1 text-xs leading-6 text-secondary">
                                                                 {item.description}
                                                             </p>
                                                         )}
                                                     </div>
 
-                                                    <div className="border-t border-stone-100 bg-gradient-to-br from-stone-50 to-white p-3 lg:border-l lg:border-t-0">
-                                                        <div className="rounded-xl border border-stone-200 bg-white p-3">
+                                                    <div className="border-t border-stone-100 bg-paper-stripe p-3 lg:border-l lg:border-t-0">
+                                                        <div className="rounded-md border border-stone-200 bg-white p-3">
                                                             <div className="flex items-center gap-2 border-b border-stone-100 pb-2">
                                                                 <span className={`inline-flex h-8 w-8 items-center justify-center rounded-full ${config.bg} ${config.color}`}>
                                                                     <StatusIcon size={15} />
                                                                 </span>
                                                                 <div>
-                                                                    <p className="text-[9px] font-bold uppercase tracking-[0.18em] text-stone-400">営業状況</p>
+                                                                    <p className="text-xs font-bold text-secondary">営業状況</p>
                                                                     <select
                                                                         value={currentStatus}
                                                                         onChange={(e) => updateStatus(item.id, e.target.value as SalesStatus)}
-                                                                        className={`mt-0.5 bg-transparent text-sm font-bold tracking-[0.04em] outline-none ${config.color}`}
+                                                                        className={`mt-0.5 bg-transparent text-sm font-bold outline-none ${config.color}`}
                                                                     >
                                                                         {(Object.keys(statusConfig) as SalesStatus[]).map((status) => (
                                                                             <option key={status} value={status}>
@@ -370,18 +358,18 @@ export default function SavedPage() {
 
                                                             <div className="grid grid-cols-2 gap-2 py-3">
                                                                 <div>
-                                                                    <p className="flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-[0.18em] text-stone-400">
+                                                                    <p className="flex items-center gap-1.5 text-xs font-bold text-secondary">
                                                                         <Trophy size={12} /> 落札者
                                                                     </p>
-                                                                    <p className={`mt-1 line-clamp-1 text-xs font-bold ${item.winningContractor ? 'text-emerald-800' : 'text-stone-400'}`}>
+                                                                    <p className={`mt-1 line-clamp-1 text-xs font-bold ${item.winningContractor ? 'text-emerald-800' : 'text-secondary'}`}>
                                                                         {winnerLabel}
                                                                     </p>
                                                                 </div>
                                                                 <div>
-                                                                    <p className="flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-[0.18em] text-stone-400">
+                                                                    <p className="flex items-center gap-1.5 text-xs font-bold text-secondary">
                                                                         <FileText size={12} /> 設計者
                                                                     </p>
-                                                                    <p className={`mt-1 line-clamp-1 text-xs font-bold ${item.designFirm ? 'text-sky-800' : 'text-stone-400'}`}>
+                                                                    <p className={`mt-1 line-clamp-1 text-xs font-bold ${item.designFirm ? 'text-sky-800' : 'text-secondary'}`}>
                                                                         {item.designFirm || '未取得'}
                                                                     </p>
                                                                 </div>
@@ -390,7 +378,7 @@ export default function SavedPage() {
                                                             <div className="grid grid-cols-[1fr_auto] gap-2">
                                                                 <Link
                                                                     href={`/project/${item.id}`}
-                                                                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-stone-950 px-4 py-2.5 text-[11px] font-bold uppercase tracking-[0.16em] text-white transition hover:bg-amber-700"
+                                                                    className="inline-flex items-center justify-center gap-2 rounded-md bg-accent px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#103b2b]"
                                                                 >
                                                                     詳細
                                                                     <ExternalLink size={13} />
@@ -398,7 +386,7 @@ export default function SavedPage() {
                                                                 <button
                                                                     type="button"
                                                                     onClick={() => removeItem(item.id)}
-                                                                    className="inline-flex h-full items-center justify-center rounded-xl border border-red-100 bg-red-50 px-3 text-red-500 transition hover:bg-red-100"
+                                                                    className="inline-flex h-full items-center justify-center rounded-md border border-red-100 bg-red-50 px-3 text-red-500 transition hover:bg-red-100"
                                                                     title="保存から削除"
                                                                 >
                                                                     <Trash2 size={15} />

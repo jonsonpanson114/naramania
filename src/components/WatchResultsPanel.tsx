@@ -1,10 +1,9 @@
 'use client';
 
-import { useEffect, useState } from 'react';
 import { BiddingItem } from '@/types/bidding';
-import { ArrowRight, Bell, CheckCircle2, X } from 'lucide-react';
+import { Bell, CheckCircle2, X } from 'lucide-react';
 import Link from 'next/link';
-import { WATCH_CHANGE_EVENT, getWatchedIds, removeWatch } from '@/lib/watchlist';
+import { removeWatch, useWatchedIds } from '@/lib/watchlist';
 import { MunicipalityBadge } from '@/components/ProjectLabels';
 import { displayStatus } from '@/lib/status_label';
 
@@ -16,40 +15,24 @@ function formatDate(dateStr?: string): string {
 }
 
 export function WatchResultsPanel({ items }: { items: BiddingItem[] }) {
-    const [watchedIds, setWatchedIds] = useState<string[]>([]);
-
-    useEffect(() => {
-        const timer = window.setTimeout(() => setWatchedIds(getWatchedIds()), 0);
-        const sync = () => setWatchedIds(getWatchedIds());
-        window.addEventListener(WATCH_CHANGE_EVENT, sync);
-        return () => {
-            window.clearTimeout(timer);
-            window.removeEventListener(WATCH_CHANGE_EVENT, sync);
-        };
-    }, []);
-
+    const watchedIds = useWatchedIds();
     const watchedItems = items.filter(item => watchedIds.includes(item.id));
     const resolved = watchedItems.filter(item => item.status === '落札' || item.status === '不調');
     const waitingItems = watchedItems.filter(item => item.status !== '落札' && item.status !== '不調');
     const waiting = waitingItems.length;
 
+    // ウォッチが無いときの案内は HomeWatchArea が1行でまとめて出す
+    if (watchedItems.length === 0) return null;
+
     return (
         <section className="paper-panel home-watch" aria-labelledby="watch-results-heading">
             <div className="home-section-heading">
                 <h2 id="watch-results-heading"><Bell size={17} aria-hidden /> あなたのウォッチ</h2>
-                {watchedItems.length > 0 && <span>{watchedItems.length}件をウォッチ</span>}
+                <span>{watchedItems.length}件をウォッチ</span>
             </div>
             <p className="px-4 py-3 text-sm leading-6 text-secondary">
-                {watchedItems.length === 0
-                    ? '案件詳細で結果をウォッチすると、ここで確認できます。'
-                    : `結果 ${resolved.length}件 · 結果待ち ${waiting}件`}
+                結果 {resolved.length}件 · 結果待ち {waiting}件
             </p>
-            {watchedItems.length === 0 && (
-                <Link href="/search" className="mb-4 ml-4 inline-flex items-center gap-1.5 text-sm font-bold text-accent hover:underline">
-                    ウォッチする案件を探す <ArrowRight size={14} aria-hidden />
-                </Link>
-            )}
-
             {resolved.length > 0 && (
                 <div className="divide-y divide-border border-t border-border">
                     {resolved.map(item => (

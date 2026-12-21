@@ -26,19 +26,8 @@ export function PinnedFirmsHomePanel({ firms }: { firms: FirmProfile[] }) {
         .sort((a, b) => (b.entry.date || '').localeCompare(a.entry.date || ''))
         .slice(0, 6);
 
-    if (pinnedFirms.length === 0) {
-        return (
-            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-border/80 bg-white/70 px-3.5 py-2 text-xs text-secondary">
-                <span className="flex items-center gap-1.5">
-                    <Pin size={13} className="text-amber-700" aria-hidden />
-                    よく行く設計事務所をピン留めすると、ここに最新動向が優先表示されます。
-                </span>
-                <Link href="/firms" className="inline-flex items-center gap-1 font-bold text-accent hover:underline">
-                    設計事務所を選ぶ <ArrowRight size={12} aria-hidden />
-                </Link>
-            </div>
-        );
-    }
+    // ピン留めが無いときの案内は HomeWatchArea が1行でまとめて出す
+    if (pinnedFirms.length === 0) return null;
 
     return (
         <section className="paper-panel p-3" aria-labelledby="pinned-firms-heading">
@@ -82,7 +71,7 @@ export function PinnedFirmsHomePanel({ firms }: { firms: FirmProfile[] }) {
                     <ul className="divide-y divide-border">
                         {recentEntries.map(({ firmName, entry }) => {
                             const fit = evaluateSalesFit(entry.title);
-                            const timing = estimateDesignTiming(entry.title, entry.date, entry.type);
+                            const timing = fit.isTarget ? estimateDesignTiming(entry.title, entry.date, entry.type) : null;
                             return (
                                 <li key={`${firmName}-${entry.id}`} className="px-2 py-2 odd:bg-paper-stripe">
                                     <div className="flex flex-wrap items-center gap-1.5 text-[11px]">

@@ -26,7 +26,7 @@ import {
 import { WatchButton } from '@/components/WatchButton';
 import { MunicipalityBadge, ProjectTypeBadge } from '@/components/ProjectLabels';
 import { displayStatus, type DisplayStatus } from '@/lib/status_label';
-import { estimateDesignTiming, evaluateSalesFit } from '@/lib/sales_fit';
+import { estimateDesignTiming, evaluateItemFit } from '@/lib/sales_fit';
 
 // タブの判定条件は practical_filters に集約している(トップの件数と揃えるため)
 export type { ViewTab };
@@ -300,7 +300,7 @@ export function BiddingTable({
             if (!matchesTab(item, tab)) return false;
             if (!matchesType(item, typeFilter)) return false;
             if (tab === 'results' && winnerFilter !== 'すべて' && item.winnerType !== winnerFilter) return false;
-            if (onlySalesTarget && !evaluateSalesFit(item.title, detailText(item)).isTarget) return false;
+            if (onlySalesTarget && !evaluateItemFit(item).isTarget) return false;
 
             return true;
         }).sort((a, b) => {
@@ -632,8 +632,8 @@ export function BiddingTable({
                             : '';
                         const distance = biddingDistance(item.biddingDate);
                         const isNew = isNewItem(item.announcementDate) || Boolean(item.biddingDate && isNewItem(item.biddingDate));
-                        const fit = evaluateSalesFit(item.title, detailText(item));
-                        const timing = estimateDesignTiming(item.title, item.biddingDate || item.announcementDate, item.type);
+                        const fit = evaluateItemFit(item);
+                        const timing = fit.isTarget ? estimateDesignTiming(item.title, item.biddingDate || item.announcementDate, item.type) : null;
                         return (
                             <article key={item.id} className="search-ledger-row">
                                 <div className="search-ledger-name">

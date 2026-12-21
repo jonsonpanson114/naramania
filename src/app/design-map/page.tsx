@@ -49,7 +49,7 @@ export default function DesignMapPage() {
                 <SavedPanel />
 
                 <section className={styles.section}>
-                    <h2>先に動くなら、この5件</h2>
+                    <h2>先に動くなら、この{FIRST_MOVES.length}件</h2>
                     <div className={styles.panel}>
                         <ul className={styles.first}>
                             {FIRST_MOVES.map(move => (

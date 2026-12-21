@@ -231,7 +231,7 @@ export function FirmsDirectoryClient({ firms, initialFirmKey }: FirmsDirectoryCl
                             <ul className="mt-3 divide-y divide-stone-200">
                                 {activeFirm.entries.map(entry => {
                                     const fit = evaluateSalesFit(entry.title);
-                                    const timing = estimateDesignTiming(entry.title, entry.date, entry.type);
+                                    const timing = fit.isTarget ? estimateDesignTiming(entry.title, entry.date, entry.type) : null;
                                     return (
                                         <li key={entry.id} className="py-3.5 first:pt-1 last:pb-1">
                                             <div className="flex flex-wrap items-center gap-1.5 text-xs">

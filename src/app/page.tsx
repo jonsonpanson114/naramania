@@ -2,13 +2,12 @@ import { AppShell } from '@/components/AppShell';
 import { AlertNotificationPanel } from '@/components/AlertNotificationPanel';
 import { TodayFocusPanel } from '@/components/TodayFocusPanel';
 import { DataFreshnessBanner } from '@/components/DataFreshnessBanner';
-import { WatchResultsPanel } from '@/components/WatchResultsPanel';
-import { BusinessTrackingPanel } from '@/components/BusinessTrackingPanel';
+import { TodayPicksPanel } from '@/components/TodayPicksPanel';
+import { HomeWatchArea } from '@/components/HomeWatchArea';
 import { ProjectListLink } from '@/components/ProjectListLink';
 import { NewsSection } from '@/components/NewsSection';
 import { DesignMapEntry } from '@/components/DesignMapEntry';
 import { OsakaAwardsHomePanel } from '@/components/OsakaAwardsHomePanel';
-import { PinnedFirmsHomePanel } from '@/components/PinnedFirmsHomePanel';
 import { loadNewsStore } from '@/lib/news_store';
 import { loadOsakaAwardsView } from '@/lib/osaka_awards_store';
 import { buildFirmDirectory } from '@/lib/firms_directory';
@@ -36,7 +35,7 @@ function OpeningSchedule({ items }: { items: BiddingItem[] }) {
           {items.slice(0, 5).map(item => (
             <li key={item.id} className="odd:bg-paper-stripe">
               <Link href={`/project/${item.id}`} className="group grid grid-cols-[3.5rem_minmax(0,1fr)] items-start gap-3 px-4 py-3 hover:bg-paper-tint">
-                <time dateTime={item.biddingDate} className="rounded-md border border-amber-200 bg-amber-50 py-2 text-center text-lg font-bold text-amber-900 tabular-nums">
+                <time dateTime={item.biddingDate} className="rounded-md border border-amber-200 bg-amber-50 py-2 text-center text-base font-bold text-amber-900 tabular-nums">
                   {new Date(item.biddingDate!).toLocaleDateString('ja-JP', { month: 'numeric', day: 'numeric', timeZone: 'Asia/Tokyo' })}
                 </time>
                 <span className="min-w-0">
@@ -137,7 +136,7 @@ export default async function Home() {
         <header className="mb-5 flex flex-wrap items-end justify-between gap-3">
           <div>
             <h1 className="paper-title">奈良の動き、朝の3分で。</h1>
-            <p className="mt-1.5 hidden text-sm text-secondary sm:block">公告の新着、開札の予定、判明した結果をまとめて確認。</p>
+            <p className="mt-1.5 hidden text-sm text-secondary sm:block">自社に関係ある案件と、設計がいつ決まり、いつ工事になるかを先に。</p>
           </div>
           <div className="hidden sm:block">
             <Link href="/search" className="paper-button">案件を探す <ArrowRight size={15} aria-hidden /></Link>
@@ -149,12 +148,10 @@ export default async function Home() {
           municipalityLastScraped={qualitySummary?.municipalityLastScraped}
         />
 
-        <div className="mb-4 space-y-3">
-          <BusinessTrackingPanel compact />
-          <PinnedFirmsHomePanel firms={firmDirectory} />
-        </div>
-
         <div className="home-layout">
+            <TodayPicksPanel items={allItems} today={today} />
+            <DesignMapEntry />
+            <HomeWatchArea items={allItems} firms={firmDirectory} />
             <TodayFocusPanel
               items={allItems}
               upcoming={upcomingBiddings}
@@ -162,12 +159,10 @@ export default async function Home() {
               followUp={followUpEntries}
               activeCount={activeCount}
               today={today}
-              watchPanel={<WatchResultsPanel items={allItems} />}
             />
 
           <aside className="home-sidebar" aria-label="開札予定・ニュース">
             <OpeningSchedule items={upcomingBiddings} />
-            <DesignMapEntry />
             <NewsSection pageSize={5} showAllLink compact />
             <OsakaAwardsHomePanel
               naraAwards={osakaView.naraAwards}

@@ -3,7 +3,7 @@ import type { NewsItem } from '@/services/news_service';
 import type { OsakaAwardRecord } from '@/lib/osaka_awards_store';
 import { extractFirmNames, firmKey } from '@/lib/watched_firms';
 import { loadWatchedFirms } from '@/lib/watched_firms_store';
-import { evaluateSalesFit, type SalesFitLevel } from '@/lib/sales_fit';
+import { evaluateItemFit, evaluateSalesFit, type SalesFitLevel } from '@/lib/sales_fit';
 
 export interface FirmTimelineEntry {
     id: string;
@@ -84,7 +84,7 @@ export function buildFirmDirectory(
         const candidates = getProjectFirmNames(item);
 
         const seenKeys = new Set<string>();
-        const fit = evaluateSalesFit(item.title, item.description);
+        const fit = evaluateItemFit(item);
         const date = item.biddingDate || item.announcementDate || '';
 
         for (const name of candidates) {

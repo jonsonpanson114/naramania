@@ -157,7 +157,7 @@ export function OsakaAwardsBoard({
                 <ul className="divide-y divide-stone-200 overflow-hidden rounded-xl border border-stone-200 bg-white">
                     {shown.map(item => {
                         const fit = evaluateSalesFit(item.title, item.kind);
-                        const timing = estimateDesignTiming(item.title, item.openDate, '設計');
+                        const timing = fit.isTarget ? estimateDesignTiming(item.title, item.openDate, '設計') : null;
                         return (
                             <li key={item.key} className="px-4 py-3 hover:bg-amber-50/40">
                                 <div className="flex flex-wrap items-center gap-1.5 text-xs">

@@ -1,6 +1,7 @@
 import type { BiddingItem } from '@/types/bidding';
 import { matchesPracticalFilter } from './practical_filters';
 import type { ViewTab } from './practical_filters';
+import { evaluateItemFit } from './sales_fit';
 
 /**
  * 画面のあちこちから検索画面へ渡す「用途別の入口」。
@@ -16,6 +17,7 @@ import type { ViewTab } from './practical_filters';
 export type QuickLinkKey =
     | 'all'
     | 'active'
+    | 'salesTarget'
     | 'resultFollowUp'
     | 'missingWinner'
     | 'opened'
@@ -56,6 +58,13 @@ export const QUICK_LINKS: Record<QuickLinkKey, QuickLink> = {
         description: 'いま応札できる案件です。',
         tab: 'active',
         matches: (item) => matchesPracticalFilter(item, 'active'),
+    },
+    salesTarget: {
+        key: 'salesTarget',
+        label: '自社に関係ある受付中',
+        description: 'トイレ・間仕切り・内装が動きそうな受付中の案件です。',
+        tab: 'active',
+        matches: (item) => matchesPracticalFilter(item, 'active') && evaluateItemFit(item).isTarget,
     },
     resultFollowUp: {
         key: 'resultFollowUp',

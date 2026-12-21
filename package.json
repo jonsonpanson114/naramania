@@ -16,6 +16,7 @@
     "validate:chat": "tsx scripts/validate_chat.ts",
     "validate:takatori": "tsx scripts/validate_takatori_announcements.ts",
     "validate:quarantine": "tsx scripts/validate_quarantine.ts",
+    "validate:sales-fit": "tsx scripts/validate_sales_fit.ts",
     "validate:news": "tsx scripts/validate_news.ts",
     "export:design-map": "tsx scripts/export_design_map.ts",
     "validate:design-map": "tsx scripts/export_design_map.ts --check",

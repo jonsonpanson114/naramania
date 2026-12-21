@@ -1,5 +1,7 @@
 'use client';
 
+import { useEffect, useState } from 'react';
+
 /**
  * 結果ウォッチ: 「この案件の開札結果だけ知りたい」という軽量フラグ。
  * 営業管理(naramania_saved)より軽い位置づけで、localStorage に ID のみ保存する。
@@ -37,4 +39,18 @@ export function removeWatch(id: string): void {
     const next = getWatchedIds().filter(watchedId => watchedId !== id);
     localStorage.setItem(WATCH_KEY, JSON.stringify(next));
     window.dispatchEvent(new CustomEvent(WATCH_CHANGE_EVENT));
+}
+
+export function useWatchedIds(): string[] {
+    const [ids, setIds] = useState<string[]>([]);
+    useEffect(() => {
+        const sync = () => setIds(getWatchedIds());
+        const timer = window.setTimeout(sync, 0);
+        window.addEventListener(WATCH_CHANGE_EVENT, sync);
+        return () => {
+            window.clearTimeout(timer);
+            window.removeEventListener(WATCH_CHANGE_EVENT, sync);
+        };
+    }, []);
+    return ids;
 }
