@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-22T13:55:04.205Z",
-  "qualityGeneratedAt": "2026-12-22T13:52:00.527Z",
+  "generatedAt": "2026-12-22T19:57:52.811Z",
+  "qualityGeneratedAt": "2026-12-22T19:57:46.209Z",
   "itemCount": 355,
   "resultFollowUp": {
-    "totalCount": 15,
-    "highCount": 14,
+    "totalCount": 14,
+    "highCount": 13,
     "mediumCount": 1,
     "lowCount": 0,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
       {
         "municipality": "奈良県",
-        "count": 9
+        "count": 8
       },
       {
         "municipality": "大淀町",
@@ -25,7 +25,7 @@
     "samples": [
       {
         "priority": "high",
-        "ageDays": 245,
+        "ageDays": 246,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-79dc14038b",
@@ -41,7 +41,7 @@
       },
       {
         "priority": "high",
-        "ageDays": 190,
+        "ageDays": 191,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-46ab50dbc8",
@@ -57,8 +57,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 187,
-        "reason": "開札日から187日経過",
+        "ageDays": 188,
+        "reason": "開札日から188日経過",
         "item": {
           "id": "nara-pref-29001013060020260055",
           "municipality": "奈良県",
@@ -73,8 +73,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 168,
-        "reason": "開札日から168日経過",
+        "ageDays": 169,
+        "reason": "開札日から169日経過",
         "item": {
           "id": "nara-pref-29005007060120260015",
           "municipality": "奈良県",
@@ -89,8 +89,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 158,
-        "reason": "開札日から158日経過",
+        "ageDays": 159,
+        "reason": "開札日から159日経過",
         "item": {
           "id": "nara-pref-29005007060120260018",
           "municipality": "奈良県",
@@ -105,8 +105,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 88,
-        "reason": "開札日から88日経過",
+        "ageDays": 89,
+        "reason": "開札日から89日経過",
         "item": {
           "id": "nara-pref-29001013401020260007",
           "municipality": "奈良県",
@@ -121,8 +121,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 69,
-        "reason": "開札日から69日経過",
+        "ageDays": 70,
+        "reason": "開札日から70日経過",
         "item": {
           "id": "nara-pref-29004060025020260077",
           "municipality": "奈良県",
@@ -138,22 +138,6 @@
       {
         "priority": "high",
         "ageDays": 33,
-        "reason": "開札日から33日経過",
-        "item": {
-          "id": "nara-pref-29001013050520260203",
-          "municipality": "奈良県",
-          "title": "令和８年度 県営ほ場整備事業 福住山田地区 実施設計業務（その１）委託 第Ｒ８Ａ１委9号",
-          "status": "受付終了",
-          "announcementDate": "2026-10-27",
-          "biddingDate": "2026-11-19",
-          "winningContractor": null,
-          "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013050520260203&gamenMode=0",
-          "pdfUrl": null
-        }
-      },
-      {
-        "priority": "high",
-        "ageDays": 32,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-490ef187d6",
@@ -169,7 +153,7 @@
       },
       {
         "priority": "high",
-        "ageDays": 32,
+        "ageDays": 33,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-b3d9e61b19",
@@ -180,6 +164,22 @@
           "biddingDate": "2026-11-20",
           "winningContractor": null,
           "link": "https://www.town.oyodo.lg.jp/./cmsfiles/contents/0000001/1945/ko08112005.pdf",
+          "pdfUrl": null
+        }
+      },
+      {
+        "priority": "high",
+        "ageDays": 26,
+        "reason": "開札日から26日経過",
+        "item": {
+          "id": "nara-pref-29005007050120260006",
+          "municipality": "奈良県",
+          "title": "広域化に伴う施設整備に係る通信回線等デジタル化対応工事設計業務委託（その５）",
+          "status": "受付終了",
+          "announcementDate": "2026-11-04",
+          "biddingDate": "2026-11-27",
+          "winningContractor": null,
+          "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29005007050120260006&gamenMode=0",
           "pdfUrl": null
         }
       }
@@ -513,7 +513,7 @@
         "sourceCounts": {
           "ppi.ebid-kouji-gyoumu.pref.nara.jp": 78
         },
-        "message": "奈良県: 78件 (公告17/結果61) / sources OK"
+        "message": "奈良県: 78件 (公告16/結果62) / sources OK"
       },
       {
         "municipality": "奈良市",
