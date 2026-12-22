@@ -219,6 +219,28 @@
     "isRelevant": false
   },
   {
+    "id": "ando-category-64",
+    "municipality": "安堵町",
+    "title": "条件付き一般競争入札の実施について（令和8年度「広報安堵」印刷製本並びにその付帯業務事業）",
+    "type": "建築",
+    "announcementDate": "2026-12-22",
+    "link": "https://www.town.ando.nara.jp/0000003977.html",
+    "status": "受付中",
+    "isRelevant": false
+  },
+  {
+    "id": "ando-category-69",
+    "municipality": "安堵町",
+    "title": "【条件付き一般競争入札の結果】安堵町コロナ対策備品調達事業",
+    "type": "建築",
+    "announcementDate": "2026-12-22",
+    "link": "https://www.town.ando.nara.jp/0000003078.html",
+    "status": "落札",
+    "pdfUrl": "https://www.town.ando.nara.jp/cmsfiles/contents/0000003/3078/1.pdf",
+    "winningContractor": "株式会社 シミズ ７．",
+    "isRelevant": false
+  },
+  {
     "id": "sango-result-b2dc4a6a15",
     "municipality": "三郷町",
     "title": "Foreign Language",
@@ -2161,7 +2183,8 @@
     "biddingDate": "2026-12-18",
     "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601070",
     "status": "落札",
-    "estimatedPrice": "5,886,000円",
+    "winningContractor": "水本建設",
+    "estimatedPrice": "5,190,000円",
     "isRelevant": false
   },
   {
@@ -2173,7 +2196,8 @@
     "biddingDate": "2026-12-18",
     "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601069",
     "status": "落札",
-    "estimatedPrice": "7,871,000円",
+    "winningContractor": "前根建設",
+    "estimatedPrice": "7,030,000円",
     "isRelevant": false
   },
   {
@@ -20308,7 +20332,7 @@
     "biddingDate": "2026-08-04",
     "winningContractor": "(株)関鉄",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:01.334Z",
+      "checkedAt": "2026-12-22T06:14:58.525Z",
       "found": true,
       "summary": "市営住宅堂の久保団地の空家4戸を耐用年数超過のため解体する。",
       "location": "林堂",
@@ -22783,7 +22807,7 @@
     "winningContractor": "有限会社創和建築事務所",
     "estimatedPrice": "68,000,000円",
     "brief": {
-      "checkedAt": "2026-12-22T04:09:55.278Z",
+      "checkedAt": "2026-12-22T06:24:35.524Z",
       "found": true,
       "location": "香芝市今泉104番地1",
       "price": "82,131,000円(税抜)",
@@ -23344,7 +23368,7 @@
     "biddingDate": "2026-07-13",
     "winningContractor": "矢羽田建設(株)",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:02.297Z",
+      "checkedAt": "2026-12-22T06:14:59.559Z",
       "found": true,
       "summary": "令和6年3月31日をもって閉所した磐城第1保育所の除却工事",
       "location": "兵家",
@@ -26374,19 +26398,6 @@
     "isRelevant": true
   },
   {
-    "id": "ando-category-64",
-    "municipality": "安堵町",
-    "title": "安堵こども園南館外壁改修、トイレ乾式化および洋式化改修工事",
-    "type": "建築",
-    "announcementDate": "2026-05-19",
-    "biddingDate": "2026-06-26",
-    "link": "https://www.town.ando.nara.jp/0000004012.html",
-    "status": "落札",
-    "pdfUrl": "https://www.town.ando.nara.jp/cmsfiles/contents/0000004/4012/nyuusatukekka.pdf",
-    "winningContractor": "株式会社 竹澤工業",
-    "isRelevant": true
-  },
-  {
     "id": "ando-supplemental-0000003967",
     "municipality": "安堵町",
     "title": "〖再度公告〗条件付き一般競争入札の実施について（安堵こども園南館外壁改修、トイレ乾式化および洋式化改修工事）",
@@ -27113,7 +27124,7 @@
     "biddingDate": "2026-06-12",
     "winningContractor": "(同)むしめがね",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:36.368Z",
+      "checkedAt": "2026-12-22T06:15:33.633Z",
       "found": true,
       "summary": "新庄中学校の南棟1F~3Fトイレ及び屋外トイレの改修設計 白鳳中学校の北棟1F~3Fトイレ及び屋内運動場内トイレ改修設計と1F~4F防火戸の改修設計",
       "location": "新庄 他",
@@ -28519,7 +28530,7 @@
     "winningContractor": "有希建設（株）",
     "estimatedPrice": "23,970,000円",
     "brief": {
-      "checkedAt": "2026-12-22T04:02:59.102Z",
+      "checkedAt": "2026-12-22T06:16:55.453Z",
       "found": true,
       "location": "五條市 今井町 地内外",
       "price": "26,570,000円(税抜)",
@@ -28822,7 +28833,7 @@
     "biddingDate": "2026-05-12",
     "winningContractor": "(株)米杉建設",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:03.255Z",
+      "checkedAt": "2026-12-22T06:15:00.579Z",
       "found": true,
       "summary": "忍海小学校区学童保育所の建替工事 ・規模構造(新築工事):・鉄骨造2階建・延べ面積359.22m2 ・規模構造(除却工事):・鉄骨造平屋建・延べ面積105.63m2 建築工事一式 電気設備工事一式 他",
       "location": "忍海",
@@ -37220,7 +37231,7 @@
     "biddingDate": "2025-09-09",
     "winningContractor": "新和建設(株)",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:04.215Z",
+      "checkedAt": "2026-12-22T06:15:01.599Z",
       "found": true,
       "summary": "當麻スポーツセンター1、2階トイレおよび多目的トイレの乾式化・洋式化",
       "location": "竹内",
@@ -37241,7 +37252,7 @@
     "biddingDate": "2025-09-09",
     "winningContractor": "(株)生野建設",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:05.717Z",
+      "checkedAt": "2026-12-22T06:15:02.624Z",
       "found": true,
       "summary": "白鳳中学校武道場のトイレ改修工事及び剣道場・柔道場に空気調和設備(EHP)8台の設置工事",
       "location": "長尾",
@@ -37262,7 +37273,7 @@
     "biddingDate": "2025-09-08",
     "winningContractor": "(株)森組 奈良営業所",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:06.677Z",
+      "checkedAt": "2026-12-22T06:15:03.648Z",
       "found": true,
       "summary": "本事業は、既存の當麻文化会館を全面改修するとともに、周辺施設である當麻庁舎及び當麻図書館を複合し、新たに市民活動センター機能・図書館機能・庁舎機能を併せ持った(仮称)當麻複合施設の整備工事を実施する",
       "location": "竹内",
@@ -40465,7 +40476,7 @@
     "biddingDate": "2025-07-02",
     "winningContractor": "(株)村井設計",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:37.329Z",
+      "checkedAt": "2026-12-22T06:15:34.681Z",
       "found": true,
       "summary": "葛城市立新庄小学校管理棟及び屋内運動場長寿命化改修工事の実施設計図書に基づく工事監理",
       "location": "南道穗",
@@ -42219,7 +42230,7 @@
     "status": "不調",
     "biddingDate": "2025-06-30",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:07.636Z",
+      "checkedAt": "2026-12-22T06:15:04.665Z",
       "found": true,
       "summary": "本事業は、既存の當麻文化会館を全面改修するとともに、周辺施設である當麻庁舎及び當麻図書館を複合し、新たに市民活動センター機能・図書館機能・庁舎機能を併せ持った(仮称)當麻複合施設の整備工事を実施するも",
       "location": "竹内",
@@ -43592,7 +43603,7 @@
     "biddingDate": "2025-05-15",
     "winningContractor": "(株)中和設計",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:38.290Z",
+      "checkedAt": "2026-12-22T06:15:35.702Z",
       "found": true,
       "summary": "忍海小学校区学童保育所の整備(既存施設の解体及び新施設の建築)に係る設計業務及びその他協議・申請業務を適切に行うべく専門知識を有する業者に委託するもの。",
       "location": "忍海",
@@ -43613,7 +43624,7 @@
     "biddingDate": "2025-05-15",
     "winningContractor": "和光建設(株)",
     "brief": {
-      "checkedAt": "2026-12-22T04:01:08.899Z",
+      "checkedAt": "2026-12-22T06:15:05.684Z",
       "found": true,
       "summary": "管理棟及び屋内運動場の長寿命化改修工事(1管理棟:鉄筋コンクリート造、3階建、1,311m2 2屋内運動場:鉄筋コンクリート造、1階建、1,177m2)仮設校舎及び仮設渡り廊下の設置・撤去工事(3仮設",
       "location": "南道穗",

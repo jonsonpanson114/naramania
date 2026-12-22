@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:12:26.275Z",
+  "generatedAt": "2026-12-22T06:27:18.641Z",
   "totalRejected": 14526,
   "totalBorderlineRescued": 33,
   "byMunicipality": {
@@ -56653,22 +56653,6 @@
     },
     {
       "municipality": "五條市",
-      "title": "道路改良工事",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "道路"
-      ]
-    },
-    {
-      "municipality": "五條市",
-      "title": "道路改良工事 ",
-      "reason": "exclusion_keyword",
-      "matchedKeywords": [
-        "道路"
-      ]
-    },
-    {
-      "municipality": "五條市",
       "title": "道路維持修繕工事",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
@@ -56678,6 +56662,22 @@
     {
       "municipality": "五條市",
       "title": "道路維持修繕工事 ",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "道路"
+      ]
+    },
+    {
+      "municipality": "五條市",
+      "title": "道路改良工事",
+      "reason": "exclusion_keyword",
+      "matchedKeywords": [
+        "道路"
+      ]
+    },
+    {
+      "municipality": "五條市",
+      "title": "道路改良工事 ",
       "reason": "exclusion_keyword",
       "matchedKeywords": [
         "道路"
