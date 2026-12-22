@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22T06:29:55.040Z",
-  "qualityGeneratedAt": "2026-12-22T06:27:18.637Z",
+  "generatedAt": "2026-12-22T07:48:14.082Z",
+  "qualityGeneratedAt": "2026-12-22T07:45:26.755Z",
   "itemCount": 355,
   "resultFollowUp": {
-    "totalCount": 18,
-    "highCount": 17,
+    "totalCount": 19,
+    "highCount": 18,
     "mediumCount": 1,
     "lowCount": 0,
     "missingBiddingDateCount": 0,
@@ -24,6 +24,10 @@
       {
         "municipality": "橿原市",
         "count": 2
+      },
+      {
+        "municipality": "葛城市",
+        "count": 1
       }
     ],
     "samples": [
@@ -157,6 +161,22 @@
       },
       {
         "priority": "high",
+        "ageDays": 147,
+        "reason": "開札日から147日経過",
+        "item": {
+          "id": "katsuragi-epi-c558f1c5",
+          "municipality": "葛城市",
+          "title": "葛城市立学校施設各所改修工事",
+          "status": "受付終了",
+          "announcementDate": "2026-07-07",
+          "biddingDate": "2026-07-28",
+          "winningContractor": "新和建設(株)",
+          "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
+          "pdfUrl": null
+        }
+      },
+      {
+        "priority": "high",
         "ageDays": 88,
         "reason": "開札日から88日経過",
         "item": {
@@ -168,22 +188,6 @@
           "biddingDate": "2026-09-25",
           "winningContractor": null,
           "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013401020260007&gamenMode=0",
-          "pdfUrl": null
-        }
-      },
-      {
-        "priority": "high",
-        "ageDays": 69,
-        "reason": "開札日から69日経過",
-        "item": {
-          "id": "nara-pref-29004060025020260077",
-          "municipality": "奈良県",
-          "title": "香芝警察署箸尾駐在所解体撤去工事 設計委託",
-          "status": "受付終了",
-          "announcementDate": "2026-09-17",
-          "biddingDate": "2026-10-14",
-          "winningContractor": null,
-          "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29004060025020260077&gamenMode=0",
           "pdfUrl": null
         }
       }
@@ -236,7 +240,7 @@
             "id": "katsuragi-epi-c558f1c5",
             "municipality": "葛城市",
             "title": "葛城市立学校施設各所改修工事",
-            "status": "落札",
+            "status": "受付終了",
             "announcementDate": "2026-07-07",
             "biddingDate": "2026-07-28",
             "winningContractor": "新和建設(株)",
@@ -605,7 +609,7 @@
           "city.katsuragi.nara.jp": 15,
           "epi-cloud.fwd.ne.jp": 10
         },
-        "message": "葛城市: 25件 (公告0/結果25) / sources OK"
+        "message": "葛城市: 25件 (公告1/結果24) / sources OK"
       },
       {
         "municipality": "五條市",
