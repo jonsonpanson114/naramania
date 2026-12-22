@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:40:11.311Z",
+  "generatedAt": "2026-12-22T17:04:35.248Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 74,
-      "kept": 11
+      "fetched": 78,
+      "kept": 12
     }
   ],
   "items": [
@@ -231,6 +231,18 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 12
+    },
+    {
+      "id": "news-edfae3bd3b59",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "47NEWS",
+      "title": "工事発注収賄容疑で地検 奈良市の課長を起訴",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50NHVUTG9uYjFCZFU2c2phdXo1YW4xUnZBX0tpdnZlNXZaaWxTQWEwQ1FnU0FvYTZ3OUZoZTBEdTBDT0Z6UWxVZlZzYw?oc=5",
+      "category": "construction",
+      "relevanceScore": 10,
+      "results": []
     },
     {
       "id": "news-85b38a81a122",
