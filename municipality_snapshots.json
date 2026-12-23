@@ -1635,24 +1635,6 @@
       }
     },
     {
-      "id": "nara-city-0000002348",
-      "municipality": "奈良市",
-      "title": "鴻ノ池コートトイレ改修に伴う建築設計業務委託",
-      "type": "コンサル",
-      "announcementDate": "2026-05-27",
-      "biddingDate": "2026-05-27",
-      "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "status": "落札",
-      "winningContractor": "株式会社建綜研",
-      "winnerType": "ゼネコン",
-      "brief": {
-        "checkedAt": "2026-12-11T16:16:34.180Z",
-        "found": true,
-        "price": "4,898,000円(税抜)",
-        "qualification": "一般競争入札 / 建築関係建設コンサルタント"
-      }
-    },
-    {
       "id": "nara-city-0000002440",
       "municipality": "奈良市",
       "title": "佐保バンビーホーム新築に伴う建築設計業務委託",
@@ -1683,6 +1665,16 @@
       "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001341.pdf",
       "status": "受付中",
       "winnerType": "設計事務所",
+      "estimatedPrice": "非公表",
+      "constructionPeriod": "契約日の翌日から令和9年3月19日まで",
+      "description": "今井認定こども園（本園）高圧進相コンデンサ等取替修繕業務",
+      "tags": [
+        "電気",
+        "修繕",
+        "改修"
+      ],
+      "isIntelligenceExtracted": true,
+      "extractionSource": "gemini",
       "brief": {
         "checkedAt": "2026-12-18T01:29:25.766Z",
         "found": false
@@ -1700,6 +1692,15 @@
       "status": "落札",
       "winnerType": "設計事務所",
       "winningContractor": "光伸㈱",
+      "constructionPeriod": "契約日の翌日から令和 9年 3月31日まで",
+      "description": "畝傍南小学校 プールろ過装置修繕業務",
+      "tags": [
+        "修繕",
+        "設備",
+        "プール"
+      ],
+      "isIntelligenceExtracted": true,
+      "extractionSource": "gemini",
       "brief": {
         "checkedAt": "2026-12-21T01:30:49.290Z",
         "found": false
@@ -3787,7 +3788,7 @@
       "biddingDate": "2026-08-04",
       "winningContractor": "(株)関鉄",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:03.649Z",
+        "checkedAt": "2026-12-23T01:14:06.515Z",
         "found": true,
         "summary": "市営住宅堂の久保団地の空家4戸を耐用年数超過のため解体する。",
         "location": "林堂",
@@ -3887,7 +3888,7 @@
       "biddingDate": "2026-07-13",
       "winningContractor": "矢羽田建設(株)",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:04.995Z",
+        "checkedAt": "2026-12-23T01:14:07.537Z",
         "found": true,
         "summary": "令和6年3月31日をもって閉所した磐城第1保育所の除却工事",
         "location": "兵家",
@@ -3917,7 +3918,7 @@
       "biddingDate": "2026-06-12",
       "winningContractor": "(同)むしめがね",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:38.553Z",
+        "checkedAt": "2026-12-23T01:14:41.759Z",
         "found": true,
         "summary": "新庄中学校の南棟1F~3Fトイレ及び屋外トイレの改修設計 白鳳中学校の北棟1F~3Fトイレ及び屋内運動場内トイレ改修設計と1F~4F防火戸の改修設計",
         "location": "新庄 他",
@@ -3966,7 +3967,7 @@
       "biddingDate": "2026-05-12",
       "winningContractor": "(株)米杉建設",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:06.338Z",
+        "checkedAt": "2026-12-23T01:14:08.559Z",
         "found": true,
         "summary": "忍海小学校区学童保育所の建替工事 ・規模構造(新築工事):・鉄骨造2階建・延べ面積359.22m2 ・規模構造(除却工事):・鉄骨造平屋建・延べ面積105.63m2 建築工事一式 電気設備工事一式 他",
         "location": "忍海",
@@ -4067,7 +4068,7 @@
       "biddingDate": "2025-09-09",
       "winningContractor": "新和建設(株)",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:07.287Z",
+        "checkedAt": "2026-12-23T01:14:09.979Z",
         "found": true,
         "summary": "當麻スポーツセンター1、2階トイレおよび多目的トイレの乾式化・洋式化",
         "location": "竹内",
@@ -4098,7 +4099,7 @@
       "biddingDate": "2025-09-09",
       "winningContractor": "(株)生野建設",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:08.235Z",
+        "checkedAt": "2026-12-23T01:14:11.002Z",
         "found": true,
         "summary": "白鳳中学校武道場のトイレ改修工事及び剣道場・柔道場に空気調和設備(EHP)8台の設置工事",
         "location": "長尾",
@@ -4129,7 +4130,7 @@
       "biddingDate": "2025-09-08",
       "winningContractor": "(株)森組 奈良営業所",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:09.184Z",
+        "checkedAt": "2026-12-23T01:14:12.024Z",
         "found": true,
         "summary": "本事業は、既存の當麻文化会館を全面改修するとともに、周辺施設である當麻庁舎及び當麻図書館を複合し、新たに市民活動センター機能・図書館機能・庁舎機能を併せ持った(仮称)當麻複合施設の整備工事を実施する",
         "location": "竹内",
@@ -4240,7 +4241,7 @@
       "biddingDate": "2025-07-02",
       "winningContractor": "(株)村井設計",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:39.497Z",
+        "checkedAt": "2026-12-23T01:14:43.214Z",
         "found": true,
         "summary": "葛城市立新庄小学校管理棟及び屋内運動場長寿命化改修工事の実施設計図書に基づく工事監理",
         "location": "南道穗",
@@ -4269,7 +4270,7 @@
       "status": "不調",
       "biddingDate": "2025-06-30",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:10.132Z",
+        "checkedAt": "2026-12-23T01:14:13.358Z",
         "found": true,
         "summary": "本事業は、既存の當麻文化会館を全面改修するとともに、周辺施設である當麻庁舎及び當麻図書館を複合し、新たに市民活動センター機能・図書館機能・庁舎機能を併せ持った(仮称)當麻複合施設の整備工事を実施するも",
         "location": "竹内",
@@ -4318,7 +4319,7 @@
       "biddingDate": "2025-05-15",
       "winningContractor": "(株)中和設計",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:40.439Z",
+        "checkedAt": "2026-12-23T01:14:44.234Z",
         "found": true,
         "summary": "忍海小学校区学童保育所の整備(既存施設の解体及び新施設の建築)に係る設計業務及びその他協議・申請業務を適切に行うべく専門知識を有する業者に委託するもの。",
         "location": "忍海",
@@ -4348,7 +4349,7 @@
       "biddingDate": "2025-05-15",
       "winningContractor": "和光建設(株)",
       "brief": {
-        "checkedAt": "2026-12-22T13:38:11.141Z",
+        "checkedAt": "2026-12-23T01:14:14.379Z",
         "found": true,
         "summary": "管理棟及び屋内運動場の長寿命化改修工事(1管理棟:鉄筋コンクリート造、3階建、1,311m2 2屋内運動場:鉄筋コンクリート造、1階建、1,177m2)仮設校舎及び仮設渡り廊下の設置・撤去工事(3仮設",
         "location": "南道穗",
@@ -4671,7 +4672,7 @@
       "winningContractor": "有希建設（株）",
       "estimatedPrice": "23,970,000円",
       "brief": {
-        "checkedAt": "2026-12-22T13:39:55.928Z",
+        "checkedAt": "2026-12-23T01:16:01.731Z",
         "found": true,
         "location": "五條市 今井町 地内外",
         "price": "26,570,000円(税抜)",
@@ -5562,7 +5563,7 @@
       "biddingDate": "2026-05-18",
       "link": "https://tawaramoto.efftis.jp/PPI/Public/PPUBC00100",
       "status": "落札",
-      "winningContractor": "村本建設(株) 奈良本店",
+      "winningContractor": "村本建設（株）奈良本店",
       "brief": {
         "checkedAt": "2026-11-06T13:31:25.993Z",
         "found": true,
