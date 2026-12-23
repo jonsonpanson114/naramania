@@ -39,6 +39,7 @@ async function enrichProjectBriefs(items: BiddingItem[], allItems: BiddingItem[]
     const targets = selectBriefTargets(items, new Date());
     console.log(`[brief] 読み取り対象 ${targets.length}件`);
     let found = 0;
+    let failed = 0;
 
     for (const [index, item] of targets.entries()) {
         const checkedAt = new Date().toISOString();
@@ -49,6 +50,8 @@ async function enrichProjectBriefs(items: BiddingItem[], allItems: BiddingItem[]
                 : sanitizeProjectBrief(item.title, await extractProjectBrief(item, source), checkedAt);
             if (item.brief.found) found += 1;
         } catch (e: unknown) {
+            // brief を書かずに残す。次の収集でもう一度読み取り対象になる
+            failed += 1;
             console.error(`[brief] ${item.id}:`, e instanceof Error ? e.message : String(e));
         }
         if (index % 5 === 0) fs.writeFileSync(RESULT_PATH, JSON.stringify(allItems, null, 2));
@@ -57,6 +60,7 @@ async function enrichProjectBriefs(items: BiddingItem[], allItems: BiddingItem[]
 
     fs.writeFileSync(RESULT_PATH, JSON.stringify(allItems, null, 2), 'utf-8');
     console.log(`[brief] 中身を読み取れた案件 ${found} / ${targets.length}件`);
+    if (failed > 0) console.warn(`::warning::[brief] ${failed}件はエラーで読めませんでした。次の収集で読み直します`);
 }
 
 async function main() {

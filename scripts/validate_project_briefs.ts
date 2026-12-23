@@ -7,6 +7,7 @@ import {
 import { sanitizeProjectBrief, selectBriefTargets } from '../src/scrapers/common/project_brief';
 import { shouldKeepBiddingItem } from '../src/scrapers/common/filter';
 import { briefFromDetailPairs, efftisDetailUrl, epiDetailUrl, pickDetailTargets } from '../src/scrapers/common/system_detail';
+import { extractProjectBrief } from '../src/services/gemini_service';
 import type { BiddingItem } from '../src/types/bidding';
 
 // 案件の中身の読み取りと、再収集での引き継ぎ、受付中の補正を検証する。
@@ -177,4 +178,37 @@ const item = (id: string, patch: Partial<BiddingItem> = {}): BiddingItem => ({
     assert.deepEqual(picked, ['new', 'old'], '掲載しない案件と読了済みは開かず、上限を使わない');
 }
 
-console.log('案件概要の検証: 6 scenarios passed (引き継ぎ・受付中の補正・読む順番・答えの検証・フィルタへの非影響・電子入札の詳細)');
+// 7) AIのエラーと「資料に記述が無い」を区別する。
+// 2026年12月にキーが止まったとき、エラーを「読んだが情報なし」と記録し、4件が読み直されなくなった
+async function verifyAiErrors() {
+    const realFetch = globalThis.fetch;
+    const realKey = process.env.GOOGLE_GENERATIVE_AI_API_KEY;
+    const respond = (status: number, body: unknown) => {
+        globalThis.fetch = async () => new Response(JSON.stringify(body), {
+            status, headers: { 'Content-Type': 'application/json' },
+        });
+    };
+    const target = { title: '校舎改修工事', municipality: '橿原市' };
+    process.env.GOOGLE_GENERATIVE_AI_API_KEY = 'dummy';
+    try {
+        respond(400, { error: { code: 400, message: 'API key not valid', status: 'INVALID_ARGUMENT' } });
+        await assert.rejects(extractProjectBrief(target, { pageText: '本文' }), /API key not valid/, 'キーの失効は例外にする');
+        respond(403, { error: { code: 403, message: 'Consumer has been suspended', status: 'PERMISSION_DENIED' } });
+        await assert.rejects(extractProjectBrief(target, { pageText: '本文' }), /suspended/, 'プロジェクトの停止は例外にする');
+        respond(404, { error: { code: 404, message: 'model not found', status: 'NOT_FOUND' } });
+        await assert.rejects(extractProjectBrief(target, { pageText: '本文' }), 'モデルが無いときも例外にする');
+        respond(200, { candidates: [{ content: { role: 'model', parts: [{ text: '{"found":false}' }] }, finishReason: 'STOP' }] });
+        assert.equal((await extractProjectBrief(target, { pageText: '本文' })).found, false, '記述が無いという答えはそのまま返す');
+    } finally {
+        globalThis.fetch = realFetch;
+        if (realKey === undefined) delete process.env.GOOGLE_GENERATIVE_AI_API_KEY;
+        else process.env.GOOGLE_GENERATIVE_AI_API_KEY = realKey;
+    }
+}
+
+verifyAiErrors().then(() => {
+    console.log('案件概要の検証: 7 scenarios passed (引き継ぎ・受付中の補正・読む順番・答えの検証・フィルタへの非影響・電子入札の詳細・AIのエラー)');
+}).catch((error) => {
+    console.error(error);
+    process.exit(1);
+});

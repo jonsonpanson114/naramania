@@ -272,13 +272,16 @@ const PROJECT_BRIEF_SCHEMA = {
  * 以前の抽出は案件を指定しておらず「概要」の中身も指示していなかったため、
  * 49件中42件が案件名の繰り返しで、住所だけ・別の資料の題名だけの概要もあった。
  * 1つの資料に複数の案件が載る自治体が多いので、案件名で対象を絞らせる。
+ *
+ * AIが答えられなかったとき(キーの失効・停止・不調)は例外にする。null を返すと
+ * 「資料に記述が無かった」と区別できず、読み終えた案件として二度と読まれなくなる。
  */
 export async function extractProjectBrief(
     target: { title: string; municipality: string },
     source: { pageText?: string; pdfs?: Buffer[] },
-): Promise<ProjectBrief | null> {
+): Promise<ProjectBrief> {
     const apiKey = process.env.GOOGLE_GENERATIVE_AI_API_KEY || process.env.GEMINI_API_KEY || "";
-    if (!apiKey) return null;
+    if (!apiKey) throw new Error("Gemini のAPIキーが設定されていません");
 
     const genAI = new GoogleGenerativeAI(apiKey);
     const prompt = `
@@ -323,13 +326,12 @@ ${source.pageText ? `--- 公告ページの本文 ---\n${source.pageText}\n---` 
                     retries--;
                     continue;
                 }
-                console.error(`Gemini 案件概要の抽出エラー (${modelName}):`, error);
-                return null;
+                throw error;
             }
         }
     }
 
-    return null;
+    throw new Error("使える Gemini のモデルがありません");
 }
 
 export async function extractTargetedResultsFromPDF(

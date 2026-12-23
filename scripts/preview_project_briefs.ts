@@ -22,11 +22,17 @@ async function main() {
             lines.push(`- 読めず: ${source.noSource}`, '');
             continue;
         }
-        const raw = await extractProjectBrief(item, source);
+        let raw;
+        try {
+            raw = await extractProjectBrief(item, source);
+        } catch (e: unknown) {
+            lines.push(`- 読めず: AIのエラー(${e instanceof Error ? e.message : String(e)})`, '');
+            continue;
+        }
         const brief = sanitizeProjectBrief(item.title, raw, new Date().toISOString());
         lines.push(`- 読んだ資料: ページ${source.pageText ? 'あり' : 'なし'} / PDF ${source.pdfs.length}件`);
         if (!brief.found) {
-            lines.push(`- 結果: この案件の記述が資料に無い${raw ? '' : '(AIの応答なし)'}`, '');
+            lines.push(`- 結果: この案件の記述が資料に無い`, '');
         } else {
             ok += 1;
             for (const [label, value] of [
