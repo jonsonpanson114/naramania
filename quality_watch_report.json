@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T06:30:51.348Z",
-  "qualityGeneratedAt": "2026-12-23T06:28:19.194Z",
+  "generatedAt": "2026-12-23T19:35:37.933Z",
+  "qualityGeneratedAt": "2026-12-23T19:35:29.914Z",
   "itemCount": 354,
   "resultFollowUp": {
-    "totalCount": 14,
+    "totalCount": 15,
     "highCount": 13,
     "mediumCount": 1,
-    "lowCount": 0,
+    "lowCount": 1,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
       {
@@ -19,13 +19,13 @@
       },
       {
         "municipality": "橿原市",
-        "count": 2
+        "count": 3
       }
     ],
     "samples": [
       {
         "priority": "high",
-        "ageDays": 246,
+        "ageDays": 247,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-79dc14038b",
@@ -41,7 +41,7 @@
       },
       {
         "priority": "high",
-        "ageDays": 191,
+        "ageDays": 192,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-46ab50dbc8",
@@ -57,8 +57,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 188,
-        "reason": "開札日から188日経過",
+        "ageDays": 189,
+        "reason": "開札日から189日経過",
         "item": {
           "id": "nara-pref-29001013060020260055",
           "municipality": "奈良県",
@@ -73,8 +73,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 169,
-        "reason": "開札日から169日経過",
+        "ageDays": 170,
+        "reason": "開札日から170日経過",
         "item": {
           "id": "nara-pref-29005007060120260015",
           "municipality": "奈良県",
@@ -89,8 +89,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 159,
-        "reason": "開札日から159日経過",
+        "ageDays": 160,
+        "reason": "開札日から160日経過",
         "item": {
           "id": "nara-pref-29005007060120260018",
           "municipality": "奈良県",
@@ -105,8 +105,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 89,
-        "reason": "開札日から89日経過",
+        "ageDays": 90,
+        "reason": "開札日から90日経過",
         "item": {
           "id": "nara-pref-29001013401020260007",
           "municipality": "奈良県",
@@ -121,8 +121,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 70,
-        "reason": "開札日から70日経過",
+        "ageDays": 71,
+        "reason": "開札日から71日経過",
         "item": {
           "id": "nara-pref-29004060025020260077",
           "municipality": "奈良県",
@@ -137,7 +137,7 @@
       },
       {
         "priority": "high",
-        "ageDays": 33,
+        "ageDays": 34,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-490ef187d6",
@@ -153,7 +153,7 @@
       },
       {
         "priority": "high",
-        "ageDays": 33,
+        "ageDays": 34,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-b3d9e61b19",
@@ -169,8 +169,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 26,
-        "reason": "開札日から26日経過",
+        "ageDays": 27,
+        "reason": "開札日から27日経過",
         "item": {
           "id": "nara-pref-29005007050120260006",
           "municipality": "奈良県",
