@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:42:49.627Z",
+  "generatedAt": "2026-12-23T10:43:08.480Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,11 +46,47 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 81,
-      "kept": 9
+      "fetched": 68,
+      "kept": 12
     }
   ],
   "items": [
+    {
+      "id": "news-8696b49f84ec",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "PR TIMES",
+      "title": "奈良県営競輪場再整備・運営事業の事業概要を公表",
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90UDBuNXREbkluVV9nRm5SSWxvdlBGd05VTThobVhDUGxWMmpjQkRCczJVa3JySVllS2tPbW50TUtqYXk3MWFZRURPLVhCMjdMNzEyTlRaN2VNSzhFQTNPeWZYTFdHdlVyQzhv?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-511e4fd91f5b",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "ライブドアニュース",
+      "title": "奈良県営競輪場再整備・運営事業の事業概要を公表 (2026年12月23日掲載)",
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zZlR3Ymk5R1lMYmMyRm9XVDJ3UGVPd1lBblhwTlRoOWNyM053NWdGd0JmRmZib0k4UzBzQkwyQ1pPdGxBaDk2V0ZXTVBJSnIzelYtSi1XNTBDVEJSZlp6VkVn?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-834260f0a92a",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Dellows News",
+      "title": "奈良県営競輪場の再整備計画が決定 2030年7月開業予定",
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JeDlYVGNYcHVVTk9VNmpXLUhFYmw3QmttamFvN0JiYnkyWnhXSHZvNEFFa0FtdXhrWjM2U3Q4M1lSeXJacm1j?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
     {
       "id": "news-8992fef942fb",
       "source": "shinpou",
