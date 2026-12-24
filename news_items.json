@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:51:19.066Z",
+  "generatedAt": "2026-12-24T10:50:17.096Z",
   "sources": [
     {
       "id": "constnews",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 68,
-      "kept": 12
+      "fetched": 69,
+      "kept": 11
     }
   ],
   "items": [
@@ -62,6 +62,181 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 6
+    },
+    {
+      "id": "news-51f14b36d736",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "和歌山河川国道事務所 協力企業表彰にトライアブル礎 野原西地区築堤護岸他工事で貢献",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142576/",
+      "excerpt": "国土交通省近畿地方整備局は先ごろ、令和８年度発注工事において品質の確保・向上に貢献した協力企業（一次下請負者）１３社に対する表彰を発表した。本年度から、従来の「下請負者表彰」を「協力企業表彰」に名称変更して実施される初の表彰となる。 このうち、和歌山河川国道事務所からは、トライア",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-7a909f09e80e",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "国交省 週休2日、市区町村の９割で導入 入札契約適正化調査 スライド条項も大幅改善 猛暑日考慮と労務費調査に課題",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142570/",
+      "excerpt": "国土交通省・総務省・財務省の３省は去る１８日、公共工事の発注者が適正な入札・契約を行っているかを調べた「令和８年度入札契約の適正化の取組状況に関する調査結果」（令和８年６月１日時点）を公表した。対象は国（省庁等）１９機関、特殊法人等１１９法人、４７都道府県、２０指定都市、１７２１",
+      "orderer": "国交省",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-bec1a9de19db",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "最終合格者は２０人（県内） 令和８年一級建築士試験",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142566/",
+      "excerpt": "令和８年の奈良県内の一級建築士試験の「設計製図の試験」の合格者が２３日に発表された。それによると１０月１１日に実施された同試験の実受験者は８２人で、うち合格者は２０人となり合格率は２４・４％（全国平均は２１・２％）だった。ちなみに前年（令和７年）の合格率は３６・６％（実受験者８２",
+      "orderer": "団体",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-e7f94ffe05d6",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "富士教育訓練センター ９年度の認定訓練受講者募集 会員は１月１４日スタート 計３４コース、助成金も活用可",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142561/",
+      "excerpt": "職業訓練法人全国建設産業教育訓練協会（富士教育訓練センター、静岡県富士宮市根原４９２―８）は、令和９年度認定職業訓練一般募集コースの受講申し込みを、会員団体の構成員が１月14日午前９時から、非会員が２月１日午前９時からそれぞれ受け付ける。申し込みは先着順で確定する。 申し込みは、",
+      "orderer": "団体",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-f2a0b6c41872",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "国交省 測量・設計のダンピング対策 市区町村の約４割が未導入 休日の考慮は８割に前進 プロポーザル・総合評価の普及が課題",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142555/",
+      "excerpt": "国土交通省は１８日、測量・調査・設計業務の発注が適切に行われているかを調べた「令和８年度業務に関する発注関係事務調査の結果」（令和８年６月１日時点）を公表した。公共工事の品質確保を担う「品確法」に基づく調査で、国１９機関、特殊法人等１１９法人、４７都道府県、２０指定都市、１７２１",
+      "orderer": "国交省",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
+    },
+    {
+      "id": "news-2cb9c7adbfde",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "ジャパンインターナショナルで 実態調査・地域福祉計画策定",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142557/",
+      "excerpt": "田原本町は、公募型プロポーザル「孤独・孤立実態調査及び第３期田原本町地域福祉計画策定業務委託」にて、受託候補者をジャパンインターナショナル総合研究所に選定した。委託期間は10年３月24日（８年度業務は９年３月24日、９年度業務10年３月24日）。 同業務は、支援が途切れがちになり",
+      "orderer": "田原本町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-6fa36f82207e",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "居場所づくりや防災対策など 高齢者保健福祉計画など素案",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142554/",
+      "excerpt": "大和高田市は「大和高田市高齢者保健福祉計画・第10期介護保険事業計画（素案）」についてのパブリックコメントを実施する。計画素案はホームページまたは市役所で閲覧に供する。意見の受付は９年１月19日までで、持参または郵送、電子メールで受け付ける。問い合わせは長寿介護課（電話０７４５―",
+      "orderer": "大和高田市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-8fa21db5a3d6",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "９年１月８日まで参加受付 オーガニックビレッジパンフレット制作",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142541/",
+      "excerpt": "宇陀市は公募型プロポーザルにて「宇陀市オーガニックビレッジパンフレット制作業務委託」を公告した。参加表明書の提出期限が９年１月８日、企画提案書等の提出期限が１月15日、プレゼンテーションを１月22日に実施し、１月26日に結果を公表する予定。見積限度額は１５０万円、委託期間は９年３",
+      "orderer": "宇陀市",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
+    },
+    {
+      "id": "news-9cc05ee8209c",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "安部日鋼工業が落札 萬歳橋橋梁架設工事",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142514/",
+      "excerpt": "天川村が去る２３日に開札した一般競争入札「萬歳橋橋梁架設工事産建第０８―３２号」は安部日鋼工業が９１１６万９０００円（予定価格１億９２万１０００円）で落札した。他の参加者は極東興和、ピーエス・コンストラクション。 工事場所は大字洞川。工事概要は主桁制作工（主桁６本２３・２３㍍〈プ",
+      "orderer": "天川村",
+      "results": [
+        {
+          "kind": "落札",
+          "contractor": "安部日鋼工業",
+          "amount": "9116万9000円"
+        }
+      ],
+      "category": "construction",
+      "relevanceScore": 12
+    },
+    {
+      "id": "news-70c873430a8a",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "紀伊山系 ライト工業が落札 冷水地区斜面対策他工事",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142512/",
+      "excerpt": "近畿地方整備局紀伊山系砂防事務所が去る１０日に開札（１２月２３日に契約）した一般競争入札「Ｒ８冷水地区斜面対策他工事」はライト工業（大阪府吹田市）が２億５８００万円（評価値６４・１４７）で落札した。予定価格２億７５４８万円。他の参加者は松塚建設。 工事場所は天川村坪内。工事概要は",
+      "orderer": "近畿地方整備局",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 16
+    },
+    {
+      "id": "news-bd14111f46d0",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県学校支援課 １０年度中に工事実施 奈良南高校大淀学舎部室棟改修",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142510/",
+      "excerpt": "奈良県教育委員会事務局学校支援課は、奈良南高校大淀学舎で部室棟２棟の改修工事を令和１０年度中に実施する予定にしていることから、一般競争入札「奈良南高校大淀学舎部室棟４６・４７（旧大淀寮）耐震・大規模改修工事設計業務」を９年１月２６日に開札して業務を委託する。 業務場所は大淀町下渕",
+      "orderer": "県教育委員会",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 18
+    },
+    {
+      "id": "news-ac0ff39b2116",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "県河川整備委員会 「事業継続」を了承 紀の川水系と淀川水系（奈良県域）",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142507/",
+      "excerpt": "奈良県県土マネジメント部河川整備課は去る１８日、第１１４回奈良県河川整備委員会（委員長・佐山敬洋京都大学教授）を奈良経済倶楽部（奈良市東向中町６―６）で開催し、紀の川水系（奈良県域）の紀の川（５区間）、淀川水系（奈良県域）の山田川と町並川の３河川の事業再評価について、事業の必要性",
+      "orderer": "県土マネジメント部",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-9286f0b2ed38",
+      "source": "shinpou",
+      "sourceLabel": "建設新報",
+      "title": "９年度上半期内に設計 新川放水路樋門を改良及び耐震化 ＲＣ造で鋼製ローラーゲート",
+      "date": "2026-12-24",
+      "link": "https://shinpou-nara.com/142505/",
+      "excerpt": "奈良県中和土木事務所は、新川放水路樋門（通称「新川今石井堰」）において、令和９年度上半期内に詳細調査と耐震性能照査を実施して改良設計及び耐震補強設計を行うことから、一般競争入札「新川放水路新川放水路樋門改良設計等業務委託（河川メンテナンス）第１０―２―委―３号」を９年１月１８日に",
+      "orderer": "県中和土木事務所",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
     },
     {
       "id": "news-8696b49f84ec",
