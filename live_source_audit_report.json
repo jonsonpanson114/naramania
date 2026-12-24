@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T05:13:26.851Z",
-  "currentItemCount": 353,
+  "generatedAt": "2026-12-24T07:14:39.337Z",
+  "currentItemCount": 352,
   "checkedMunicipalities": [
     "奈良市",
     "橿原市",
@@ -36,9 +36,9 @@
   "scraperResults": [
     {
       "municipality": "奈良市",
-      "rawCount": 116,
+      "rawCount": 114,
       "keptCount": 20,
-      "rejectedCount": 96,
+      "rejectedCount": 94,
       "keptAnnouncementCount": 12,
       "keptResultCount": 8,
       "warnings": [],
@@ -282,54 +282,11 @@
   "coverage": {
     "checkedMunicipalityCount": 24,
     "expectedItemCount": 296,
-    "matchedItemCount": 294,
-    "missingItemCount": 2,
+    "matchedItemCount": 296,
+    "missingItemCount": 0,
     "duplicateTitleGroupCount": 33,
     "duplicateTitleItemCount": 75,
     "results": [
-      {
-        "municipality": "三宅町",
-        "snapshotCount": 31,
-        "expectedCount": 9,
-        "matchedCount": 8,
-        "missingCount": 1,
-        "duplicateTitleGroupCount": 2,
-        "duplicateTitleItemCount": 4,
-        "missingItems": [
-          {
-            "id": "miyake-2026-12-24-上但馬保育所解体工事設計委託業務",
-            "municipality": "三宅町",
-            "title": "上但馬保育所解体工事設計委託業務",
-            "status": "落札",
-            "announcementDate": "2026-12-24",
-            "biddingDate": "2026-12-24",
-            "link": "https://www.town.miyake.lg.jp/soshiki/1/9376.html",
-            "reason": "duplicate title snapshot item requires id, link, or date match in scraper_result"
-          }
-        ],
-        "status": "missing"
-      },
-      {
-        "municipality": "天理市",
-        "snapshotCount": 6,
-        "expectedCount": 4,
-        "matchedCount": 3,
-        "missingCount": 1,
-        "duplicateTitleGroupCount": 0,
-        "duplicateTitleItemCount": 0,
-        "missingItems": [
-          {
-            "id": "tenri-f1c1666b",
-            "municipality": "天理市",
-            "title": "嘉幡保育所こども園化工事",
-            "status": "受付中",
-            "announcementDate": "2026-12-24",
-            "link": "https://www.city.tenri.nara.jp/kakuka/soumubu/nyuusatsushinsashitsu/construction_work/kouji_hattyuu_kanren/1395887232147.html",
-            "reason": "snapshot item should be present in scraper_result"
-          }
-        ],
-        "status": "missing"
-      },
       {
         "municipality": "橿原市",
         "snapshotCount": 461,
@@ -398,7 +355,7 @@
       },
       {
         "municipality": "奈良市",
-        "snapshotCount": 116,
+        "snapshotCount": 114,
         "expectedCount": 20,
         "matchedCount": 20,
         "missingCount": 0,
@@ -463,6 +420,17 @@
         "status": "ok"
       },
       {
+        "municipality": "三宅町",
+        "snapshotCount": 31,
+        "expectedCount": 9,
+        "matchedCount": 9,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 2,
+        "duplicateTitleItemCount": 4,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
         "municipality": "広陵町",
         "snapshotCount": 58,
         "expectedCount": 7,
@@ -478,6 +446,17 @@
         "snapshotCount": 15,
         "expectedCount": 5,
         "matchedCount": 5,
+        "missingCount": 0,
+        "duplicateTitleGroupCount": 0,
+        "duplicateTitleItemCount": 0,
+        "missingItems": [],
+        "status": "ok"
+      },
+      {
+        "municipality": "天理市",
+        "snapshotCount": 6,
+        "expectedCount": 4,
+        "matchedCount": 4,
         "missingCount": 0,
         "duplicateTitleGroupCount": 0,
         "duplicateTitleItemCount": 0,
