@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T07:12:44.149Z",
-  "currentItemCount": 354,
+  "generatedAt": "2026-12-24T02:14:39.528Z",
+  "currentItemCount": 353,
   "checkedMunicipalities": [
     "奈良市",
     "橿原市",
@@ -36,9 +36,9 @@
   "scraperResults": [
     {
       "municipality": "奈良市",
-      "rawCount": 115,
+      "rawCount": 116,
       "keptCount": 20,
-      "rejectedCount": 95,
+      "rejectedCount": 96,
       "keptAnnouncementCount": 12,
       "keptResultCount": 8,
       "warnings": [],
@@ -46,11 +46,11 @@
     },
     {
       "municipality": "橿原市",
-      "rawCount": 471,
-      "keptCount": 36,
-      "rejectedCount": 435,
-      "keptAnnouncementCount": 3,
-      "keptResultCount": 33,
+      "rawCount": 461,
+      "keptCount": 35,
+      "rejectedCount": 426,
+      "keptAnnouncementCount": 1,
+      "keptResultCount": 34,
       "warnings": [],
       "errors": []
     },
@@ -96,9 +96,9 @@
     },
     {
       "municipality": "五條市",
-      "rawCount": 278,
+      "rawCount": 279,
       "keptCount": 35,
-      "rejectedCount": 243,
+      "rejectedCount": 244,
       "keptAnnouncementCount": 3,
       "keptResultCount": 32,
       "warnings": [],
@@ -116,10 +116,10 @@
     },
     {
       "municipality": "天理市",
-      "rawCount": 7,
-      "keptCount": 5,
+      "rawCount": 6,
+      "keptCount": 4,
       "rejectedCount": 2,
-      "keptAnnouncementCount": 5,
+      "keptAnnouncementCount": 4,
       "keptResultCount": 0,
       "warnings": [],
       "errors": []
@@ -166,9 +166,9 @@
     },
     {
       "municipality": "香芝市",
-      "rawCount": 159,
+      "rawCount": 157,
       "keptCount": 26,
-      "rejectedCount": 133,
+      "rejectedCount": 131,
       "keptAnnouncementCount": 5,
       "keptResultCount": 21,
       "warnings": [],
@@ -281,26 +281,47 @@
   ],
   "coverage": {
     "checkedMunicipalityCount": 24,
-    "expectedItemCount": 297,
-    "matchedItemCount": 297,
-    "missingItemCount": 0,
-    "duplicateTitleGroupCount": 33,
-    "duplicateTitleItemCount": 75,
+    "expectedItemCount": 295,
+    "matchedItemCount": 294,
+    "missingItemCount": 1,
+    "duplicateTitleGroupCount": 32,
+    "duplicateTitleItemCount": 73,
     "results": [
       {
+        "municipality": "天理市",
+        "snapshotCount": 6,
+        "expectedCount": 4,
+        "matchedCount": 3,
+        "missingCount": 1,
+        "duplicateTitleGroupCount": 0,
+        "duplicateTitleItemCount": 0,
+        "missingItems": [
+          {
+            "id": "tenri-f1c1666b",
+            "municipality": "天理市",
+            "title": "嘉幡保育所こども園化工事",
+            "status": "受付中",
+            "announcementDate": "2026-12-24",
+            "link": "https://www.city.tenri.nara.jp/kakuka/soumubu/nyuusatsushinsashitsu/construction_work/kouji_hattyuu_kanren/1395887232147.html",
+            "reason": "snapshot item should be present in scraper_result"
+          }
+        ],
+        "status": "missing"
+      },
+      {
         "municipality": "橿原市",
-        "snapshotCount": 471,
-        "expectedCount": 36,
-        "matchedCount": 36,
+        "snapshotCount": 461,
+        "expectedCount": 35,
+        "matchedCount": 35,
         "missingCount": 0,
-        "duplicateTitleGroupCount": 3,
-        "duplicateTitleItemCount": 6,
+        "duplicateTitleGroupCount": 2,
+        "duplicateTitleItemCount": 4,
         "missingItems": [],
         "status": "ok"
       },
       {
         "municipality": "五條市",
-        "snapshotCount": 278,
+        "snapshotCount": 279,
         "expectedCount": 35,
         "matchedCount": 35,
         "missingCount": 0,
@@ -322,7 +343,7 @@
       },
       {
         "municipality": "香芝市",
-        "snapshotCount": 159,
+        "snapshotCount": 157,
         "expectedCount": 26,
         "matchedCount": 26,
         "missingCount": 0,
@@ -355,7 +376,7 @@
       },
       {
         "municipality": "奈良市",
-        "snapshotCount": 115,
+        "snapshotCount": 116,
         "expectedCount": 20,
         "matchedCount": 20,
         "missingCount": 0,
@@ -444,17 +465,6 @@
       {
         "municipality": "川西町",
         "snapshotCount": 15,
-        "expectedCount": 5,
-        "matchedCount": 5,
-        "missingCount": 0,
-        "duplicateTitleGroupCount": 0,
-        "duplicateTitleItemCount": 0,
-        "missingItems": [],
-        "status": "ok"
-      },
-      {
-        "municipality": "天理市",
-        "snapshotCount": 7,
         "expectedCount": 5,
         "matchedCount": 5,
         "missingCount": 0,
