@@ -1,23 +1,76 @@
 {
-  "generatedAt": "2026-12-24T01:27:45.517Z",
+  "generatedAt": "2026-12-24T06:30:25.496Z",
   "source": "daily_scrape",
   "updates": [
     {
-      "id": "kashihara-result-5083001271",
-      "municipality": "橿原市",
-      "title": "橿原市消防団第2、4分団ホース乾燥塔修繕業務",
-      "announcementDate": "2026-12-22",
-      "biddingDate": "2026-12-22",
+      "id": "miyake-2026-12-24-上但馬保育所解体工事設計委託業務",
+      "municipality": "三宅町",
+      "title": "上但馬保育所解体工事設計委託業務",
+      "announcementDate": "2026-12-24",
+      "biddingDate": "2026-12-24",
       "status": "落札",
-      "winningContractor": "大阪天井クレーンサービス㈱",
-      "link": "https://www.city.kashihara.nara.jp/soshiki/1019/gyomu/1/1/1/reiwa8nen/20259.html",
-      "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001271k.pdf",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "winningContractor": "株式会社 礎建築事務所",
+      "link": "https://www.town.miyake.lg.jp/soshiki/1/9376.html",
+      "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5619.pdf",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
+      "kind": "new_winner"
+    },
+    {
+      "id": "miyake-2026-12-24-三宅老人憩いの家解体工事設計委託業務",
+      "municipality": "三宅町",
+      "title": "三宅老人憩いの家解体工事設計委託業務",
+      "announcementDate": "2026-12-24",
+      "biddingDate": "2026-12-24",
+      "status": "落札",
+      "winningContractor": "株式会社 礎建築事務所",
+      "link": "https://www.town.miyake.lg.jp/soshiki/1/9376.html",
+      "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5773.pdf",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
+      "kind": "new_winner"
+    },
+    {
+      "id": "tawaramoto-2026062201",
+      "municipality": "田原本町",
+      "title": "南小学校⑪号棟トイレ改修工事",
+      "announcementDate": "2026-05-14",
+      "biddingDate": "2026-06-22",
+      "status": "落札",
+      "winningContractor": "塚竜(株)",
+      "link": "https://tawaramoto.efftis.jp/PPI/Public/PPUBC00100",
+      "previousStatus": "落札",
+      "previousWinningContractor": "塚竜（株）",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     }
   ],
   "latestResults": [
     {
+      "id": "miyake-2026-12-24-上但馬保育所解体工事設計委託業務",
+      "municipality": "三宅町",
+      "title": "上但馬保育所解体工事設計委託業務",
+      "announcementDate": "2026-12-24",
+      "biddingDate": "2026-12-24",
+      "status": "落札",
+      "winningContractor": "株式会社 礎建築事務所",
+      "link": "https://www.town.miyake.lg.jp/soshiki/1/9376.html",
+      "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5619.pdf",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
+      "kind": "new_winner"
+    },
+    {
+      "id": "miyake-2026-12-24-三宅老人憩いの家解体工事設計委託業務",
+      "municipality": "三宅町",
+      "title": "三宅老人憩いの家解体工事設計委託業務",
+      "announcementDate": "2026-12-24",
+      "biddingDate": "2026-12-24",
+      "status": "落札",
+      "winningContractor": "株式会社 礎建築事務所",
+      "link": "https://www.town.miyake.lg.jp/soshiki/1/9376.html",
+      "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5773.pdf",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
+      "kind": "new_winner"
+    },
+    {
       "id": "kashihara-result-5083001271",
       "municipality": "橿原市",
       "title": "橿原市消防団第2、4分団ホース乾燥塔修繕業務",
@@ -27,7 +80,7 @@
       "winningContractor": "大阪天井クレーンサービス㈱",
       "link": "https://www.city.kashihara.nara.jp/soshiki/1019/gyomu/1/1/1/reiwa8nen/20259.html",
       "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001271k.pdf",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     },
     {
@@ -38,7 +91,7 @@
       "biddingDate": "2026-12-21",
       "status": "不調",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601062",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_failure"
     },
     {
@@ -50,7 +103,7 @@
       "status": "落札",
       "winningContractor": "有限会社三矢建設",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0660064007200640",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     },
     {
@@ -63,7 +116,7 @@
       "winningContractor": "光伸㈱",
       "link": "https://www.city.kashihara.nara.jp/soshiki/1019/gyomu/1/1/1/reiwa8nen/20259.html",
       "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001272k.pdf",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     },
     {
@@ -76,7 +129,7 @@
       "winningContractor": "株式会社ゴセケン",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5774.pdf",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     },
     {
@@ -89,7 +142,7 @@
       "winningContractor": "光栄工業",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5616.pdf",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     },
     {
@@ -102,7 +155,7 @@
       "winningContractor": "大倭殖産 株式会社",
       "link": "https://www.town.miyake.lg.jp/soshiki/1/9375.html",
       "pdfUrl": "https://www.town.miyake.lg.jp/uploaded/attachment/5906.pdf",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     },
     {
@@ -114,7 +167,7 @@
       "status": "落札",
       "winningContractor": "逢坂建設",
       "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     },
     {
@@ -126,7 +179,7 @@
       "status": "落札",
       "winningContractor": "中央コンサルタンツ株式会社",
       "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013060020260235&gamenMode=0",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     },
     {
@@ -138,31 +191,7 @@
       "status": "落札",
       "winningContractor": "株式会社彩都建築設計",
       "link": "https://nara.efftis.jp/PPI/Public/PPUBC00100?kikanno=0201",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
-      "kind": "new_winner"
-    },
-    {
-      "id": "nara-pref-29001013305020260028",
-      "municipality": "奈良県",
-      "title": "浄化センター管理本館４階他トイレ・３階中央監視室他空調設備更新詳細設計委託（防災・安全交付金事業） Ｒ８浄化委第１０号",
-      "announcementDate": "2026-11-10",
-      "biddingDate": "2026-12-02",
-      "status": "落札",
-      "winningContractor": "株式会社システムクリエイト",
-      "link": "https://ppi.ebid-kouji-gyoumu.pref.nara.jp/DENCHO/PPJ/PPC0050_0020/?kanriNo=29001013305020260028&gamenMode=0",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
-      "kind": "new_winner"
-    },
-    {
-      "id": "gojo-epi-2601063",
-      "municipality": "五條市",
-      "title": "市営住宅空家修繕工事",
-      "announcementDate": "2026-11-17",
-      "biddingDate": "2026-11-27",
-      "status": "落札",
-      "winningContractor": "（有）ダイイチ",
-      "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601063",
-      "detectedAt": "2026-12-24T01:27:45.517Z",
+      "detectedAt": "2026-12-24T06:30:25.496Z",
       "kind": "new_winner"
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T01:31:34.043Z",
-  "qualityGeneratedAt": "2026-12-24T01:27:45.525Z",
-  "itemCount": 353,
+  "generatedAt": "2026-12-24T06:34:00.134Z",
+  "qualityGeneratedAt": "2026-12-24T06:30:25.502Z",
+  "itemCount": 352,
   "resultFollowUp": {
     "totalCount": 13,
     "highCount": 11,
@@ -637,15 +637,15 @@
         "municipality": "天理市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 5,
+        "totalCount": 4,
         "requiredLinkIncludes": [
           "city.tenri.nara.jp"
         ],
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.tenri.nara.jp": 5
+          "city.tenri.nara.jp": 4
         },
-        "message": "天理市: 5件 (公告5/結果0) / sources OK"
+        "message": "天理市: 4件 (公告4/結果0) / sources OK"
       },
       {
         "municipality": "桜井市",
