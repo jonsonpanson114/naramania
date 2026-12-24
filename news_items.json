@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:48:20.610Z",
+  "generatedAt": "2026-12-24T02:51:19.066Z",
   "sources": [
     {
       "id": "constnews",
@@ -22,7 +22,7 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 21,
+      "fetched": 22,
       "kept": 0
     },
     {
@@ -35,7 +35,7 @@
       "id": "xtech",
       "label": "日経クロステック",
       "fetched": 100,
-      "kept": 0
+      "kept": 1
     },
     {
       "id": "naranp",
@@ -47,10 +47,22 @@
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
       "fetched": 68,
-      "kept": 13
+      "kept": 12
     }
   ],
   "items": [
+    {
+      "id": "news-92dffdd8e5b8",
+      "source": "xtech",
+      "sourceLabel": "日経クロステック",
+      "title": "旧奈良監獄の保存活用を実現、調査重ね妥協点探った立役者",
+      "date": "2026-12-24",
+      "link": "https://xtech.nikkei.com/atcl/nxt/mag/na/18/00336/121500003/",
+      "excerpt": "2026年にひときわ耳目を集めたプロジェクトが、矯正施設をホテルとミュージアムに改修した「旧奈良監獄」。文化財保護と施設の体験価値を両立させた立役者が、星野リゾート（長野県軽井沢町）の石井芳明氏だ。",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
     {
       "id": "news-8696b49f84ec",
       "source": "googlenews",
@@ -83,6 +95,18 @@
       "title": "奈良県営競輪場の再整備計画が決定 2030年7月開業予定",
       "date": "2026-12-23",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JeDlYVGNYcHVVTk9VNmpXLUhFYmw3QmttamFvN0JiYnkyWnhXSHZvNEFFa0FtdXhrWjM2U3Q4M1lSeXJacm1j?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
+      "results": []
+    },
+    {
+      "id": "news-f34c15f93f01",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "ライブドアニュース",
+      "title": "【画像】奈良県営競輪場再整備・運営事業の事業概要を公表 1/4",
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TOG5RWS1zeU4yTE4yWVlCZXNlZ2ZiUDR2RnRyMDk3Uk5PNGlfQXFST29iTU9ZYzhUSHNvQXlaX2xlaE1LekN5ZWNLZk1KeUdULTB4ZWk0YnNyWlkwUDc0eEFnTGZVVXdlSUlXemRaQWE2MTFIU1Vz?oc=5",
       "category": "construction",
       "relevanceScore": 8,
       "results": []
