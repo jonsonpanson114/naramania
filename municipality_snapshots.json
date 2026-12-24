@@ -1655,6 +1655,19 @@
   ],
   "橿原市": [
     {
+      "id": "kashihara-result-5083001271",
+      "municipality": "橿原市",
+      "title": "橿原市消防団第2、4分団ホース乾燥塔修繕業務",
+      "type": "委託",
+      "announcementDate": "2026-12-22",
+      "biddingDate": "2026-12-22",
+      "link": "https://www.city.kashihara.nara.jp/soshiki/1019/gyomu/1/1/1/reiwa8nen/20259.html",
+      "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001271k.pdf",
+      "status": "落札",
+      "winnerType": "設計事務所",
+      "winningContractor": "大阪天井クレーンサービス㈱"
+    },
+    {
       "id": "kashihara-5083001341",
       "municipality": "橿原市",
       "title": "今井認定こども園（本園）高圧進相コンデンサ等取替修繕業務",
@@ -1663,7 +1676,7 @@
       "biddingDate": "2026-12-23",
       "link": "https://www.city.kashihara.nara.jp/jigyosha/nyusatsu_keiyaku/1/7/12149.html",
       "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001341.pdf",
-      "status": "受付中",
+      "status": "受付終了",
       "winnerType": "設計事務所",
       "estimatedPrice": "非公表",
       "constructionPeriod": "契約日の翌日から令和9年3月19日まで",
@@ -1697,63 +1710,6 @@
       ],
       "isIntelligenceExtracted": true,
       "extractionSource": "gemini"
-    },
-    {
-      "id": "kashihara-5083001272",
-      "municipality": "橿原市",
-      "title": "畝傍南小学校 プールろ過装置修繕業務",
-      "type": "委託",
-      "announcementDate": "2026-11-27",
-      "biddingDate": "2026-12-02",
-      "link": "https://www.city.kashihara.nara.jp/jigyosha/nyusatsu_keiyaku/1/7/12149.html",
-      "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001272.pdf",
-      "status": "受付終了",
-      "winnerType": "設計事務所",
-      "constructionPeriod": "契約日の翌日から令和9年3月31日まで",
-      "description": "畝傍南小学校 プールろ過装置修繕業務",
-      "tags": [
-        "修繕",
-        "設備",
-        "プール"
-      ],
-      "isIntelligenceExtracted": true,
-      "extractionSource": "gemini",
-      "brief": {
-        "checkedAt": "2026-11-27T09:59:28.811Z",
-        "found": true,
-        "location": "橿原市見瀬町地内",
-        "period": "契約日の翌日から令和9年3月31日まで",
-        "qualification": "橿原市入札参加資格者名簿に登載されている者で、登録種別が建物管理、地域区分が奈良県内に本店又は営業所を有するもの（準県内）であることなど"
-      }
-    },
-    {
-      "id": "kashihara-5083001271",
-      "municipality": "橿原市",
-      "title": "橿原市消防団第2、4分団ホース乾燥塔修繕業務",
-      "type": "委託",
-      "announcementDate": "2026-11-27",
-      "biddingDate": "2026-12-02",
-      "link": "https://www.city.kashihara.nara.jp/jigyosha/nyusatsu_keiyaku/1/7/12149.html",
-      "pdfUrl": "https://www.city.kashihara.nara.jp/material/files/group/20/5083001271.pdf",
-      "status": "受付終了",
-      "winnerType": "設計事務所",
-      "estimatedPrice": "非公表",
-      "constructionPeriod": "契約日の翌日から令和9年3月31日まで",
-      "description": "橿原市消防団第２、４分団ホース乾燥塔修繕業務",
-      "tags": [
-        "修繕",
-        "消防",
-        "建物管理"
-      ],
-      "isIntelligenceExtracted": true,
-      "extractionSource": "gemini",
-      "brief": {
-        "checkedAt": "2026-11-27T09:59:45.601Z",
-        "found": true,
-        "location": "橿原市内一円",
-        "period": "契約日の翌日から 令和 9年 3月31日 まで",
-        "qualification": "橿原市入札参加資格者名簿に登載されている者で、登録種別「建物管理」又は「その他役務」、地域区分「指定なし」であること等"
-      }
     },
     {
       "id": "kashihara-result-5081000952",
@@ -3780,7 +3736,7 @@
       "biddingDate": "2026-08-04",
       "winningContractor": "(株)関鉄",
       "brief": {
-        "checkedAt": "2026-12-23T06:13:56.938Z",
+        "checkedAt": "2026-12-24T01:14:06.752Z",
         "found": true,
         "summary": "市営住宅堂の久保団地の空家4戸を耐用年数超過のため解体する。",
         "location": "林堂",
@@ -3880,7 +3836,7 @@
       "biddingDate": "2026-07-13",
       "winningContractor": "矢羽田建設(株)",
       "brief": {
-        "checkedAt": "2026-12-23T06:13:57.946Z",
+        "checkedAt": "2026-12-24T01:14:07.713Z",
         "found": true,
         "summary": "令和6年3月31日をもって閉所した磐城第1保育所の除却工事",
         "location": "兵家",
@@ -3910,7 +3866,7 @@
       "biddingDate": "2026-06-12",
       "winningContractor": "(同)むしめがね",
       "brief": {
-        "checkedAt": "2026-12-23T06:14:32.511Z",
+        "checkedAt": "2026-12-24T01:14:40.824Z",
         "found": true,
         "summary": "新庄中学校の南棟1F~3Fトイレ及び屋外トイレの改修設計 白鳳中学校の北棟1F~3Fトイレ及び屋内運動場内トイレ改修設計と1F~4F防火戸の改修設計",
         "location": "新庄 他",
@@ -3959,7 +3915,7 @@
       "biddingDate": "2026-05-12",
       "winningContractor": "(株)米杉建設",
       "brief": {
-        "checkedAt": "2026-12-23T06:13:58.955Z",
+        "checkedAt": "2026-12-24T01:14:08.668Z",
         "found": true,
         "summary": "忍海小学校区学童保育所の建替工事 ・規模構造(新築工事):・鉄骨造2階建・延べ面積359.22m2 ・規模構造(除却工事):・鉄骨造平屋建・延べ面積105.63m2 建築工事一式 電気設備工事一式 他",
         "location": "忍海",
@@ -4060,7 +4016,7 @@
       "biddingDate": "2025-09-09",
       "winningContractor": "新和建設(株)",
       "brief": {
-        "checkedAt": "2026-12-23T06:13:59.961Z",
+        "checkedAt": "2026-12-24T01:14:09.624Z",
         "found": true,
         "summary": "當麻スポーツセンター1、2階トイレおよび多目的トイレの乾式化・洋式化",
         "location": "竹内",
@@ -4091,7 +4047,7 @@
       "biddingDate": "2025-09-09",
       "winningContractor": "(株)生野建設",
       "brief": {
-        "checkedAt": "2026-12-23T06:14:00.971Z",
+        "checkedAt": "2026-12-24T01:14:10.579Z",
         "found": true,
         "summary": "白鳳中学校武道場のトイレ改修工事及び剣道場・柔道場に空気調和設備(EHP)8台の設置工事",
         "location": "長尾",
@@ -4122,7 +4078,7 @@
       "biddingDate": "2025-09-08",
       "winningContractor": "(株)森組 奈良営業所",
       "brief": {
-        "checkedAt": "2026-12-23T06:14:02.381Z",
+        "checkedAt": "2026-12-24T01:14:11.540Z",
         "found": true,
         "summary": "本事業は、既存の當麻文化会館を全面改修するとともに、周辺施設である當麻庁舎及び當麻図書館を複合し、新たに市民活動センター機能・図書館機能・庁舎機能を併せ持った(仮称)當麻複合施設の整備工事を実施する",
         "location": "竹内",
@@ -4233,7 +4189,7 @@
       "biddingDate": "2025-07-02",
       "winningContractor": "(株)村井設計",
       "brief": {
-        "checkedAt": "2026-12-23T06:14:33.535Z",
+        "checkedAt": "2026-12-24T01:14:41.782Z",
         "found": true,
         "summary": "葛城市立新庄小学校管理棟及び屋内運動場長寿命化改修工事の実施設計図書に基づく工事監理",
         "location": "南道穗",
@@ -4262,7 +4218,7 @@
       "status": "不調",
       "biddingDate": "2025-06-30",
       "brief": {
-        "checkedAt": "2026-12-23T06:14:03.427Z",
+        "checkedAt": "2026-12-24T01:14:12.493Z",
         "found": true,
         "summary": "本事業は、既存の當麻文化会館を全面改修するとともに、周辺施設である當麻庁舎及び當麻図書館を複合し、新たに市民活動センター機能・図書館機能・庁舎機能を併せ持った(仮称)當麻複合施設の整備工事を実施するも",
         "location": "竹内",
@@ -4311,7 +4267,7 @@
       "biddingDate": "2025-05-15",
       "winningContractor": "(株)中和設計",
       "brief": {
-        "checkedAt": "2026-12-23T06:14:34.852Z",
+        "checkedAt": "2026-12-24T01:14:42.734Z",
         "found": true,
         "summary": "忍海小学校区学童保育所の整備(既存施設の解体及び新施設の建築)に係る設計業務及びその他協議・申請業務を適切に行うべく専門知識を有する業者に委託するもの。",
         "location": "忍海",
@@ -4341,7 +4297,7 @@
       "biddingDate": "2025-05-15",
       "winningContractor": "和光建設(株)",
       "brief": {
-        "checkedAt": "2026-12-23T06:14:04.766Z",
+        "checkedAt": "2026-12-24T01:14:13.447Z",
         "found": true,
         "summary": "管理棟及び屋内運動場の長寿命化改修工事(1管理棟:鉄筋コンクリート造、3階建、1,311m2 2屋内運動場:鉄筋コンクリート造、1階建、1,177m2)仮設校舎及び仮設渡り廊下の設置・撤去工事(3仮設",
         "location": "南道穗",
@@ -4664,7 +4620,7 @@
       "winningContractor": "有希建設（株）",
       "estimatedPrice": "23,970,000円",
       "brief": {
-        "checkedAt": "2026-12-23T06:15:51.111Z",
+        "checkedAt": "2026-12-24T01:15:58.866Z",
         "found": true,
         "location": "五條市 今井町 地内外",
         "price": "26,570,000円(税抜)",
@@ -7300,7 +7256,7 @@
   ],
   "安堵町": [
     {
-      "id": "ando-category-63",
+      "id": "ando-category-64",
       "municipality": "安堵町",
       "title": "安堵こども園南館外壁改修、トイレ乾式化および洋式化改修工事",
       "type": "建築",

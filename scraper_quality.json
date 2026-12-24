@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-23T21:05:47.626Z",
+  "generatedAt": "2026-12-24T01:27:45.525Z",
   "source": "daily_scrape",
   "municipalityLastScraped": {
-    "奈良市": "2026-12-23T06:28:19.194Z",
-    "橿原市": "2026-12-23T06:28:19.194Z",
-    "生駒市": "2026-12-23T06:28:19.194Z",
-    "大和高田市": "2026-12-23T06:28:19.194Z",
-    "大和郡山市": "2026-12-23T06:28:19.194Z",
-    "葛城市": "2026-12-23T06:28:19.194Z",
-    "五條市": "2026-12-23T06:28:19.194Z",
-    "御所市": "2026-12-23T06:28:19.194Z",
-    "天理市": "2026-12-23T06:28:19.194Z",
-    "桜井市": "2026-12-23T06:28:19.194Z",
-    "宇陀市": "2026-12-23T06:28:19.194Z",
-    "田原本町": "2026-12-23T06:28:19.194Z",
-    "広陵町": "2026-12-23T06:28:19.194Z",
-    "香芝市": "2026-12-23T06:28:19.194Z",
-    "川西町": "2026-12-23T06:28:19.194Z",
-    "山添村": "2026-12-23T06:28:19.194Z",
-    "平群町": "2026-12-23T06:28:19.194Z",
-    "三宅町": "2026-12-23T06:28:19.194Z",
-    "安堵町": "2026-12-23T06:28:19.194Z",
-    "高取町": "2026-12-23T06:28:19.194Z",
-    "斑鳩町": "2026-12-23T06:28:19.194Z",
-    "三郷町": "2026-12-23T06:28:19.194Z",
-    "王寺町": "2026-12-23T06:28:19.194Z",
-    "大淀町": "2026-12-23T06:28:19.194Z",
+    "奈良市": "2026-12-24T01:27:45.525Z",
+    "橿原市": "2026-12-24T01:27:45.525Z",
+    "生駒市": "2026-12-24T01:27:45.525Z",
+    "大和高田市": "2026-12-24T01:27:45.525Z",
+    "大和郡山市": "2026-12-24T01:27:45.525Z",
+    "葛城市": "2026-12-24T01:27:45.525Z",
+    "五條市": "2026-12-24T01:27:45.525Z",
+    "御所市": "2026-12-24T01:27:45.525Z",
+    "天理市": "2026-12-24T01:27:45.525Z",
+    "桜井市": "2026-12-24T01:27:45.525Z",
+    "宇陀市": "2026-12-24T01:27:45.525Z",
+    "田原本町": "2026-12-24T01:27:45.525Z",
+    "広陵町": "2026-12-24T01:27:45.525Z",
+    "香芝市": "2026-12-24T01:27:45.525Z",
+    "川西町": "2026-12-24T01:27:45.525Z",
+    "山添村": "2026-12-24T01:27:45.525Z",
+    "平群町": "2026-12-24T01:27:45.525Z",
+    "三宅町": "2026-12-24T01:27:45.525Z",
+    "安堵町": "2026-12-24T01:27:45.525Z",
+    "高取町": "2026-12-24T01:27:45.525Z",
+    "斑鳩町": "2026-12-24T01:27:45.525Z",
+    "三郷町": "2026-12-24T01:27:45.525Z",
+    "王寺町": "2026-12-24T01:27:45.525Z",
+    "大淀町": "2026-12-24T01:27:45.525Z",
     "奈良県": "2026-12-23T21:05:47.626Z"
   },
-  "scrapedCount": 79,
-  "keptCount": 354,
-  "rejectedCount": 1,
+  "scrapedCount": 3075,
+  "keptCount": 353,
+  "rejectedCount": 2779,
   "oldestAnnouncementDate": "2025-02-02",
-  "latestAnnouncementDate": "2026-12-18",
+  "latestAnnouncementDate": "2026-12-22",
   "municipalityCount": 24,
   "municipalityAudit": {
     "expectedMunicipalityCount": 25,
@@ -51,8 +51,8 @@
       },
       {
         "municipality": "橿原市",
-        "count": 36,
-        "changeFromPrevious": 0
+        "count": 35,
+        "changeFromPrevious": -1
       },
       {
         "municipality": "高取町",
@@ -165,8 +165,16 @@
         "changeFromPrevious": 0
       }
     ],
-    "retainedFromPrevious": [],
-    "issues": []
+    "retainedFromPrevious": [
+      "高取町"
+    ],
+    "issues": [
+      {
+        "municipality": "高取町",
+        "level": "warning",
+        "message": "[高取町] 取得件数が急減したため既存データ 13件を維持しつつ、新規 15件を反映しています (baseline=28)"
+      }
+    ]
   },
   "dateAudit": {
     "announcementAfterBiddingCount": 0,
@@ -254,14 +262,14 @@
         },
         "status": "ok",
         "severity": "error",
-        "totalCount": 36,
+        "totalCount": 35,
         "missingLinkIncludes": [],
         "sourceCounts": {
-          "city.kashihara.nara.jp": 36
+          "city.kashihara.nara.jp": 35
         },
-        "announcementCount": 3,
-        "resultCount": 33,
-        "message": "橿原市: 36件 (公告3/結果33) / sources OK"
+        "announcementCount": 1,
+        "resultCount": 34,
+        "message": "橿原市: 35件 (公告1/結果34) / sources OK"
       },
       {
         "expectation": {
@@ -733,10 +741,11 @@
     ]
   },
   "intelligence": {
-    "itemsWithPdf": 88,
-    "itemsWithDescription": 87,
-    "intelligenceExtractedCount": 87,
-    "geminiExtractedCount": 87,
-    "taggedCount": 87
+    "itemsWithPdf": 87,
+    "itemsWithDescription": 86,
+    "intelligenceExtractedCount": 86,
+    "geminiExtractedCount": 86,
+    "taggedCount": 86,
+    "lastAugmentedAt": "2026-12-24T01:31:18.062Z"
   }
 }

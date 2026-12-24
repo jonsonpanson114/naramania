@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T21:05:58.282Z",
+  "generatedAt": "2026-12-24T01:31:35.217Z",
   "checkedMunicipalityCount": 24,
-  "expectedItemCount": 354,
-  "matchedItemCount": 354,
+  "expectedItemCount": 353,
+  "matchedItemCount": 353,
   "missingItemCount": 0,
-  "duplicateTitleGroupCount": 25,
-  "duplicateTitleItemCount": 58,
+  "duplicateTitleGroupCount": 24,
+  "duplicateTitleItemCount": 56,
   "results": [
     {
       "municipality": "奈良県",
@@ -20,12 +20,12 @@
     },
     {
       "municipality": "橿原市",
-      "snapshotCount": 36,
-      "expectedCount": 36,
-      "matchedCount": 36,
+      "snapshotCount": 35,
+      "expectedCount": 35,
+      "matchedCount": 35,
       "missingCount": 0,
-      "duplicateTitleGroupCount": 3,
-      "duplicateTitleItemCount": 6,
+      "duplicateTitleGroupCount": 2,
+      "duplicateTitleItemCount": 4,
       "missingItems": [],
       "status": "ok"
     },
