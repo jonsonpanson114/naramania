@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:29:42.372Z",
+  "generatedAt": "2026-12-25T19:20:28.436Z",
   "source": "daily_scrape",
   "municipalityLastScraped": {
     "奈良市": "2026-12-25T06:29:42.372Z",
@@ -26,11 +26,11 @@
     "三郷町": "2026-12-25T06:29:42.372Z",
     "王寺町": "2026-12-25T06:29:42.372Z",
     "大淀町": "2026-12-25T06:29:42.372Z",
-    "奈良県": "2026-12-24T21:05:39.536Z"
+    "奈良県": "2026-12-25T19:20:28.436Z"
   },
-  "scrapedCount": 3027,
+  "scrapedCount": 79,
   "keptCount": 353,
-  "rejectedCount": 2745,
+  "rejectedCount": 1,
   "oldestAnnouncementDate": "2025-02-02",
   "latestAnnouncementDate": "2026-12-24",
   "municipalityCount": 24,
@@ -67,7 +67,7 @@
       {
         "municipality": "五條市",
         "count": 26,
-        "changeFromPrevious": 1
+        "changeFromPrevious": 0
       },
       {
         "municipality": "葛城市",
@@ -165,16 +165,8 @@
         "changeFromPrevious": 0
       }
     ],
-    "retainedFromPrevious": [
-      "高取町"
-    ],
-    "issues": [
-      {
-        "municipality": "高取町",
-        "level": "warning",
-        "message": "[高取町] 取得件数が急減したため既存データ 28件を維持しつつ、新規 0件を反映しています (baseline=28)"
-      }
-    ]
+    "retainedFromPrevious": [],
+    "issues": []
   },
   "dateAudit": {
     "announcementAfterBiddingCount": 0,
@@ -745,7 +737,6 @@
     "itemsWithDescription": 86,
     "intelligenceExtractedCount": 86,
     "geminiExtractedCount": 86,
-    "taggedCount": 86,
-    "lastAugmentedAt": "2026-12-25T06:32:04.028Z"
+    "taggedCount": 86
   }
 }
