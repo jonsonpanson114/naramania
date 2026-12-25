@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:43:29.903Z",
+  "generatedAt": "2026-12-25T02:42:13.290Z",
   "sources": [
     {
       "id": "constnews",
@@ -22,7 +22,7 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 22,
+      "fetched": 21,
       "kept": 0
     },
     {
@@ -35,7 +35,7 @@
       "id": "xtech",
       "label": "日経クロステック",
       "fetched": 100,
-      "kept": 1
+      "kept": 3
     },
     {
       "id": "naranp",
@@ -46,11 +46,47 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 69,
+      "fetched": 72,
       "kept": 10
     }
   ],
   "items": [
+    {
+      "id": "news-71e06a23a7f5",
+      "source": "xtech",
+      "sourceLabel": "日経クロステック",
+      "title": "「旧奈良監獄」保存活用、価値を調べ上げ文化庁と合意点探った星野リゾート・石井芳明氏",
+      "date": "2026-12-25",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03865/121800003/",
+      "excerpt": "星野リゾート（長野県軽井沢町）の石井芳明氏が主導した「旧奈良監獄」の保存活用は、2026年にひときわ耳目を集めたプロジェクトだ。石井氏は、築100年を超える矯正施設をホテルとミュージアムに改修するに当たり、何を残し、どこまで手を加えるかを突き詰めた。",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 8
+    },
+    {
+      "id": "news-5ed6e3721ce4",
+      "source": "xtech",
+      "sourceLabel": "日経クロステック",
+      "title": "20年ぶりにUI激変、南都銀行が新法人ポータルで後発からの挽回狙う",
+      "date": "2026-12-25",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12244/",
+      "excerpt": "奈良市に本店を置く地方銀行である南都銀行が2027年秋にも、法人ポータル「Nanto Biz」の提供を開始する。インターネットバンキング（IB）の機能を包含し、資金管理や決済に関わる業務をオンラインで可能にする。約20年間変わらなかったIBのUIは激変する。",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 6
+    },
+    {
+      "id": "news-c28f4f5f0b6d",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "市民タイムス",
+      "title": "奈良井川右岸堤防道路 月見橋―島立橋間２車線化 令和１０年度着工見通し、橋の架け替えも進む 国道１９号の混雑緩和へ",
+      "date": "2026-12-25",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTHdIcDYzWkQ0Q20wczVxTExObm1xYUh5QlZHbTZMWmtxSlZoSUZDNzkwU1RPYlY0ZFhWR001OE9obE1ZdDVpMThQX0xZWllPR2JocGM1Mm1FZG9oVHNVSEdsZFE?oc=5",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
     {
       "id": "news-92dffdd8e5b8",
       "source": "xtech",
