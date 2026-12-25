@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:42:13.290Z",
+  "generatedAt": "2026-12-25T10:58:51.736Z",
   "sources": [
     {
       "id": "constnews",
@@ -29,7 +29,7 @@
       "id": "kensetsu",
       "label": "建設通信新聞",
       "fetched": 30,
-      "kept": 0
+      "kept": 2
     },
     {
       "id": "xtech",
@@ -46,8 +46,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 72,
-      "kept": 10
+      "fetched": 71,
+      "kept": 11
     }
   ],
   "items": [
@@ -83,6 +83,18 @@
       "title": "奈良井川右岸堤防道路 月見橋―島立橋間２車線化 令和１０年度着工見通し、橋の架け替えも進む 国道１９号の混雑緩和へ",
       "date": "2026-12-25",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTHdIcDYzWkQ0Q20wczVxTExObm1xYUh5QlZHbTZMWmtxSlZoSUZDNzkwU1RPYlY0ZFhWR001OE9obE1ZdDVpMThQX0xZWllPR2JocGM1Mm1FZG9oVHNVSEdsZFE?oc=5",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
+    {
+      "id": "news-abf96b54f104",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Yahoo!ニュース",
+      "title": "奈良井川右岸堤防道路 月見橋―島立橋間２車線化 令和１０年度着工見通し、橋の架け替えも進む 国道１９号の混雑緩和へ 長野県松本市 (市民タイムスWEB)",
+      "date": "2026-12-25",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjR5VkFFRmZHam80UG00dnc0b19wb0VGU243RUZCZ1FzamRxQjN0YTZTR25hWk9aVmVueEJGME5MOVdoSXI3NXA4cnN5YmxqczNGdEhEdXNBTHZLZ0lXSEIyWFhlWUxlS2V1bm1ZeEJGSFRBNncyYlRXU1VkdmpXWTZZMFo4bVBEaXZkb2RB?oc=5",
       "category": "construction",
       "relevanceScore": 6,
       "results": []
@@ -273,6 +285,19 @@
       "results": [],
       "category": "construction",
       "relevanceScore": 14
+    },
+    {
+      "id": "news-87f7109299c9",
+      "source": "kensetsu",
+      "sourceLabel": "建設通信新聞",
+      "title": "32年度の開院目指す/総事業費390億 26年度内に基本計画/奈良県の新西和医療センター",
+      "date": "2026-12-24",
+      "link": "https://www.kensetsunews.com/archives/1326230",
+      "excerpt": "奈良県は、新西和医療センターの整備方針案を明らかにした。整備スケジュールを見直し、２０３２年度ごろの開院を目指すこととし、想定事業費は約３９０億円。２６年度内に基本計画を策定し、２７年度以降設計に着手する。 現在の同センター（三郷町三室）を、ＪＲ法隆寺駅南側（斑鳩町興留）の約５.",
+      "orderer": "奈良県",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 10
     },
     {
       "id": "news-8696b49f84ec",
