@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T01:32:25.156Z",
-  "qualityGeneratedAt": "2026-12-25T01:30:07.871Z",
-  "itemCount": 352,
+  "generatedAt": "2026-12-25T06:32:09.338Z",
+  "qualityGeneratedAt": "2026-12-25T06:29:42.372Z",
+  "itemCount": 353,
   "resultFollowUp": {
     "totalCount": 15,
     "highCount": 11,
@@ -350,12 +350,23 @@
         "municipality": "五條市",
         "status": "ok",
         "severity": "error",
-        "count": 21,
+        "count": 22,
         "requiredLinkIncludes": [
           "epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction"
         ],
-        "message": "五條市 情報公開サイト: 21件確認",
+        "message": "五條市 情報公開サイト: 22件確認",
         "matches": [
+          {
+            "id": "gojo-epi-2601080",
+            "municipality": "五條市",
+            "title": "市有地住宅建物解体工事",
+            "status": "不調",
+            "announcementDate": "2026-12-23",
+            "biddingDate": "2027-01-15",
+            "winningContractor": null,
+            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601080",
+            "pdfUrl": null
+          },
           {
             "id": "gojo-epi-2601067",
             "municipality": "五條市",
@@ -453,17 +464,6 @@
             "biddingDate": "2026-07-10",
             "winningContractor": "東洋技建工業（株）",
             "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601022",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601014",
-            "municipality": "五條市",
-            "title": "宗桧公民館改修工事",
-            "status": "落札",
-            "announcementDate": "2026-06-24",
-            "biddingDate": "2026-07-24",
-            "winningContractor": "（株）タツミ建設",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601014",
             "pdfUrl": null
           }
         ]
@@ -611,7 +611,7 @@
         "municipality": "五條市",
         "status": "ok",
         "severity": "error",
-        "totalCount": 25,
+        "totalCount": 26,
         "requiredLinkIncludes": [
           "city.gojo.lg.jp",
           "epi-cloud.fwd.ne.jp"
@@ -619,9 +619,9 @@
         "missingLinkIncludes": [],
         "sourceCounts": {
           "city.gojo.lg.jp": 4,
-          "epi-cloud.fwd.ne.jp": 21
+          "epi-cloud.fwd.ne.jp": 22
         },
-        "message": "五條市: 25件 (公告3/結果22) / sources OK"
+        "message": "五條市: 26件 (公告3/結果23) / sources OK"
       },
       {
         "municipality": "御所市",

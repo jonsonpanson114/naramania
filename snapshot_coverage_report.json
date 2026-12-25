@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T01:32:26.273Z",
+  "generatedAt": "2026-12-25T06:32:10.275Z",
   "checkedMunicipalityCount": 24,
-  "expectedItemCount": 352,
-  "matchedItemCount": 352,
+  "expectedItemCount": 353,
+  "matchedItemCount": 353,
   "missingItemCount": 0,
   "duplicateTitleGroupCount": 24,
   "duplicateTitleItemCount": 56,
@@ -52,6 +52,17 @@
       "status": "ok"
     },
     {
+      "municipality": "五條市",
+      "snapshotCount": 26,
+      "expectedCount": 26,
+      "matchedCount": 26,
+      "missingCount": 0,
+      "duplicateTitleGroupCount": 2,
+      "duplicateTitleItemCount": 6,
+      "missingItems": [],
+      "status": "ok"
+    },
+    {
       "municipality": "葛城市",
       "snapshotCount": 25,
       "expectedCount": 25,
@@ -59,17 +70,6 @@
       "missingCount": 0,
       "duplicateTitleGroupCount": 5,
       "duplicateTitleItemCount": 10,
-      "missingItems": [],
-      "status": "ok"
-    },
-    {
-      "municipality": "五條市",
-      "snapshotCount": 25,
-      "expectedCount": 25,
-      "matchedCount": 25,
-      "missingCount": 0,
-      "duplicateTitleGroupCount": 2,
-      "duplicateTitleItemCount": 6,
       "missingItems": [],
       "status": "ok"
     },
