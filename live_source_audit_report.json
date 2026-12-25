@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:14:39.337Z",
+  "generatedAt": "2026-12-25T02:14:31.845Z",
   "currentItemCount": 352,
   "checkedMunicipalities": [
     "奈良市",
@@ -66,9 +66,9 @@
     },
     {
       "municipality": "大和高田市",
-      "rawCount": 228,
+      "rawCount": 234,
       "keptCount": 0,
-      "rejectedCount": 228,
+      "rejectedCount": 234,
       "keptAnnouncementCount": 0,
       "keptResultCount": 0,
       "warnings": [],
@@ -228,12 +228,14 @@
     },
     {
       "municipality": "高取町",
-      "rawCount": 56,
+      "rawCount": 52,
       "keptCount": 15,
-      "rejectedCount": 41,
-      "keptAnnouncementCount": 2,
-      "keptResultCount": 13,
-      "warnings": [],
+      "rejectedCount": 37,
+      "keptAnnouncementCount": 0,
+      "keptResultCount": 15,
+      "warnings": [
+        "高取町: 取得52件がすべて開札済みです。入札公告(入札情報)ページを見落としていないか確認が必要です。"
+      ],
       "errors": []
     },
     {
@@ -377,7 +379,7 @@
       },
       {
         "municipality": "高取町",
-        "snapshotCount": 56,
+        "snapshotCount": 52,
         "expectedCount": 15,
         "matchedCount": 15,
         "missingCount": 0,
@@ -542,7 +544,7 @@
       },
       {
         "municipality": "大和高田市",
-        "snapshotCount": 228,
+        "snapshotCount": 234,
         "expectedCount": 0,
         "matchedCount": 0,
         "missingCount": 0,
