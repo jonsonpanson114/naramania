@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:30:42.288Z",
+  "generatedAt": "2026-12-26T15:49:15.518Z",
   "sources": [
     {
       "id": "constnews",
@@ -29,7 +29,7 @@
       "id": "kensetsu",
       "label": "建設通信新聞",
       "fetched": 30,
-      "kept": 1
+      "kept": 0
     },
     {
       "id": "xtech",
@@ -47,7 +47,7 @@
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
       "fetched": 81,
-      "kept": 12
+      "kept": 11
     }
   ],
   "items": [
