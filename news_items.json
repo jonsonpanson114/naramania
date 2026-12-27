@@ -1,17 +1,19 @@
 {
-  "generatedAt": "2026-12-27T01:46:14.481Z",
+  "generatedAt": "2026-12-27T10:39:32.695Z",
   "sources": [
     {
       "id": "constnews",
       "label": "建設ニュース",
-      "fetched": 20,
-      "kept": 20
+      "fetched": 10,
+      "kept": 10,
+      "error": "Request failed with status code 403"
     },
     {
       "id": "constnews-osaka",
       "label": "建設ニュース(大阪)",
-      "fetched": 20,
-      "kept": 0
+      "fetched": 10,
+      "kept": 0,
+      "error": "Request failed with status code 403"
     },
     {
       "id": "shinpou",
@@ -29,7 +31,7 @@
       "id": "kensetsu",
       "label": "建設通信新聞",
       "fetched": 30,
-      "kept": 2
+      "kept": 1
     },
     {
       "id": "xtech",
@@ -46,8 +48,8 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 81,
-      "kept": 12
+      "fetched": 82,
+      "kept": 9
     }
   ],
   "items": [
