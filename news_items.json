@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:49:15.518Z",
+  "generatedAt": "2026-12-27T01:46:14.481Z",
   "sources": [
     {
       "id": "constnews",
@@ -29,7 +29,7 @@
       "id": "kensetsu",
       "label": "建設通信新聞",
       "fetched": 30,
-      "kept": 0
+      "kept": 2
     },
     {
       "id": "xtech",
@@ -47,10 +47,21 @@
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
       "fetched": 81,
-      "kept": 11
+      "kept": 12
     }
   ],
   "items": [
+    {
+      "id": "news-ce192b4e3c61",
+      "source": "naranp",
+      "sourceLabel": "奈良新聞",
+      "title": "【地域この1年2026】奈良市 市立病院でシステム障害",
+      "date": "2026-12-27",
+      "link": "https://www.nara-np.co.jp/news/20261227201557.html",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
     {
       "id": "news-71e06a23a7f5",
       "source": "xtech",
