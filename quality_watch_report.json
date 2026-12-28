@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T21:04:27.061Z",
-  "qualityGeneratedAt": "2026-12-27T21:04:20.606Z",
+  "generatedAt": "2026-12-28T01:30:49.730Z",
+  "qualityGeneratedAt": "2026-12-28T01:28:05.350Z",
   "itemCount": 353,
   "resultFollowUp": {
-    "totalCount": 15,
+    "totalCount": 13,
     "highCount": 12,
-    "mediumCount": 3,
+    "mediumCount": 1,
     "lowCount": 0,
     "missingBiddingDateCount": 0,
     "byMunicipality": [
@@ -16,10 +16,6 @@
       {
         "municipality": "大淀町",
         "count": 4
-      },
-      {
-        "municipality": "高取町",
-        "count": 2
       },
       {
         "municipality": "橿原市",
@@ -361,7 +357,7 @@
             "municipality": "五條市",
             "title": "市有地住宅建物解体工事",
             "status": "不調",
-            "announcementDate": "2026-12-23",
+            "announcementDate": "2027-01-15",
             "biddingDate": "2027-01-15",
             "winningContractor": null,
             "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601080",
@@ -803,7 +799,7 @@
         "sourceCounts": {
           "town.takatori.nara.jp": 28
         },
-        "message": "高取町: 28件 (公告2/結果26) / sources OK"
+        "message": "高取町: 28件 (公告0/結果28) / sources OK"
       },
       {
         "municipality": "斑鳩町",
