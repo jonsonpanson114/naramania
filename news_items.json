@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:16:57.322Z",
+  "generatedAt": "2026-12-28T12:12:59.258Z",
   "sources": [
     {
       "id": "constnews",
@@ -24,14 +24,14 @@
     {
       "id": "decn",
       "label": "建設工業新聞",
-      "fetched": 21,
+      "fetched": 30,
       "kept": 0
     },
     {
       "id": "kensetsu",
       "label": "建設通信新聞",
       "fetched": 30,
-      "kept": 1
+      "kept": 2
     },
     {
       "id": "xtech",
@@ -48,11 +48,37 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 90,
-      "kept": 12
+      "fetched": 87,
+      "kept": 11
     }
   ],
   "items": [
+    {
+      "id": "news-e1c0bea48fab",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "熊谷組が落札／奈良法務総合庁舎仮庁舎新営工事／法務省",
+      "date": "2026-12-28",
+      "link": "https://www.constnews.com/?p=162844",
+      "excerpt": "法務省は、「奈良法務総合庁舎仮庁舎新営工事」を一般競争入札し、１２億１５００万円で熊谷組に決めた。 仮庁舎の規模は、Ｓ造３階建て延べ３３７７平方㍍。仮車庫の規模は、Ｓ造平屋延べ３４平方㍍。工事は、電気設備工事、機械設備工 […] The post 熊谷組が落札／奈良法",
+      "orderer": "法務省",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 14
+    },
+    {
+      "id": "news-358897cb28a4",
+      "source": "constnews",
+      "sourceLabel": "建設ニュース",
+      "title": "中和コンストラクションに決まる／東部地区防災コミュニティセンター新築工事／広陵町",
+      "date": "2026-12-28",
+      "link": "https://www.constnews.com/?p=162841",
+      "excerpt": "奈良県広陵町は、「（仮称）広陵町東部地区防災コミュニティセンター新築工事（広陵町東部地区農業研修センター建替工事）」を一般競争入札し、４億８７９６万１１００円で中和コンストラクション（奈良県桜井市）に決めた。１７日に開札 […] The post 中和コンストラクショ",
+      "orderer": "広陵町",
+      "results": [],
+      "category": "construction",
+      "relevanceScore": 12
+    },
     {
       "id": "news-ce192b4e3c61",
       "source": "naranp",
@@ -62,6 +88,18 @@
       "link": "https://www.nara-np.co.jp/news/20261227201557.html",
       "category": "construction",
       "relevanceScore": 6,
+      "results": []
+    },
+    {
+      "id": "news-834260f0a92a",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "Dellows News",
+      "title": "奈良県営競輪場の再整備計画が決定 2030年7月開業予定",
+      "date": "2026-12-27",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JeDlYVGNYcHVVTk9VNmpXLUhFYmw3QmttamFvN0JiYnkyWnhXSHZvNEFFa0FtdXhrWjM2U3Q4M1lSeXJacm1j?oc=5",
+      "category": "construction",
+      "relevanceScore": 8,
       "results": []
     },
     {
@@ -344,18 +382,6 @@
       "title": "奈良県営競輪場再整備・運営事業の事業概要を公表 (2026年12月23日掲載)",
       "date": "2026-12-23",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zZlR3Ymk5R1lMYmMyRm9XVDJ3UGVPd1lBblhwTlRoOWNyM053NWdGd0JmRmZib0k4UzBzQkwyQ1pPdGxBaDk2V0ZXTVBJSnIzelYtSi1XNTBDVEJSZlp6VkVn?oc=5",
-      "category": "construction",
-      "relevanceScore": 8,
-      "results": []
-    },
-    {
-      "id": "news-834260f0a92a",
-      "source": "googlenews",
-      "sourceLabel": "一般紙・Web",
-      "publisher": "Dellows News",
-      "title": "奈良県営競輪場の再整備計画が決定 2030年7月開業予定",
-      "date": "2026-12-23",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JeDlYVGNYcHVVTk9VNmpXLUhFYmw3QmttamFvN0JiYnkyWnhXSHZvNEFFa0FtdXhrWjM2U3Q4M1lSeXJacm1j?oc=5",
       "category": "construction",
       "relevanceScore": 8,
       "results": []
