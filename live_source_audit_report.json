@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:13:53.631Z",
+  "generatedAt": "2026-12-28T05:12:44.619Z",
   "currentItemCount": 353,
   "checkedMunicipalities": [
     "奈良市",
@@ -86,9 +86,9 @@
     },
     {
       "municipality": "葛城市",
-      "rawCount": 395,
+      "rawCount": 396,
       "keptCount": 25,
-      "rejectedCount": 370,
+      "rejectedCount": 371,
       "keptAnnouncementCount": 0,
       "keptResultCount": 25,
       "warnings": [],
@@ -335,7 +335,7 @@
       },
       {
         "municipality": "葛城市",
-        "snapshotCount": 395,
+        "snapshotCount": 396,
         "expectedCount": 25,
         "matchedCount": 25,
         "missingCount": 0,
