@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T06:31:25.177Z",
+  "generatedAt": "2026-12-28T15:54:05.817Z",
   "checkedMunicipalityCount": 24,
-  "expectedItemCount": 353,
-  "matchedItemCount": 353,
+  "expectedItemCount": 352,
+  "matchedItemCount": 352,
   "missingItemCount": 0,
   "duplicateTitleGroupCount": 24,
-  "duplicateTitleItemCount": 56,
+  "duplicateTitleItemCount": 55,
   "results": [
     {
       "municipality": "奈良県",
@@ -52,17 +52,6 @@
       "status": "ok"
     },
     {
-      "municipality": "五條市",
-      "snapshotCount": 26,
-      "expectedCount": 26,
-      "matchedCount": 26,
-      "missingCount": 0,
-      "duplicateTitleGroupCount": 2,
-      "duplicateTitleItemCount": 6,
-      "missingItems": [],
-      "status": "ok"
-    },
-    {
       "municipality": "葛城市",
       "snapshotCount": 25,
       "expectedCount": 25,
@@ -70,6 +59,17 @@
       "missingCount": 0,
       "duplicateTitleGroupCount": 5,
       "duplicateTitleItemCount": 10,
+      "missingItems": [],
+      "status": "ok"
+    },
+    {
+      "municipality": "五條市",
+      "snapshotCount": 25,
+      "expectedCount": 25,
+      "matchedCount": 25,
+      "missingCount": 0,
+      "duplicateTitleGroupCount": 2,
+      "duplicateTitleItemCount": 5,
       "missingItems": [],
       "status": "ok"
     },
