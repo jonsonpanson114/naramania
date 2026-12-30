@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:56:43.299Z",
+  "generatedAt": "2026-12-30T08:58:25.033Z",
   "currentItemCount": 352,
   "checkedMunicipalities": [
     "奈良市",
@@ -62,7 +62,7 @@
       "keptAnnouncementCount": 0,
       "keptResultCount": 0,
       "warnings": [
-        "一時的な取得失敗（次回再試行）: [生駒市] スクレイパーエラー: page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200680\", waiting until \"load\"\n"
+        "一時的な取得失敗（次回再試行）: [生駒市] スクレイパーエラー: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200680\nCall log:\n  - navigating to \"https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200680\", waiting until \"load\"\n"
       ],
       "errors": []
     },
@@ -109,7 +109,7 @@
       "keptAnnouncementCount": 3,
       "keptResultCount": 12,
       "warnings": [
-        "一時的な取得失敗（次回再試行）: [五條市] EPI取得エラー: page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=06200640072006C0\", waiting until \"load\"\n"
+        "一時的な取得失敗（次回再試行）: [五條市] EPI取得エラー: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=06200640072006C0\nCall log:\n  - navigating to \"https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=06200640072006C0\", waiting until \"load\"\n"
       ],
       "errors": []
     },
