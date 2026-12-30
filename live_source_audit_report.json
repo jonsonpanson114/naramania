@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:58:25.033Z",
+  "generatedAt": "2026-12-30T12:34:45.227Z",
   "currentItemCount": 352,
   "checkedMunicipalities": [
     "奈良市",
@@ -31,8 +31,8 @@
   "excludedMunicipalities": [
     "奈良県"
   ],
-  "scraperErrorCount": 4,
-  "transientWarningCount": 2,
+  "scraperErrorCount": 0,
+  "transientWarningCount": 1,
   "scraperResults": [
     {
       "municipality": "奈良市",
@@ -62,7 +62,7 @@
       "keptAnnouncementCount": 0,
       "keptResultCount": 0,
       "warnings": [
-        "一時的な取得失敗（次回再試行）: [生駒市] スクレイパーエラー: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200680\nCall log:\n  - navigating to \"https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200680\", waiting until \"load\"\n"
+        "[生駒市] EPI 情報公開サービス停止中のため取得をスキップします。"
       ],
       "errors": []
     },
@@ -73,13 +73,10 @@
       "rejectedCount": 39,
       "keptAnnouncementCount": 0,
       "keptResultCount": 0,
-      "warnings": [],
-      "errors": [
-        "[大和高田市] EPI 業務区分「工事」を開けませんでした",
-        "[大和高田市] EPI 業務区分「工事」を開けませんでした",
-        "[大和高田市] EPI 業務区分「コンサル」を開けませんでした",
-        "[大和高田市] EPI 業務区分「コンサル」を開けませんでした"
-      ]
+      "warnings": [
+        "一時的な取得失敗（次回再試行）: [大和高田市] EPIがサービス停止中のため取得をスキップしました(サイト側の一時停止。次回実行で復帰します)"
+      ],
+      "errors": []
     },
     {
       "municipality": "大和郡山市",
@@ -108,9 +105,7 @@
       "rejectedCount": 53,
       "keptAnnouncementCount": 3,
       "keptResultCount": 12,
-      "warnings": [
-        "一時的な取得失敗（次回再試行）: [五條市] EPI取得エラー: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=06200640072006C0\nCall log:\n  - navigating to \"https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=06200640072006C0\", waiting until \"load\"\n"
-      ],
+      "warnings": [],
       "errors": []
     },
     {
@@ -141,10 +136,7 @@
       "keptAnnouncementCount": 2,
       "keptResultCount": 0,
       "warnings": [
-        "[桜井市] EPI 業務区分「工事」を開けませんでした",
-        "[桜井市] EPI 業務区分「工事」を開けませんでした",
-        "[桜井市] EPI 業務区分「コンサル」を開けませんでした",
-        "[桜井市] EPI 業務区分「コンサル」を開けませんでした",
+        "[桜井市] EPIがサービス停止中のため取得をスキップしました(サイト側の一時停止。次回実行で復帰します)",
         "桜井市: 取得4件に落札結果が1件もありません。入札結果(開札情報)ページを見落としていないか確認が必要です。"
       ],
       "errors": []
