@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:00:27.425Z",
+  "generatedAt": "2026-12-31T08:52:44.895Z",
   "currentItemCount": 352,
   "checkedMunicipalities": [
     "奈良市",
@@ -100,9 +100,9 @@
     },
     {
       "municipality": "五條市",
-      "rawCount": 68,
+      "rawCount": 66,
       "keptCount": 15,
-      "rejectedCount": 53,
+      "rejectedCount": 51,
       "keptAnnouncementCount": 3,
       "keptResultCount": 12,
       "warnings": [],
@@ -342,7 +342,7 @@
       },
       {
         "municipality": "五條市",
-        "snapshotCount": 68,
+        "snapshotCount": 66,
         "expectedCount": 15,
         "matchedCount": 15,
         "missingCount": 0,
