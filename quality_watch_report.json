@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T14:13:04.291Z",
-  "qualityGeneratedAt": "2026-12-31T14:08:54.051Z",
+  "generatedAt": "2027-01-01T05:54:01.179Z",
+  "qualityGeneratedAt": "2027-01-01T05:53:54.170Z",
   "itemCount": 352,
   "resultFollowUp": {
     "totalCount": 16,
@@ -29,7 +29,7 @@
     "samples": [
       {
         "priority": "high",
-        "ageDays": 254,
+        "ageDays": 255,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-79dc14038b",
@@ -45,8 +45,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 247,
-        "reason": "開札日から247日経過",
+        "ageDays": 248,
+        "reason": "開札日から248日経過",
         "item": {
           "id": "kashiba-web-f9a78168",
           "municipality": "香芝市",
@@ -61,8 +61,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 219,
-        "reason": "開札日から219日経過",
+        "ageDays": 220,
+        "reason": "開札日から220日経過",
         "item": {
           "id": "kashiba-web-1bf7b65a",
           "municipality": "香芝市",
@@ -77,7 +77,7 @@
       },
       {
         "priority": "high",
-        "ageDays": 199,
+        "ageDays": 200,
         "reason": "落札済みだが落札者が空",
         "item": {
           "id": "oyodo-46ab50dbc8",
@@ -93,8 +93,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 196,
-        "reason": "開札日から196日経過",
+        "ageDays": 197,
+        "reason": "開札日から197日経過",
         "item": {
           "id": "nara-pref-29001013060020260055",
           "municipality": "奈良県",
@@ -109,8 +109,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 177,
-        "reason": "開札日から177日経過",
+        "ageDays": 178,
+        "reason": "開札日から178日経過",
         "item": {
           "id": "nara-pref-29005007060120260015",
           "municipality": "奈良県",
@@ -125,8 +125,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 174,
-        "reason": "開札日から174日経過",
+        "ageDays": 175,
+        "reason": "開札日から175日経過",
         "item": {
           "id": "kashiba-web-65a0eda8",
           "municipality": "香芝市",
@@ -141,8 +141,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 167,
-        "reason": "開札日から167日経過",
+        "ageDays": 168,
+        "reason": "開札日から168日経過",
         "item": {
           "id": "nara-pref-29005007060120260018",
           "municipality": "奈良県",
@@ -157,8 +157,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 97,
-        "reason": "開札日から97日経過",
+        "ageDays": 98,
+        "reason": "開札日から98日経過",
         "item": {
           "id": "nara-pref-29001013401020260007",
           "municipality": "奈良県",
@@ -173,8 +173,8 @@
       },
       {
         "priority": "high",
-        "ageDays": 78,
-        "reason": "開札日から78日経過",
+        "ageDays": 79,
+        "reason": "開札日から79日経過",
         "item": {
           "id": "nara-pref-29004060025020260077",
           "municipality": "奈良県",
@@ -190,8 +190,8 @@
     ]
   },
   "criticalWatch": {
-    "activeCount": 3,
-    "okCount": 3,
+    "activeCount": 0,
+    "okCount": 0,
     "missingErrorCount": 0,
     "missingWarningCount": 0,
     "projects": [
@@ -199,24 +199,12 @@
         "id": "gojo-school-toilet-renovation-2026",
         "label": "五條市立小学校トイレ改修工事",
         "municipality": "五條市",
-        "status": "ok",
+        "status": "expired",
         "severity": "error",
-        "matchCount": 1,
+        "matchCount": 0,
         "fieldIssues": [],
-        "message": "五條市立小学校トイレ改修工事: 1件確認",
-        "matches": [
-          {
-            "id": "gojo-6fab770c",
-            "municipality": "五條市",
-            "title": "五條市立小学校トイレ改修工事",
-            "status": "落札",
-            "announcementDate": "2026-04-21",
-            "biddingDate": "2026-05-29",
-            "winningContractor": "有希建設（株）",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002501076",
-            "pdfUrl": null
-          }
-        ]
+        "message": "五條市立小学校トイレ改修工事: 監視期限切れ",
+        "matches": []
       }
     ],
     "sources": [
@@ -224,249 +212,27 @@
         "id": "katsuragi-epi-cloud-source",
         "label": "葛城市 情報公開サイト",
         "municipality": "葛城市",
-        "status": "ok",
+        "status": "expired",
         "severity": "error",
-        "count": 10,
+        "count": 0,
         "requiredLinkIncludes": [
           "0620064007200720"
         ],
-        "message": "葛城市 情報公開サイト: 10件確認",
-        "matches": [
-          {
-            "id": "katsuragi-epi-c558f1c5",
-            "municipality": "葛城市",
-            "title": "葛城市立学校施設各所改修工事",
-            "status": "落札",
-            "announcementDate": "2026-07-07",
-            "biddingDate": "2026-07-28",
-            "winningContractor": "新和建設(株)",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-d289edf8",
-            "municipality": "葛城市",
-            "title": "磐城第１保育所除却工事監理業務",
-            "status": "落札",
-            "announcementDate": "2026-06-26",
-            "biddingDate": "2026-07-21",
-            "winningContractor": "細谷設計事務所",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-f06e211f",
-            "municipality": "葛城市",
-            "title": "磐城第２保育所保育室内装改修工事",
-            "status": "落札",
-            "announcementDate": "2026-05-08",
-            "biddingDate": "2026-05-29",
-            "winningContractor": "清輝",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-9f4cd0c2",
-            "municipality": "葛城市",
-            "title": "當麻スポーツセンタートイレ改修工事監理業務",
-            "status": "落札",
-            "announcementDate": "2025-08-27",
-            "biddingDate": "2025-09-18",
-            "winningContractor": "(株)KEISIN 葛城事務所",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-cc831d7b",
-            "municipality": "葛城市",
-            "title": "白鳳中学校武道場改修工事監理業務委託",
-            "status": "落札",
-            "announcementDate": "2025-08-27",
-            "biddingDate": "2025-09-18",
-            "winningContractor": "細谷設計事務所",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-e099d2ca",
-            "municipality": "葛城市",
-            "title": "葛城市立学校施設各所改修工事",
-            "status": "落札",
-            "announcementDate": "2025-07-09",
-            "biddingDate": "2025-07-30",
-            "winningContractor": "(株)伊勢田工務店",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-92f71a52",
-            "municipality": "葛城市",
-            "title": "第7-508号 市営住宅堂の久保団地空家解体設計委託業務",
-            "status": "落札",
-            "announcementDate": "2025-05-07",
-            "biddingDate": "2025-05-28",
-            "winningContractor": "細谷設計事務所",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-aef9d1f0",
-            "municipality": "葛城市",
-            "title": "新庄スポーツセンタープール床改修工事",
-            "status": "落札",
-            "announcementDate": "2025-04-08",
-            "biddingDate": "2025-04-28",
-            "winningContractor": "(株)葛城工務店",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-9f6cdfe9",
-            "municipality": "葛城市",
-            "title": "葛城市火葬場待合棟等トイレ改修工事",
-            "status": "落札",
-            "announcementDate": "2025-04-08",
-            "biddingDate": "2025-04-28",
-            "winningContractor": "(株)生野建設",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          },
-          {
-            "id": "katsuragi-epi-a6be4395",
-            "municipality": "葛城市",
-            "title": "磐城第２保育所保育室ウレタン塗装・プールシート貼替工事",
-            "status": "落札",
-            "announcementDate": "2025-04-08",
-            "biddingDate": "2025-04-28",
-            "winningContractor": "(有)エバー工業",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KF001ShowAction?name1=0620064007200720",
-            "pdfUrl": null
-          }
-        ]
+        "message": "葛城市 情報公開サイト: 監視期限切れ",
+        "matches": []
       },
       {
         "id": "gojo-epi-cloud-source",
         "label": "五條市 情報公開サイト",
         "municipality": "五條市",
-        "status": "ok",
+        "status": "expired",
         "severity": "error",
-        "count": 12,
+        "count": 0,
         "requiredLinkIncludes": [
           "epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction"
         ],
-        "message": "五條市 情報公開サイト: 12件確認",
-        "matches": [
-          {
-            "id": "gojo-epi-2601080",
-            "municipality": "五條市",
-            "title": "市有地住宅建物解体工事",
-            "status": "不調",
-            "announcementDate": "2027-01-15",
-            "biddingDate": "2027-01-15",
-            "winningContractor": null,
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601080",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601067",
-            "municipality": "五條市",
-            "title": "五條市消防団第3方面隊7分団4部屯所庫解体工事",
-            "status": "落札",
-            "announcementDate": "2026-12-01",
-            "biddingDate": "2026-12-11",
-            "winningContractor": "逢坂建設",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601067",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601062",
-            "municipality": "五條市",
-            "title": "ベストラインスタジアム施設改修工事",
-            "status": "不調",
-            "announcementDate": "2026-11-18",
-            "biddingDate": "2026-12-21",
-            "winningContractor": null,
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601062",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601063",
-            "municipality": "五條市",
-            "title": "市営住宅空家修繕工事",
-            "status": "落札",
-            "announcementDate": "2026-11-17",
-            "biddingDate": "2026-11-27",
-            "winningContractor": "（有）ダイイチ",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601063",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601041",
-            "municipality": "五條市",
-            "title": "奥谷老人憩の家屋根修繕工事",
-            "status": "落札",
-            "announcementDate": "2026-09-11",
-            "biddingDate": "2026-09-11",
-            "winningContractor": "吉野塗装（株）",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601041",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601030",
-            "municipality": "五條市",
-            "title": "牧野住宅１０・１１号解体工事",
-            "status": "落札",
-            "announcementDate": "2026-08-04",
-            "biddingDate": "2026-08-21",
-            "winningContractor": "逢坂建設",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601030",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601025",
-            "municipality": "五條市",
-            "title": "市営住宅空家修繕工事",
-            "status": "落札",
-            "announcementDate": "2026-07-07",
-            "biddingDate": "2026-07-31",
-            "winningContractor": "（株）近井工務店",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601025",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601023",
-            "municipality": "五條市",
-            "title": "五條市大塔ふれあい交流館改修工事",
-            "status": "落札",
-            "announcementDate": "2026-06-30",
-            "biddingDate": "2026-07-31",
-            "winningContractor": "（株）椋本工務店",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601023",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601012",
-            "municipality": "五條市",
-            "title": "五條市消防団第７方面隊２０－１消防格納庫新築工事",
-            "status": "落札",
-            "announcementDate": "2026-06-30",
-            "biddingDate": "2026-07-31",
-            "winningContractor": "福本鉄工所",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601012",
-            "pdfUrl": null
-          },
-          {
-            "id": "gojo-epi-2601022",
-            "municipality": "五條市",
-            "title": "向加名生団地B棟屋根改修工事",
-            "status": "落札",
-            "announcementDate": "2026-06-30",
-            "biddingDate": "2026-07-10",
-            "winningContractor": "東洋技建工業（株）",
-            "link": "https://www.epi-cloud.fwd.ne.jp/koukai/do/KK402ShowAction?control_no=0012960102002601022",
-            "pdfUrl": null
-          }
-        ]
+        "message": "五條市 情報公開サイト: 監視期限切れ",
+        "matches": []
       }
     ]
   },
