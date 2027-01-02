@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:39:00.596Z",
+  "generatedAt": "2027-01-02T02:48:50.484Z",
   "sources": [
     {
       "id": "constnews",
@@ -48,11 +48,23 @@
     {
       "id": "googlenews",
       "label": "一般紙・Web(Googleニュース)",
-      "fetched": 77,
-      "kept": 7
+      "fetched": 83,
+      "kept": 8
     }
   ],
   "items": [
+    {
+      "id": "news-f2251483d220",
+      "source": "googlenews",
+      "sourceLabel": "一般紙・Web",
+      "publisher": "山陽新聞",
+      "title": "奈良・東大寺の旧境内に宿泊施設建設へ 開業は28年秋予定 文化財・史跡に配慮し「低層の建物を分散して配置」",
+      "date": "2027-01-01",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SaUVXckZPLTA2WjJzQThIcTNRNHhLT2lNZFE3Z0M0UTM4dGg0bVNKcFZkbklJQ0RRNUg0RE5QWlJCQVJBRmYyWE5lV00yTHAzSHc?oc=5",
+      "category": "construction",
+      "relevanceScore": 6,
+      "results": []
+    },
     {
       "id": "news-e1c0bea48fab",
       "source": "constnews",
