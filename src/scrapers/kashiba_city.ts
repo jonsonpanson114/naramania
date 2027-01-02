@@ -5,7 +5,7 @@ import type { Element } from 'domhandler';
 import { chromium } from 'playwright';
 import type { Frame, Page } from 'playwright';
 import { BiddingItem, Scraper } from '../types/bidding';
-import { extractTargetedResultsFromPDF } from '../services/gemini_service';
+import { readTargetedResults } from '../utils/pdf_read_cache';
 import { downloadPDFBuffer } from '../utils/pdf_utils';
 import { scrapeEpiCloud } from './common/epi_cloud';
 import { addEpiDetailTarget, readEpiBriefs, type DetailTarget } from './common/system_detail';
@@ -126,8 +126,7 @@ async function enrichKnownKashibaResults(items: BiddingItem[]): Promise<void> {
         const pdfBuffer = await downloadPDFBuffer(pdfUrl);
         if (!pdfBuffer) continue;
 
-        const results = await extractTargetedResultsFromPDF(pdfBuffer, pdfItems.map(item => item.title));
-        if (!results) continue;
+        const results = await readTargetedResults(pdfUrl, pdfBuffer, pdfItems.map(item => item.title));
 
         const resultMap = new Map(results.map(result => [result.title, result]));
         pdfItems.forEach((item) => {

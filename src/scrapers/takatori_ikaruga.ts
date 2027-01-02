@@ -2,8 +2,8 @@ import axios from 'axios';
 import * as cheerio from 'cheerio';
 import { BiddingItem, Scraper, BiddingType, Municipality } from '../types/bidding';
 import { classifyWinner } from './common/filter';
-import { extractAnnouncementTitleFromPDF } from '../services/gemini_service';
 import { downloadPDFBuffer } from '../utils/pdf_utils';
+import { isPdfCacheOnly, readAnnouncementTitle } from '../utils/pdf_read_cache';
 
 const TAKATORI_BASE_URL = 'https://www.town.takatori.nara.jp';
 // 「入札・指名願・契約」カテゴリの一覧ページ。
@@ -134,7 +134,7 @@ async function resolveTitlesFromPdf(items: BiddingItem[], targetUrls: Set<string
     // 案件名がPDFからしか取れないため、抽出できないと案件名不明のまま除外され
     // 「0件」になる。それを黙って正常として通すと、収集の見逃しと区別がつかない。
     // 抽出不能はエラーとして監査へ伝える。
-    if (!process.env.GOOGLE_GENERATIVE_AI_API_KEY && !process.env.GEMINI_API_KEY) {
+    if (!isPdfCacheOnly() && !process.env.GOOGLE_GENERATIVE_AI_API_KEY && !process.env.GEMINI_API_KEY) {
         takatoriDiagnostics.errors.push(
             `[高取町] Gemini APIキーが未設定のため公告PDFから案件名を抽出できません(${targetUrls.size}件が案件名不明)。件数0を正常と判断できない状態です。`,
         );
@@ -149,7 +149,11 @@ async function resolveTitlesFromPdf(items: BiddingItem[], targetUrls: Set<string
                 takatoriDiagnostics.errors.push(`[高取町] 公告PDFを取得できませんでした: ${item.pdfUrl}`);
                 continue;
             }
-            const title = await extractAnnouncementTitleFromPDF(buffer);
+            const { title, unread } = await readAnnouncementTitle(item.pdfUrl, buffer);
+            if (unread) {
+                takatoriDiagnostics.warnings.push(`[高取町] 収集がまだ読んでいない公告PDFです(次の収集で案件名を読みます): ${item.pdfUrl}`);
+                continue;
+            }
             if (!title || title.length < 6) {
                 takatoriDiagnostics.errors.push(
                     `[高取町] 公告PDFから案件名を抽出できませんでした: ${item.pdfUrl}`,

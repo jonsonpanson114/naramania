@@ -74,6 +74,9 @@ jobs:
       - name: Validate project briefs
         run: npm run validate:briefs
 
+      - name: Validate PDF read cache
+        run: npm run validate:pdf-cache
+
       - name: Validate quality
         run: npm run validate:quality
 

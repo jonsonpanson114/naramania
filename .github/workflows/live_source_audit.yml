@@ -68,11 +68,10 @@ jobs:
     # 「chromium on ubuntu26.04-x64 は未対応」で落ちて収集が止まった(10/21 以降)。
     # OS を固定して、GitHub 側の切り替えに巻き込まれないようにする。
     env:
-      # 監査は本番のスクレイプと同じ条件で走らせる必要がある。
-      # 高取町のようにスキャンPDFからGeminiで案件名を読む自治体があり、
-      # キーが無いと案件名が取れず0件になるが、それは「案件が無い」のではなく
-      # 「監査できていない」状態で、見逃しと区別がつかない。
-      GOOGLE_GENERATIVE_AI_API_KEY: ${{ secrets.GOOGLE_GENERATIVE_AI_API_KEY }}
+      # 照合ではGeminiを呼ばない。PDFの読み取りは、収集が pdf_read_cache.json に保存した答えを使う。
+      # 以前は照合(1日3回)のたびに同じPDFを全部読み直し、Geminiの費用の半分以上を占めていた。
+      # 収集がまだ読んでいない公告PDFは「案件なし」とせず、警告として出す(高取町)。
+      PDF_CACHE_ONLY: '1'
       LIVE_AUDIT_ONLY_MUNICIPALITIES: ${{ github.event.inputs.municipalities || '' }}
       LIVE_AUDIT_EXCEPT_MUNICIPALITIES: ${{ github.event.inputs.municipalities && '' || '奈良県' }}
       LIVE_AUDIT_ALLOW_SCRAPER_ERRORS: ${{ github.event.inputs.allow_scraper_errors == 'true' && '1' || '0' }}

@@ -3,7 +3,7 @@ import * as cheerio from 'cheerio';
 import { chromium } from 'playwright';
 import { BiddingItem, Scraper, BiddingType } from '../types/bidding';
 import { downloadPDFBuffer } from '../utils/pdf_utils';
-import { extractTargetedResultsFromPDF } from '../services/gemini_service';
+import { readTargetedResults } from '../utils/pdf_read_cache';
 import { efftisDetailUrl, loadBriefedIds, readSystemBriefs, type DetailTarget } from './common/system_detail';
 // 田原本町の入札情報サービス（EffTis PPI）
 const EFFTIS_BASE = 'https://tawaramoto.efftis.jp/PPI/Public';
@@ -108,8 +108,7 @@ async function enrichViaResultBulletins(items: BiddingItem[]): Promise<void> {
         const buffer = await downloadPDFBuffer(pdfUrl);
         if (!buffer) continue;
 
-        const results = await extractTargetedResultsFromPDF(buffer, pdfItems.map(item => item.title));
-        if (!results) continue;
+        const results = await readTargetedResults(pdfUrl, buffer, pdfItems.map(item => item.title));
 
         const resultMap = new Map(results.map(result => [result.title, result]));
         for (const item of pdfItems) {

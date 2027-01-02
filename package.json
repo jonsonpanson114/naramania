@@ -21,6 +21,7 @@
     "export:design-map": "tsx scripts/export_design_map.ts",
     "validate:design-map": "tsx scripts/export_design_map.ts --check",
     "validate:briefs": "tsx scripts/validate_project_briefs.ts",
+    "validate:pdf-cache": "tsx scripts/validate_pdf_read_cache.ts",
     "validate:business-tracking": "tsx scripts/validate_business_tracking.ts",
     "validate:material-evidence": "tsx scripts/validate_material_evidence.ts",
     "validate:firm-visits": "tsx scripts/validate_firm_visits.ts",

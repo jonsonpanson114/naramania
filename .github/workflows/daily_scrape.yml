@@ -138,7 +138,7 @@ jobs:
           fi
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add scraper_result.json scraper_quality.json municipality_snapshots.json quality_watch_report.json snapshot_coverage_report.json opening_result_updates.json rejected_items_report.json market_items.json
+          git add scraper_result.json scraper_quality.json municipality_snapshots.json quality_watch_report.json snapshot_coverage_report.json opening_result_updates.json rejected_items_report.json market_items.json pdf_read_cache.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: daily data update [skip ci]"
             git pull --rebase --autostash origin main
